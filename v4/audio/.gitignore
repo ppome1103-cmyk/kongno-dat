@@ -1,0 +1,7 @@
+**/work/
+**/dialogue.wav
+**/master.wav
+**/master_preview.mp3
+__pycache__/
+**/*.mp3.private
+**/asr_work/

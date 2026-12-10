@@ -1,0 +1,1198 @@
+{
+  "duration": 57.06666666666667,
+  "source": "Typecast SSFM v3.1 + native word timings, audible boundary trim",
+  "natural_duration": 57.07667,
+  "timeline_fps": 30,
+  "lines": [
+    {
+      "id": "t1_01",
+      "speaker": "소연",
+      "text": "너, 일부러 안 받았지?",
+      "start": 0.05,
+      "end": 1.4803,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "너,",
+          "start": 0.0983,
+          "end": 0.2133
+        },
+        {
+          "text": "일부러",
+          "start": 0.2483,
+          "end": 0.6483
+        },
+        {
+          "text": "안",
+          "start": 0.6483,
+          "end": 0.8483
+        },
+        {
+          "text": "받았지?",
+          "start": 0.8483,
+          "end": 1.4803
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "angry",
+        "emotion_intensity": 0.56
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.09,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 251.2,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.4798,
+      "source_sha256": "1b1ea59c0c691822218fa8b3e00df216bd0d54d0977a5dd014843079cb1d8756"
+    },
+    {
+      "id": "t1_02",
+      "speaker": "진아",
+      "text": "봤어? 나 손 뒤로 빼는 거.",
+      "start": 1.6003,
+      "end": 3.4923,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "봤어?",
+          "start": 1.6003,
+          "end": 2.0267
+        },
+        {
+          "text": "나",
+          "start": 2.3387,
+          "end": 2.5387
+        },
+        {
+          "text": "손",
+          "start": 2.5387,
+          "end": 2.6887
+        },
+        {
+          "text": "뒤로",
+          "start": 2.6887,
+          "end": 3.0387
+        },
+        {
+          "text": "빼는",
+          "start": 3.0387,
+          "end": 3.3387
+        },
+        {
+          "text": "거.",
+          "start": 3.3387,
+          "end": 3.4923
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.5
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 209.7,
+      "intraline_silence_trim_ms": 94.0,
+      "linear_gain": 1.746,
+      "source_sha256": "e3e6b7d680314278ab81411001e2f63b539adfbec150505646d444dac7d8de47"
+    },
+    {
+      "id": "t1_03",
+      "speaker": "소연",
+      "text": "다 봤지. 꽃이 네 구두에 딱 떨어졌잖아.",
+      "start": 3.6123,
+      "end": 8.1413,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "다",
+          "start": 3.6307,
+          "end": 3.8807
+        },
+        {
+          "text": "봤지.",
+          "start": 3.8807,
+          "end": 4.3327
+        },
+        {
+          "text": "꽃이",
+          "start": 5.0307,
+          "end": 5.5307
+        },
+        {
+          "text": "네",
+          "start": 5.5307,
+          "end": 6.0307
+        },
+        {
+          "text": "구두에",
+          "start": 6.0307,
+          "end": 6.7807
+        },
+        {
+          "text": "딱",
+          "start": 6.8807,
+          "end": 6.9807
+        },
+        {
+          "text": "떨어졌잖아.",
+          "start": 7.1307,
+          "end": 8.1413
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.65
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 208.5,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.3897,
+      "source_sha256": "464e7858a290fe80b59ea828a05da80828e2bf856773584785e2bd234a42343e"
+    },
+    {
+      "id": "t1_04",
+      "speaker": "진아",
+      "text": "어디 봐. 많이 꺾였어?",
+      "start": 8.2613,
+      "end": 10.03,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "어디",
+          "start": 8.263,
+          "end": 8.563
+        },
+        {
+          "text": "봐.",
+          "start": 8.563,
+          "end": 8.869
+        },
+        {
+          "text": "많이",
+          "start": 9.237,
+          "end": 9.537
+        },
+        {
+          "text": "꺾였어?",
+          "start": 9.537,
+          "end": 10.03
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.52
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.07,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 275.3,
+      "intraline_silence_trim_ms": 76.0,
+      "linear_gain": 2.2,
+      "source_sha256": "4c2bd940d72c1679134cc066e0f023542ce5d62f36a15331c282ea4cd0956fc3"
+    },
+    {
+      "id": "t1_05",
+      "speaker": "소연",
+      "text": "그게 궁금해? 너 이 색 좋아해서 꽃집을 두 군데나 갔어.",
+      "start": 10.15,
+      "end": 13.7033,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "그게",
+          "start": 10.15,
+          "end": 10.4493
+        },
+        {
+          "text": "궁금해?",
+          "start": 10.4493,
+          "end": 10.9993
+        },
+        {
+          "text": "너",
+          "start": 11.1553,
+          "end": 11.3423
+        },
+        {
+          "text": "이",
+          "start": 11.3423,
+          "end": 11.4923
+        },
+        {
+          "text": "색",
+          "start": 11.4923,
+          "end": 11.6923
+        },
+        {
+          "text": "좋아해서",
+          "start": 11.6923,
+          "end": 12.3923
+        },
+        {
+          "text": "꽃집을",
+          "start": 12.3923,
+          "end": 12.9423
+        },
+        {
+          "text": "두",
+          "start": 12.9423,
+          "end": 13.0923
+        },
+        {
+          "text": "군데나",
+          "start": 13.0923,
+          "end": 13.4423
+        },
+        {
+          "text": "갔어.",
+          "start": 13.4423,
+          "end": 13.7033
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "angry",
+        "emotion_intensity": 0.6
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.14,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 217.8,
+      "intraline_silence_trim_ms": 157.0,
+      "linear_gain": 1.3193,
+      "source_sha256": "9f9fce4c51c97b3f250dcd834bb10ce65cf380cf06d44abbf10f179a03b4831c"
+    },
+    {
+      "id": "t1_06",
+      "speaker": "진아",
+      "text": "알아. 나 그 꽃 진짜 갖고 싶어.",
+      "start": 13.8233,
+      "end": 16.1863,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "알아.",
+          "start": 13.8233,
+          "end": 14.1857
+        },
+        {
+          "text": "나",
+          "start": 14.6027,
+          "end": 14.8027
+        },
+        {
+          "text": "그",
+          "start": 14.8027,
+          "end": 15.0027
+        },
+        {
+          "text": "꽃",
+          "start": 15.0027,
+          "end": 15.2527
+        },
+        {
+          "text": "진짜",
+          "start": 15.2527,
+          "end": 15.5527
+        },
+        {
+          "text": "갖고",
+          "start": 15.5527,
+          "end": 15.8647
+        },
+        {
+          "text": "싶어.",
+          "start": 16.0027,
+          "end": 16.1863
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.6
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.07,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 255.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "1c4f43074400e8e51eb1384e4027a1b334fe0a05a143cffd28212380c67201d9"
+    },
+    {
+      "id": "t1_07",
+      "speaker": "소연",
+      "text": "갖고 싶은 애가 왜 이만큼 뒤로 가?",
+      "start": 16.3063,
+      "end": 18.9633,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "갖고",
+          "start": 16.3267,
+          "end": 16.6267
+        },
+        {
+          "text": "싶은",
+          "start": 16.6267,
+          "end": 16.9267
+        },
+        {
+          "text": "애가",
+          "start": 16.9267,
+          "end": 17.5767
+        },
+        {
+          "text": "왜",
+          "start": 17.5767,
+          "end": 17.7767
+        },
+        {
+          "text": "이만큼",
+          "start": 17.7767,
+          "end": 18.3267
+        },
+        {
+          "text": "뒤로",
+          "start": 18.3267,
+          "end": 18.6767
+        },
+        {
+          "text": "가?",
+          "start": 18.6767,
+          "end": 18.9633
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 65.7,
+      "trim_end_ms": 295.2,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.5932,
+      "source_sha256": "5aa4ec8bae13542f6b27d65ae2da812aec2198fc3b9189305b13995916c812db"
+    },
+    {
+      "id": "t1_08",
+      "speaker": "진아",
+      "text": "소연아. 꽃 던질 때, 다들 어디 보고 있었어?",
+      "start": 19.0833,
+      "end": 22.3073,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "소연아.",
+          "start": 19.0957,
+          "end": 19.6667
+        },
+        {
+          "text": "꽃",
+          "start": 19.8447,
+          "end": 20.0447
+        },
+        {
+          "text": "던질",
+          "start": 20.0447,
+          "end": 20.3947
+        },
+        {
+          "text": "때,",
+          "start": 20.3947,
+          "end": 20.6927
+        },
+        {
+          "text": "다들",
+          "start": 20.9947,
+          "end": 21.2447
+        },
+        {
+          "text": "어디",
+          "start": 21.2447,
+          "end": 21.5447
+        },
+        {
+          "text": "보고",
+          "start": 21.5447,
+          "end": 21.7947
+        },
+        {
+          "text": "있었어?",
+          "start": 21.7947,
+          "end": 22.3073
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.6
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 92.7,
+      "trim_end_ms": 253.5,
+      "intraline_silence_trim_ms": 151.0,
+      "linear_gain": 2.2,
+      "source_sha256": "4614672bda3d2496cad7500b254e2b93ba043126ef42bd28526520514d4be0e3"
+    },
+    {
+      "id": "t1_09",
+      "speaker": "소연",
+      "text": "나 아니야? 나 돈 주고 머리도 했는데?",
+      "start": 22.4273,
+      "end": 24.8377,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "나",
+          "start": 22.4273,
+          "end": 22.5667
+        },
+        {
+          "text": "아니야?",
+          "start": 22.5667,
+          "end": 22.8527
+        },
+        {
+          "text": "나",
+          "start": 23.2507,
+          "end": 23.4377
+        },
+        {
+          "text": "돈",
+          "start": 23.4377,
+          "end": 23.6377
+        },
+        {
+          "text": "주고",
+          "start": 23.6377,
+          "end": 23.9377
+        },
+        {
+          "text": "머리도",
+          "start": 23.9377,
+          "end": 24.2877
+        },
+        {
+          "text": "했는데?",
+          "start": 24.2877,
+          "end": 24.8377
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "happy",
+        "emotion_intensity": 0.48
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 263.2,
+      "intraline_silence_trim_ms": 79.0,
+      "linear_gain": 1.2203,
+      "source_sha256": "73a90268cc270682d0bfa2ef6cf891045f7c7ef2a87523693adf6fdc7995f8f8"
+    },
+    {
+      "id": "t1_10",
+      "speaker": "진아",
+      "text": "너한텐 기사님 하나. 나한텐 폰이 쫙 올라오더라.",
+      "start": 24.9577,
+      "end": 28.1847,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "너한텐",
+          "start": 24.978,
+          "end": 25.478
+        },
+        {
+          "text": "기사님",
+          "start": 25.478,
+          "end": 25.928
+        },
+        {
+          "text": "하나.",
+          "start": 25.928,
+          "end": 26.087
+        },
+        {
+          "text": "나한텐",
+          "start": 26.386,
+          "end": 26.836
+        },
+        {
+          "text": "폰이",
+          "start": 26.836,
+          "end": 27.336
+        },
+        {
+          "text": "쫙",
+          "start": 27.336,
+          "end": 27.586
+        },
+        {
+          "text": "올라오더라.",
+          "start": 27.586,
+          "end": 28.1847
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 53.7,
+      "trim_end_ms": 220.2,
+      "intraline_silence_trim_ms": 142.0,
+      "linear_gain": 1.5201,
+      "source_sha256": "4d8de5a8648d6ff4c76b974256760592ebefbb8538b8ed9374a92b491f60149e"
+    },
+    {
+      "id": "t1_11",
+      "speaker": "소연",
+      "text": "받는 거 찍어 주려고 그랬겠지.",
+      "start": 28.3047,
+      "end": 30.4517,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "받는",
+          "start": 28.326,
+          "end": 28.676
+        },
+        {
+          "text": "거",
+          "start": 28.676,
+          "end": 28.876
+        },
+        {
+          "text": "찍어",
+          "start": 28.876,
+          "end": 29.176
+        },
+        {
+          "text": "주려고",
+          "start": 29.176,
+          "end": 29.576
+        },
+        {
+          "text": "그랬겠지.",
+          "start": 29.576,
+          "end": 30.4517
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.5
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 262.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.5547,
+      "source_sha256": "2c149d126abd662cd6bf3392e10f935a23a928f7ad2985986dbc276a451dc211"
+    },
+    {
+      "id": "t1_12",
+      "speaker": "진아",
+      "text": "나도 그랬어. 네 동생이 이거 보여 주기 전까진.",
+      "start": 30.5717,
+      "end": 35.2387,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "나도",
+          "start": 30.625,
+          "end": 30.925
+        },
+        {
+          "text": "그랬어.",
+          "start": 30.925,
+          "end": 31.507
+        },
+        {
+          "text": "네",
+          "start": 31.875,
+          "end": 31.988
+        },
+        {
+          "text": "동생이",
+          "start": 32.425,
+          "end": 32.975
+        },
+        {
+          "text": "이거",
+          "start": 32.975,
+          "end": 33.625
+        },
+        {
+          "text": "보여",
+          "start": 33.775,
+          "end": 34.075
+        },
+        {
+          "text": "주기",
+          "start": 34.075,
+          "end": 34.275
+        },
+        {
+          "text": "전까진.",
+          "start": 34.275,
+          "end": 35.2387
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.6
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.08,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 8.7,
+      "trim_end_ms": 223.0,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "97c9d1b3ae823cfec21266299e2d4d58b5fae36df3eeaef992d71d03e466e49f"
+    },
+    {
+      "id": "t1_13",
+      "speaker": "소연",
+      "text": "영상 끄지 마세요? 누가 이걸 보냈어?",
+      "start": 35.3587,
+      "end": 37.9737,
+      "gap_after": 0.4,
+      "words": [
+        {
+          "text": "영상",
+          "start": 35.377,
+          "end": 35.777
+        },
+        {
+          "text": "끄지",
+          "start": 35.777,
+          "end": 36.027
+        },
+        {
+          "text": "마세요?",
+          "start": 36.027,
+          "end": 36.33
+        },
+        {
+          "text": "누가",
+          "start": 36.877,
+          "end": 37.127
+        },
+        {
+          "text": "이걸",
+          "start": 37.127,
+          "end": 37.427
+        },
+        {
+          "text": "보냈어?",
+          "start": 37.427,
+          "end": 37.9737
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 65.7,
+      "trim_end_ms": 285.0,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.6267,
+      "source_sha256": "2d88722628d7f548f52495f4bd49ea26badc39e6abb46a411f8f91b88ffb88da"
+    },
+    {
+      "id": "t1_14",
+      "speaker": "진아",
+      "text": "민수. 내가 부케 받으면, 거기서 반지 꺼내려고.",
+      "start": 38.3737,
+      "end": 41.9787,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "민수.",
+          "start": 38.39,
+          "end": 38.86
+        },
+        {
+          "text": "내가",
+          "start": 39.29,
+          "end": 39.59
+        },
+        {
+          "text": "부케",
+          "start": 39.59,
+          "end": 39.89
+        },
+        {
+          "text": "받으면,",
+          "start": 39.89,
+          "end": 40.323
+        },
+        {
+          "text": "거기서",
+          "start": 40.54,
+          "end": 40.89
+        },
+        {
+          "text": "반지",
+          "start": 40.89,
+          "end": 41.34
+        },
+        {
+          "text": "꺼내려고.",
+          "start": 41.34,
+          "end": 41.9787
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.65
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.07,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 17.7,
+      "trim_end_ms": 231.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "590150306a9865f852cb35e5283742a922b52ad3d768d1f4c8edd82390856f85"
+    },
+    {
+      "id": "t1_15",
+      "speaker": "소연",
+      "text": "잠깐. 내 결혼식에서? 나한텐 말도 안 했는데?",
+      "start": 42.0987,
+      "end": 45.2897,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "잠깐.",
+          "start": 42.137,
+          "end": 42.588
+        },
+        {
+          "text": "내",
+          "start": 42.687,
+          "end": 42.987
+        },
+        {
+          "text": "결혼식에서?",
+          "start": 42.987,
+          "end": 43.556
+        },
+        {
+          "text": "나한텐",
+          "start": 43.987,
+          "end": 44.437
+        },
+        {
+          "text": "말도",
+          "start": 44.437,
+          "end": 44.737
+        },
+        {
+          "text": "안",
+          "start": 44.737,
+          "end": 44.837
+        },
+        {
+          "text": "했는데?",
+          "start": 44.837,
+          "end": 45.2897
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "angry",
+        "emotion_intensity": 0.62
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.14,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 65.7,
+      "trim_end_ms": 205.3,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.8929,
+      "source_sha256": "6308d1456a3f5b5c159f57b9394d673c4df678fe19abeafdeba24589fbc32093"
+    },
+    {
+      "id": "t1_16",
+      "speaker": "진아",
+      "text": "나한테도. 싫으면, 거기서 다 듣게 말하라고?",
+      "start": 45.4097,
+      "end": 48.999,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "나한테도.",
+          "start": 45.439,
+          "end": 46.134
+        },
+        {
+          "text": "싫으면,",
+          "start": 46.336,
+          "end": 46.791
+        },
+        {
+          "text": "거기서",
+          "start": 47.036,
+          "end": 47.736
+        },
+        {
+          "text": "다",
+          "start": 47.736,
+          "end": 47.936
+        },
+        {
+          "text": "듣게",
+          "start": 47.936,
+          "end": 48.286
+        },
+        {
+          "text": "말하라고?",
+          "start": 48.286,
+          "end": 48.999
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.65
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 53.7,
+      "trim_end_ms": 304.5,
+      "intraline_silence_trim_ms": 403.0,
+      "linear_gain": 2.2,
+      "source_sha256": "e3bd543d9b784be78815820855f81892fae5153782ba9b42c1c757bf4e499f3e"
+    },
+    {
+      "id": "t1_17",
+      "speaker": "소연",
+      "text": "꽃 하나 받는데 식을 두 번 할 뻔했네.",
+      "start": 49.119,
+      "end": 51.7043,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "꽃",
+          "start": 49.119,
+          "end": 49.3073
+        },
+        {
+          "text": "하나",
+          "start": 49.3073,
+          "end": 49.5573
+        },
+        {
+          "text": "받는데",
+          "start": 49.5573,
+          "end": 50.3573
+        },
+        {
+          "text": "식을",
+          "start": 50.3573,
+          "end": 50.7073
+        },
+        {
+          "text": "두",
+          "start": 50.7073,
+          "end": 50.8573
+        },
+        {
+          "text": "번",
+          "start": 50.8573,
+          "end": 50.9573
+        },
+        {
+          "text": "할",
+          "start": 50.9573,
+          "end": 51.1073
+        },
+        {
+          "text": "뻔했네.",
+          "start": 51.1073,
+          "end": 51.7043
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "happy",
+        "emotion_intensity": 0.45
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.11,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 242.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.7863,
+      "source_sha256": "48153717046ce120bd0f1c79e16d69bcafae7294ac83504e619a73591f19a9e3"
+    },
+    {
+      "id": "t1_18",
+      "speaker": "진아",
+      "text": "근데 너. 그건 왜 자꾸 숨겨?",
+      "start": 51.8243,
+      "end": 53.9323,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "근데",
+          "start": 51.8243,
+          "end": 52.1067
+        },
+        {
+          "text": "너.",
+          "start": 52.1067,
+          "end": 52.3737
+        },
+        {
+          "text": "그건",
+          "start": 52.8047,
+          "end": 53.1047
+        },
+        {
+          "text": "왜",
+          "start": 53.1047,
+          "end": 53.2547
+        },
+        {
+          "text": "자꾸",
+          "start": 53.2547,
+          "end": 53.5547
+        },
+        {
+          "text": "숨겨?",
+          "start": 53.5547,
+          "end": 53.9323
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 296.9,
+      "intraline_silence_trim_ms": 52.0,
+      "linear_gain": 1.6352,
+      "source_sha256": "acedba687be4f7507b4bb3b211067e06a7ed8f6a390685004bdc7a445c032d3c"
+    },
+    {
+      "id": "t1_19",
+      "speaker": "소연",
+      "text": "이거? 다시 던져?",
+      "start": 54.0523,
+      "end": 55.2333,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "이거?",
+          "start": 54.0523,
+          "end": 54.3717
+        },
+        {
+          "text": "다시",
+          "start": 54.5697,
+          "end": 54.8697
+        },
+        {
+          "text": "던져?",
+          "start": 54.8697,
+          "end": 55.2333
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.4
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.05,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 259.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.7043,
+      "source_sha256": "eb809c048c27867047c7b2f0d735303e8b05ec85025a2b2c29f4028a130ffcc2"
+    },
+    {
+      "id": "t1_20",
+      "speaker": "진아",
+      "text": "아니. 손으로 줘.",
+      "start": 55.3533,
+      "end": 56.7717,
+      "gap_after": 0,
+      "words": [
+        {
+          "text": "아니.",
+          "start": 55.3547,
+          "end": 55.5397
+        },
+        {
+          "text": "손으로",
+          "start": 56.0547,
+          "end": 56.5047
+        },
+        {
+          "text": "줘.",
+          "start": 56.5047,
+          "end": 56.7717
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.45
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.05,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 260.2,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.5445,
+      "source_sha256": "ad8b1b1a1b72edebf4f3c38599b6d64ba6327220e53de5bd5950439f809673eb"
+    }
+  ]
+}

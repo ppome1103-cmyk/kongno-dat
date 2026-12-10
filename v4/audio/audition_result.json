@@ -1,0 +1,47 @@
+[
+  {
+    "actor": "희수",
+    "take": "test_01",
+    "tempo": 1.08,
+    "preset": "angry",
+    "duration": 2.731,
+    "voiced_pitch_Hz_quantiles_10_50_90": [
+      208.6,
+      263.7,
+      324.3
+    ],
+    "independent_status": "acoustic pitch + independent Whisper base (Korean, CPU int8); no human-listening claim",
+    "word_count": 6,
+    "independent_transcript": "아니 너 그 꽃 진짜 가져가게?"
+  },
+  {
+    "actor": "은경",
+    "take": "test_02",
+    "tempo": 1.06,
+    "preset": "tonedown",
+    "duration": 3.149,
+    "voiced_pitch_Hz_quantiles_10_50_90": [
+      170.0,
+      205.1,
+      291.0
+    ],
+    "independent_status": "acoustic pitch + independent Whisper base (Korean, CPU int8); no human-listening claim",
+    "word_count": 6,
+    "independent_transcript": "응, 난 그냥 꽃이 갖고 싶었어"
+  },
+  {
+    "actor": "다은",
+    "take": "test_03",
+    "tempo": 1.11,
+    "preset": "tonedown",
+    "duration": 2.339,
+    "voiced_pitch_Hz_quantiles_10_50_90": [
+      195.4,
+      247.4,
+      285.7
+    ],
+    "independent_status": "acoustic pitch + independent Whisper base (Korean, CPU int8); no human-listening claim",
+    "word_count": 5,
+    "independent_transcript": "어, 뒷통수가 아주 뒤에 있네요."
+  }
+]

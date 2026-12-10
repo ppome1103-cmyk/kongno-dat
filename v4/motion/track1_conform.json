@@ -1,0 +1,4508 @@
+{
+  "track": 1,
+  "title": "꽃은 갖고 싶어",
+  "duration": 57.06666666666667,
+  "palette": {
+    "소연": "#FFC19C",
+    "진아": "#95DED0",
+    "모서리": "#F38F72"
+  },
+  "lines": [
+    {
+      "id": "t1_01",
+      "speaker": "소연",
+      "text": "너, 일부러 안 받았지?",
+      "start": 0.05,
+      "end": 1.4803,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "너,",
+          "start": 0.0983,
+          "end": 0.2133
+        },
+        {
+          "text": "일부러",
+          "start": 0.2483,
+          "end": 0.6483
+        },
+        {
+          "text": "안",
+          "start": 0.6483,
+          "end": 0.8483
+        },
+        {
+          "text": "받았지?",
+          "start": 0.8483,
+          "end": 1.4803
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "angry",
+        "emotion_intensity": 0.56
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.09,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 251.2,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.4798,
+      "source_sha256": "1b1ea59c0c691822218fa8b3e00df216bd0d54d0977a5dd014843079cb1d8756",
+      "keyword": "일부러",
+      "subtitle_chunks": [
+        "너, 일부러 안 받았지?"
+      ],
+      "label": "신부 · 소연"
+    },
+    {
+      "id": "t1_02",
+      "speaker": "진아",
+      "text": "봤어? 나 손 뒤로 빼는 거.",
+      "start": 1.6003,
+      "end": 3.4923,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "봤어?",
+          "start": 1.6003,
+          "end": 2.0267
+        },
+        {
+          "text": "나",
+          "start": 2.3387,
+          "end": 2.5387
+        },
+        {
+          "text": "손",
+          "start": 2.5387,
+          "end": 2.6887
+        },
+        {
+          "text": "뒤로",
+          "start": 2.6887,
+          "end": 3.0387
+        },
+        {
+          "text": "빼는",
+          "start": 3.0387,
+          "end": 3.3387
+        },
+        {
+          "text": "거.",
+          "start": 3.3387,
+          "end": 3.4923
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.5
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 209.7,
+      "intraline_silence_trim_ms": 94.0,
+      "linear_gain": 1.746,
+      "source_sha256": "e3e6b7d680314278ab81411001e2f63b539adfbec150505646d444dac7d8de47",
+      "keyword": "손 뒤로",
+      "subtitle_chunks": [
+        "봤어?",
+        "나 손 뒤로 빼는 거."
+      ],
+      "label": "친구 · 진아"
+    },
+    {
+      "id": "t1_03",
+      "speaker": "소연",
+      "text": "다 봤지. 꽃이 네 구두에 딱 떨어졌잖아.",
+      "start": 3.6123,
+      "end": 8.1413,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "다",
+          "start": 3.6307,
+          "end": 3.8807
+        },
+        {
+          "text": "봤지.",
+          "start": 3.8807,
+          "end": 4.3327
+        },
+        {
+          "text": "꽃이",
+          "start": 5.0307,
+          "end": 5.5307
+        },
+        {
+          "text": "네",
+          "start": 5.5307,
+          "end": 6.0307
+        },
+        {
+          "text": "구두에",
+          "start": 6.0307,
+          "end": 6.7807
+        },
+        {
+          "text": "딱",
+          "start": 6.8807,
+          "end": 6.9807
+        },
+        {
+          "text": "떨어졌잖아.",
+          "start": 7.1307,
+          "end": 8.1413
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.65
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 208.5,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.3897,
+      "source_sha256": "464e7858a290fe80b59ea828a05da80828e2bf856773584785e2bd234a42343e",
+      "keyword": "구두",
+      "subtitle_chunks": [
+        "다 봤지.",
+        "꽃이 네 구두에",
+        "딱 떨어졌잖아."
+      ]
+    },
+    {
+      "id": "t1_04",
+      "speaker": "진아",
+      "text": "어디 봐. 많이 꺾였어?",
+      "start": 8.2613,
+      "end": 10.03,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "어디",
+          "start": 8.263,
+          "end": 8.563
+        },
+        {
+          "text": "봐.",
+          "start": 8.563,
+          "end": 8.869
+        },
+        {
+          "text": "많이",
+          "start": 9.237,
+          "end": 9.537
+        },
+        {
+          "text": "꺾였어?",
+          "start": 9.537,
+          "end": 10.03
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.52
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.07,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 275.3,
+      "intraline_silence_trim_ms": 76.0,
+      "linear_gain": 2.2,
+      "source_sha256": "4c2bd940d72c1679134cc066e0f023542ce5d62f36a15331c282ea4cd0956fc3",
+      "keyword": "꺾였어",
+      "subtitle_chunks": [
+        "어디 봐.",
+        "많이 꺾였어?"
+      ]
+    },
+    {
+      "id": "t1_05",
+      "speaker": "소연",
+      "text": "그게 궁금해? 너 이 색 좋아해서 꽃집을 두 군데나 갔어.",
+      "start": 10.15,
+      "end": 13.7033,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "그게",
+          "start": 10.15,
+          "end": 10.4493
+        },
+        {
+          "text": "궁금해?",
+          "start": 10.4493,
+          "end": 10.9993
+        },
+        {
+          "text": "너",
+          "start": 11.1553,
+          "end": 11.3423
+        },
+        {
+          "text": "이",
+          "start": 11.3423,
+          "end": 11.4923
+        },
+        {
+          "text": "색",
+          "start": 11.4923,
+          "end": 11.6923
+        },
+        {
+          "text": "좋아해서",
+          "start": 11.6923,
+          "end": 12.3923
+        },
+        {
+          "text": "꽃집을",
+          "start": 12.3923,
+          "end": 12.9423
+        },
+        {
+          "text": "두",
+          "start": 12.9423,
+          "end": 13.0923
+        },
+        {
+          "text": "군데나",
+          "start": 13.0923,
+          "end": 13.4423
+        },
+        {
+          "text": "갔어.",
+          "start": 13.4423,
+          "end": 13.7033
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "angry",
+        "emotion_intensity": 0.6
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.14,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 217.8,
+      "intraline_silence_trim_ms": 157.0,
+      "linear_gain": 1.3193,
+      "source_sha256": "9f9fce4c51c97b3f250dcd834bb10ce65cf380cf06d44abbf10f179a03b4831c",
+      "keyword": "두 군데",
+      "subtitle_chunks": [
+        "그게 궁금해?",
+        "너 이 색 좋아해서",
+        "꽃집을 두 군데나 갔어."
+      ]
+    },
+    {
+      "id": "t1_06",
+      "speaker": "진아",
+      "text": "알아. 나 그 꽃 진짜 갖고 싶어.",
+      "start": 13.8233,
+      "end": 16.1863,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "알아.",
+          "start": 13.8233,
+          "end": 14.1857
+        },
+        {
+          "text": "나",
+          "start": 14.6027,
+          "end": 14.8027
+        },
+        {
+          "text": "그",
+          "start": 14.8027,
+          "end": 15.0027
+        },
+        {
+          "text": "꽃",
+          "start": 15.0027,
+          "end": 15.2527
+        },
+        {
+          "text": "진짜",
+          "start": 15.2527,
+          "end": 15.5527
+        },
+        {
+          "text": "갖고",
+          "start": 15.5527,
+          "end": 15.8647
+        },
+        {
+          "text": "싶어.",
+          "start": 16.0027,
+          "end": 16.1863
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.6
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.07,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 255.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "1c4f43074400e8e51eb1384e4027a1b334fe0a05a143cffd28212380c67201d9",
+      "keyword": "갖고 싶어",
+      "subtitle_chunks": [
+        "알아. 나 그 꽃",
+        "진짜 갖고 싶어."
+      ]
+    },
+    {
+      "id": "t1_07",
+      "speaker": "소연",
+      "text": "갖고 싶은 애가 왜 이만큼 뒤로 가?",
+      "start": 16.3063,
+      "end": 18.9633,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "갖고",
+          "start": 16.3267,
+          "end": 16.6267
+        },
+        {
+          "text": "싶은",
+          "start": 16.6267,
+          "end": 16.9267
+        },
+        {
+          "text": "애가",
+          "start": 16.9267,
+          "end": 17.5767
+        },
+        {
+          "text": "왜",
+          "start": 17.5767,
+          "end": 17.7767
+        },
+        {
+          "text": "이만큼",
+          "start": 17.7767,
+          "end": 18.3267
+        },
+        {
+          "text": "뒤로",
+          "start": 18.3267,
+          "end": 18.6767
+        },
+        {
+          "text": "가?",
+          "start": 18.6767,
+          "end": 18.9633
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 65.7,
+      "trim_end_ms": 295.2,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.5932,
+      "source_sha256": "5aa4ec8bae13542f6b27d65ae2da812aec2198fc3b9189305b13995916c812db",
+      "keyword": "뒤로",
+      "subtitle_chunks": [
+        "갖고 싶은 애가",
+        "왜 이만큼 뒤로 가?"
+      ]
+    },
+    {
+      "id": "t1_08",
+      "speaker": "진아",
+      "text": "소연아. 꽃 던질 때, 다들 어디 보고 있었어?",
+      "start": 19.0833,
+      "end": 22.3073,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "소연아.",
+          "start": 19.0957,
+          "end": 19.6667
+        },
+        {
+          "text": "꽃",
+          "start": 19.8447,
+          "end": 20.0447
+        },
+        {
+          "text": "던질",
+          "start": 20.0447,
+          "end": 20.3947
+        },
+        {
+          "text": "때,",
+          "start": 20.3947,
+          "end": 20.6927
+        },
+        {
+          "text": "다들",
+          "start": 20.9947,
+          "end": 21.2447
+        },
+        {
+          "text": "어디",
+          "start": 21.2447,
+          "end": 21.5447
+        },
+        {
+          "text": "보고",
+          "start": 21.5447,
+          "end": 21.7947
+        },
+        {
+          "text": "있었어?",
+          "start": 21.7947,
+          "end": 22.3073
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.6
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 92.7,
+      "trim_end_ms": 253.5,
+      "intraline_silence_trim_ms": 151.0,
+      "linear_gain": 2.2,
+      "source_sha256": "4614672bda3d2496cad7500b254e2b93ba043126ef42bd28526520514d4be0e3",
+      "keyword": "어디",
+      "subtitle_chunks": [
+        "소연아. 꽃 던질 때,",
+        "다들 어디 보고 있었어?"
+      ]
+    },
+    {
+      "id": "t1_09",
+      "speaker": "소연",
+      "text": "나 아니야? 나 돈 주고 머리도 했는데?",
+      "start": 22.4273,
+      "end": 24.8377,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "나",
+          "start": 22.4273,
+          "end": 22.5667
+        },
+        {
+          "text": "아니야?",
+          "start": 22.5667,
+          "end": 22.8527
+        },
+        {
+          "text": "나",
+          "start": 23.2507,
+          "end": 23.4377
+        },
+        {
+          "text": "돈",
+          "start": 23.4377,
+          "end": 23.6377
+        },
+        {
+          "text": "주고",
+          "start": 23.6377,
+          "end": 23.9377
+        },
+        {
+          "text": "머리도",
+          "start": 23.9377,
+          "end": 24.2877
+        },
+        {
+          "text": "했는데?",
+          "start": 24.2877,
+          "end": 24.8377
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "happy",
+        "emotion_intensity": 0.48
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 263.2,
+      "intraline_silence_trim_ms": 79.0,
+      "linear_gain": 1.2203,
+      "source_sha256": "73a90268cc270682d0bfa2ef6cf891045f7c7ef2a87523693adf6fdc7995f8f8",
+      "keyword": "머리",
+      "subtitle_chunks": [
+        "나 아니야?",
+        "나 돈 주고",
+        "머리도 했는데?"
+      ]
+    },
+    {
+      "id": "t1_10",
+      "speaker": "진아",
+      "text": "너한텐 기사님 하나. 나한텐 폰이 쫙 올라오더라.",
+      "start": 24.9577,
+      "end": 28.1847,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "너한텐",
+          "start": 24.978,
+          "end": 25.478
+        },
+        {
+          "text": "기사님",
+          "start": 25.478,
+          "end": 25.928
+        },
+        {
+          "text": "하나.",
+          "start": 25.928,
+          "end": 26.087
+        },
+        {
+          "text": "나한텐",
+          "start": 26.386,
+          "end": 26.836
+        },
+        {
+          "text": "폰이",
+          "start": 26.836,
+          "end": 27.336
+        },
+        {
+          "text": "쫙",
+          "start": 27.336,
+          "end": 27.586
+        },
+        {
+          "text": "올라오더라.",
+          "start": 27.586,
+          "end": 28.1847
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 53.7,
+      "trim_end_ms": 220.2,
+      "intraline_silence_trim_ms": 142.0,
+      "linear_gain": 1.5201,
+      "source_sha256": "4d8de5a8648d6ff4c76b974256760592ebefbb8538b8ed9374a92b491f60149e",
+      "keyword": "나한텐",
+      "subtitle_chunks": [
+        "너한텐 기사님 하나.",
+        "나한텐 폰이",
+        "쫙 올라오더라."
+      ]
+    },
+    {
+      "id": "t1_11",
+      "speaker": "소연",
+      "text": "받는 거 찍어 주려고 그랬겠지.",
+      "start": 28.3047,
+      "end": 30.4517,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "받는",
+          "start": 28.326,
+          "end": 28.676
+        },
+        {
+          "text": "거",
+          "start": 28.676,
+          "end": 28.876
+        },
+        {
+          "text": "찍어",
+          "start": 28.876,
+          "end": 29.176
+        },
+        {
+          "text": "주려고",
+          "start": 29.176,
+          "end": 29.576
+        },
+        {
+          "text": "그랬겠지.",
+          "start": 29.576,
+          "end": 30.4517
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.5
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 262.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.5547,
+      "source_sha256": "2c149d126abd662cd6bf3392e10f935a23a928f7ad2985986dbc276a451dc211",
+      "keyword": "찍어",
+      "subtitle_chunks": [
+        "받는 거 찍어 주려고",
+        "그랬겠지."
+      ]
+    },
+    {
+      "id": "t1_12",
+      "speaker": "진아",
+      "text": "나도 그랬어. 네 동생이 이거 보여 주기 전까진.",
+      "start": 30.5717,
+      "end": 35.2387,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "나도",
+          "start": 30.625,
+          "end": 30.925
+        },
+        {
+          "text": "그랬어.",
+          "start": 30.925,
+          "end": 31.507
+        },
+        {
+          "text": "네",
+          "start": 31.875,
+          "end": 31.988
+        },
+        {
+          "text": "동생이",
+          "start": 32.425,
+          "end": 32.975
+        },
+        {
+          "text": "이거",
+          "start": 32.975,
+          "end": 33.625
+        },
+        {
+          "text": "보여",
+          "start": 33.775,
+          "end": 34.075
+        },
+        {
+          "text": "주기",
+          "start": 34.075,
+          "end": 34.275
+        },
+        {
+          "text": "전까진.",
+          "start": 34.275,
+          "end": 35.2387
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.6
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.08,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 8.7,
+      "trim_end_ms": 223.0,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "97c9d1b3ae823cfec21266299e2d4d58b5fae36df3eeaef992d71d03e466e49f",
+      "keyword": "이거",
+      "subtitle_chunks": [
+        "나도 그랬어.",
+        "네 동생이 이거",
+        "보여 주기 전까진."
+      ]
+    },
+    {
+      "id": "t1_13",
+      "speaker": "소연",
+      "text": "영상 끄지 마세요? 누가 이걸 보냈어?",
+      "start": 35.3587,
+      "end": 37.9737,
+      "gap_after": 0.4,
+      "words": [
+        {
+          "text": "영상",
+          "start": 35.377,
+          "end": 35.777
+        },
+        {
+          "text": "끄지",
+          "start": 35.777,
+          "end": 36.027
+        },
+        {
+          "text": "마세요?",
+          "start": 36.027,
+          "end": 36.33
+        },
+        {
+          "text": "누가",
+          "start": 36.877,
+          "end": 37.127
+        },
+        {
+          "text": "이걸",
+          "start": 37.127,
+          "end": 37.427
+        },
+        {
+          "text": "보냈어?",
+          "start": 37.427,
+          "end": 37.9737
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 65.7,
+      "trim_end_ms": 285.0,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.6267,
+      "source_sha256": "2d88722628d7f548f52495f4bd49ea26badc39e6abb46a411f8f91b88ffb88da",
+      "keyword": "영상",
+      "subtitle_chunks": [
+        "영상 끄지 마세요?",
+        "누가 이걸 보냈어?"
+      ]
+    },
+    {
+      "id": "t1_14",
+      "speaker": "진아",
+      "text": "민수. 내가 부케 받으면, 거기서 반지 꺼내려고.",
+      "start": 38.3737,
+      "end": 41.9787,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "민수.",
+          "start": 38.39,
+          "end": 38.86
+        },
+        {
+          "text": "내가",
+          "start": 39.29,
+          "end": 39.59
+        },
+        {
+          "text": "부케",
+          "start": 39.59,
+          "end": 39.89
+        },
+        {
+          "text": "받으면,",
+          "start": 39.89,
+          "end": 40.323
+        },
+        {
+          "text": "거기서",
+          "start": 40.54,
+          "end": 40.89
+        },
+        {
+          "text": "반지",
+          "start": 40.89,
+          "end": 41.34
+        },
+        {
+          "text": "꺼내려고.",
+          "start": 41.34,
+          "end": 41.9787
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.65
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.07,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 17.7,
+      "trim_end_ms": 231.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "590150306a9865f852cb35e5283742a922b52ad3d768d1f4c8edd82390856f85",
+      "keyword": "반지",
+      "subtitle_chunks": [
+        "민수.",
+        "내가 부케 받으면,",
+        "거기서 반지 꺼내려고."
+      ]
+    },
+    {
+      "id": "t1_15",
+      "speaker": "소연",
+      "text": "잠깐. 내 결혼식에서? 나한텐 말도 안 했는데?",
+      "start": 42.0987,
+      "end": 45.2897,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "잠깐.",
+          "start": 42.137,
+          "end": 42.588
+        },
+        {
+          "text": "내",
+          "start": 42.687,
+          "end": 42.987
+        },
+        {
+          "text": "결혼식에서?",
+          "start": 42.987,
+          "end": 43.556
+        },
+        {
+          "text": "나한텐",
+          "start": 43.987,
+          "end": 44.437
+        },
+        {
+          "text": "말도",
+          "start": 44.437,
+          "end": 44.737
+        },
+        {
+          "text": "안",
+          "start": 44.737,
+          "end": 44.837
+        },
+        {
+          "text": "했는데?",
+          "start": 44.837,
+          "end": 45.2897
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "angry",
+        "emotion_intensity": 0.62
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.14,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 65.7,
+      "trim_end_ms": 205.3,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.8929,
+      "source_sha256": "6308d1456a3f5b5c159f57b9394d673c4df678fe19abeafdeba24589fbc32093",
+      "keyword": "내 결혼식",
+      "subtitle_chunks": [
+        "잠깐. 내 결혼식에서?",
+        "나한텐 말도 안 했는데?"
+      ]
+    },
+    {
+      "id": "t1_16",
+      "speaker": "진아",
+      "text": "나한테도. 싫으면, 거기서 다 듣게 말하라고?",
+      "start": 45.4097,
+      "end": 48.999,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "나한테도.",
+          "start": 45.439,
+          "end": 46.134
+        },
+        {
+          "text": "싫으면,",
+          "start": 46.336,
+          "end": 46.791
+        },
+        {
+          "text": "거기서",
+          "start": 47.036,
+          "end": 47.736
+        },
+        {
+          "text": "다",
+          "start": 47.736,
+          "end": 47.936
+        },
+        {
+          "text": "듣게",
+          "start": 47.936,
+          "end": 48.286
+        },
+        {
+          "text": "말하라고?",
+          "start": 48.286,
+          "end": 48.999
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.65
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 53.7,
+      "trim_end_ms": 304.5,
+      "intraline_silence_trim_ms": 403.0,
+      "linear_gain": 2.2,
+      "source_sha256": "e3bd543d9b784be78815820855f81892fae5153782ba9b42c1c757bf4e499f3e",
+      "keyword": "다 듣게",
+      "subtitle_chunks": [
+        "나한테도. 싫으면,",
+        "거기서 다 듣게",
+        "말하라고?"
+      ]
+    },
+    {
+      "id": "t1_17",
+      "speaker": "소연",
+      "text": "꽃 하나 받는데 식을 두 번 할 뻔했네.",
+      "start": 49.119,
+      "end": 51.7043,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "꽃",
+          "start": 49.119,
+          "end": 49.3073
+        },
+        {
+          "text": "하나",
+          "start": 49.3073,
+          "end": 49.5573
+        },
+        {
+          "text": "받는데",
+          "start": 49.5573,
+          "end": 50.3573
+        },
+        {
+          "text": "식을",
+          "start": 50.3573,
+          "end": 50.7073
+        },
+        {
+          "text": "두",
+          "start": 50.7073,
+          "end": 50.8573
+        },
+        {
+          "text": "번",
+          "start": 50.8573,
+          "end": 50.9573
+        },
+        {
+          "text": "할",
+          "start": 50.9573,
+          "end": 51.1073
+        },
+        {
+          "text": "뻔했네.",
+          "start": 51.1073,
+          "end": 51.7043
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "happy",
+        "emotion_intensity": 0.45
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.11,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 242.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.7863,
+      "source_sha256": "48153717046ce120bd0f1c79e16d69bcafae7294ac83504e619a73591f19a9e3",
+      "keyword": "두 번",
+      "subtitle_chunks": [
+        "꽃 하나 받는데",
+        "식을 두 번 할 뻔했네."
+      ]
+    },
+    {
+      "id": "t1_18",
+      "speaker": "진아",
+      "text": "근데 너. 그건 왜 자꾸 숨겨?",
+      "start": 51.8243,
+      "end": 53.9323,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "근데",
+          "start": 51.8243,
+          "end": 52.1067
+        },
+        {
+          "text": "너.",
+          "start": 52.1067,
+          "end": 52.3737
+        },
+        {
+          "text": "그건",
+          "start": 52.8047,
+          "end": 53.1047
+        },
+        {
+          "text": "왜",
+          "start": 53.1047,
+          "end": 53.2547
+        },
+        {
+          "text": "자꾸",
+          "start": 53.2547,
+          "end": 53.5547
+        },
+        {
+          "text": "숨겨?",
+          "start": 53.5547,
+          "end": 53.9323
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 296.9,
+      "intraline_silence_trim_ms": 52.0,
+      "linear_gain": 1.6352,
+      "source_sha256": "acedba687be4f7507b4bb3b211067e06a7ed8f6a390685004bdc7a445c032d3c",
+      "keyword": "숨겨",
+      "subtitle_chunks": [
+        "근데 너.",
+        "그건 왜 자꾸 숨겨?"
+      ]
+    },
+    {
+      "id": "t1_19",
+      "speaker": "소연",
+      "text": "이거? 다시 던져?",
+      "start": 54.0523,
+      "end": 55.2333,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "이거?",
+          "start": 54.0523,
+          "end": 54.3717
+        },
+        {
+          "text": "다시",
+          "start": 54.5697,
+          "end": 54.8697
+        },
+        {
+          "text": "던져?",
+          "start": 54.8697,
+          "end": 55.2333
+        }
+      ],
+      "actor": {
+        "eng": "Heesu",
+        "kor": "희수"
+      },
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.4
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.05,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 259.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.7043,
+      "source_sha256": "eb809c048c27867047c7b2f0d735303e8b05ec85025a2b2c29f4028a130ffcc2",
+      "keyword": "다시",
+      "subtitle_chunks": [
+        "이거?",
+        "다시 던져?"
+      ]
+    },
+    {
+      "id": "t1_20",
+      "speaker": "진아",
+      "text": "아니. 손으로 줘.",
+      "start": 55.3533,
+      "end": 56.7717,
+      "gap_after": 0,
+      "words": [
+        {
+          "text": "아니.",
+          "start": 55.3547,
+          "end": 55.5397
+        },
+        {
+          "text": "손으로",
+          "start": 56.0547,
+          "end": 56.5047
+        },
+        {
+          "text": "줘.",
+          "start": 56.5047,
+          "end": 56.7717
+        }
+      ],
+      "actor": {
+        "eng": "Eunkyung",
+        "kor": "은경"
+      },
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.45
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.05,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 260.2,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.5445,
+      "source_sha256": "ad8b1b1a1b72edebf4f3c38599b6d64ba6327220e53de5bd5950439f809673eb",
+      "keyword": "손으로",
+      "subtitle_chunks": [
+        "아니.",
+        "손으로 줘."
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "T1S01",
+      "start": 0.0,
+      "plate": "../visual/track1/plates/A01.png",
+      "focus": [
+        0.55,
+        0.3
+      ],
+      "move": "tilt_down",
+      "acting": "lean",
+      "zoom": 1.025,
+      "subject_poly": [
+        [
+          0,
+          0.6
+        ],
+        [
+          0.02,
+          0.4
+        ],
+        [
+          0.12,
+          0.24
+        ],
+        [
+          0.14,
+          0.13
+        ],
+        [
+          0.2,
+          0.06
+        ],
+        [
+          0.34,
+          0.011
+        ],
+        [
+          0.53,
+          0
+        ],
+        [
+          0.68,
+          0.014
+        ],
+        [
+          0.82,
+          0.074
+        ],
+        [
+          0.88,
+          0.146
+        ],
+        [
+          0.9,
+          0.235
+        ],
+        [
+          0.91,
+          0.31
+        ],
+        [
+          0.91,
+          0.34
+        ],
+        [
+          0.9,
+          0.38
+        ],
+        [
+          0.85,
+          0.42
+        ],
+        [
+          0.83,
+          0.47
+        ],
+        [
+          0.73,
+          0.5
+        ],
+        [
+          0.69,
+          0.55
+        ],
+        [
+          0.82,
+          0.6
+        ],
+        [
+          0.9,
+          0.63
+        ],
+        [
+          1,
+          0.67
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "nod",
+          "center": [
+            0.64,
+            0.38
+          ],
+          "radii": [
+            0.27,
+            0.16
+          ],
+          "shift": [
+            0.002,
+            0.003
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T1S02",
+      "start": 1.6,
+      "plate": "../visual/track1/plates/A02.png",
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "right",
+      "acting": "recoil",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0.15,
+          1
+        ],
+        [
+          0.076,
+          0.89
+        ],
+        [
+          0.035,
+          0.74
+        ],
+        [
+          0,
+          0.67
+        ],
+        [
+          0.02,
+          0.59
+        ],
+        [
+          0.048,
+          0.51
+        ],
+        [
+          0.104,
+          0.47
+        ],
+        [
+          0.22,
+          0.439
+        ],
+        [
+          0.29,
+          0.414
+        ],
+        [
+          0.31,
+          0.391
+        ],
+        [
+          0.247,
+          0.4
+        ],
+        [
+          0.203,
+          0.39
+        ],
+        [
+          0.174,
+          0.369
+        ],
+        [
+          0.17,
+          0.277
+        ],
+        [
+          0.192,
+          0.175
+        ],
+        [
+          0.24,
+          0.102
+        ],
+        [
+          0.31,
+          0.045
+        ],
+        [
+          0.43,
+          0.012
+        ],
+        [
+          0.54,
+          0.01
+        ],
+        [
+          0.67,
+          0.035
+        ],
+        [
+          0.735,
+          0.095
+        ],
+        [
+          0.788,
+          0.175
+        ],
+        [
+          0.802,
+          0.252
+        ],
+        [
+          0.796,
+          0.317
+        ],
+        [
+          0.763,
+          0.38
+        ],
+        [
+          0.699,
+          0.408
+        ],
+        [
+          0.631,
+          0.405
+        ],
+        [
+          0.609,
+          0.436
+        ],
+        [
+          0.678,
+          0.494
+        ],
+        [
+          0.753,
+          0.52
+        ],
+        [
+          0.837,
+          0.546
+        ],
+        [
+          0.937,
+          0.58
+        ],
+        [
+          0.973,
+          0.67
+        ],
+        [
+          1,
+          0.756
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "T1S03",
+      "start": 3.6,
+      "plate": "../visual/track1/plates/A03.png",
+      "focus": [
+        0.15,
+        0.62
+      ],
+      "move": "tilt_down",
+      "acting": "none",
+      "zoom": 1.94,
+      "subject_poly": [
+        [
+          0.01,
+          0.81
+        ],
+        [
+          0.08,
+          0.76
+        ],
+        [
+          0.14,
+          0.7
+        ],
+        [
+          0.28,
+          0.64
+        ],
+        [
+          0.35,
+          0.61
+        ],
+        [
+          0.34,
+          0.55
+        ],
+        [
+          0.4,
+          0.46
+        ],
+        [
+          0.52,
+          0.44
+        ],
+        [
+          0.64,
+          0.45
+        ],
+        [
+          0.79,
+          0.45
+        ],
+        [
+          0.95,
+          0.53
+        ],
+        [
+          0.88,
+          0.61
+        ],
+        [
+          0.8,
+          0.71
+        ],
+        [
+          0.65,
+          0.74
+        ],
+        [
+          0.51,
+          0.77
+        ],
+        [
+          0.58,
+          0.82
+        ],
+        [
+          0.73,
+          0.87
+        ],
+        [
+          0.8,
+          0.94
+        ],
+        [
+          0.61,
+          0.9
+        ],
+        [
+          0.5,
+          0.86
+        ],
+        [
+          0.34,
+          0.8
+        ],
+        [
+          0.21,
+          0.82
+        ],
+        [
+          0.08,
+          0.89
+        ],
+        [
+          0,
+          0.9
+        ]
+      ],
+      "offset_x": 0.197,
+      "offset_y": -0.052
+    },
+    {
+      "id": "T1S04",
+      "start": 6.033333333333333,
+      "plate": "../visual/track1/plates/A03.png",
+      "focus": [
+        0.41,
+        0.66
+      ],
+      "move": "drop",
+      "acting": "pass",
+      "zoom": 1.12,
+      "subject_poly": [
+        [
+          0.01,
+          0.81
+        ],
+        [
+          0.08,
+          0.76
+        ],
+        [
+          0.14,
+          0.7
+        ],
+        [
+          0.28,
+          0.64
+        ],
+        [
+          0.35,
+          0.61
+        ],
+        [
+          0.34,
+          0.55
+        ],
+        [
+          0.4,
+          0.46
+        ],
+        [
+          0.52,
+          0.44
+        ],
+        [
+          0.64,
+          0.45
+        ],
+        [
+          0.79,
+          0.45
+        ],
+        [
+          0.95,
+          0.53
+        ],
+        [
+          0.88,
+          0.61
+        ],
+        [
+          0.8,
+          0.71
+        ],
+        [
+          0.65,
+          0.74
+        ],
+        [
+          0.51,
+          0.77
+        ],
+        [
+          0.58,
+          0.82
+        ],
+        [
+          0.73,
+          0.87
+        ],
+        [
+          0.8,
+          0.94
+        ],
+        [
+          0.61,
+          0.9
+        ],
+        [
+          0.5,
+          0.86
+        ],
+        [
+          0.34,
+          0.8
+        ],
+        [
+          0.21,
+          0.82
+        ],
+        [
+          0.08,
+          0.89
+        ],
+        [
+          0,
+          0.9
+        ]
+      ],
+      "offset_y": -0.016
+    },
+    {
+      "id": "T1S05",
+      "start": 8.266666666666667,
+      "plate": "../visual/track1/plates/A04.png",
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "move": "swivel",
+      "acting": "pass",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0,
+          0
+        ],
+        [
+          0.32,
+          0
+        ],
+        [
+          0.56,
+          0.1
+        ],
+        [
+          0.56,
+          0.22
+        ],
+        [
+          0.65,
+          0.29
+        ],
+        [
+          0.76,
+          0.36
+        ],
+        [
+          0.82,
+          0.43
+        ],
+        [
+          0.8,
+          0.52
+        ],
+        [
+          0.7,
+          0.58
+        ],
+        [
+          0.53,
+          0.59
+        ],
+        [
+          0.45,
+          0.57
+        ],
+        [
+          0.34,
+          0.6
+        ],
+        [
+          0.34,
+          0.67
+        ],
+        [
+          0.48,
+          0.72
+        ],
+        [
+          0.7,
+          0.86
+        ],
+        [
+          0.91,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "T1S06",
+      "start": 10.133333333333333,
+      "plate": "../visual/track1/plates/A06.png",
+      "focus": [
+        0.45,
+        0.37
+      ],
+      "move": "press",
+      "acting": "nod",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0.5
+        ],
+        [
+          0.085,
+          0.29
+        ],
+        [
+          0.15,
+          0.16
+        ],
+        [
+          0.25,
+          0.08
+        ],
+        [
+          0.36,
+          0.035
+        ],
+        [
+          0.49,
+          0.025
+        ],
+        [
+          0.65,
+          0.036
+        ],
+        [
+          0.79,
+          0.085
+        ],
+        [
+          0.86,
+          0.16
+        ],
+        [
+          0.89,
+          0.22
+        ],
+        [
+          0.9,
+          0.29
+        ],
+        [
+          0.935,
+          0.36
+        ],
+        [
+          0.89,
+          0.38
+        ],
+        [
+          0.88,
+          0.45
+        ],
+        [
+          0.83,
+          0.5
+        ],
+        [
+          0.71,
+          0.53
+        ],
+        [
+          0.73,
+          0.62
+        ],
+        [
+          0.94,
+          0.69
+        ],
+        [
+          1,
+          0.73
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "nod",
+          "center": [
+            0.61,
+            0.38
+          ],
+          "radii": [
+            0.33,
+            0.2
+          ],
+          "shift": [
+            -0.003,
+            -0.005
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T1S07",
+      "start": 12.166666666666666,
+      "plate": "../visual/track1/plates/A04.png",
+      "focus": [
+        0.62,
+        0.47
+      ],
+      "move": "left",
+      "acting": "pass",
+      "zoom": 1.37,
+      "subject_poly": [
+        [
+          0,
+          0
+        ],
+        [
+          0.32,
+          0
+        ],
+        [
+          0.56,
+          0.1
+        ],
+        [
+          0.56,
+          0.22
+        ],
+        [
+          0.65,
+          0.29
+        ],
+        [
+          0.76,
+          0.36
+        ],
+        [
+          0.82,
+          0.43
+        ],
+        [
+          0.8,
+          0.52
+        ],
+        [
+          0.7,
+          0.58
+        ],
+        [
+          0.53,
+          0.59
+        ],
+        [
+          0.45,
+          0.57
+        ],
+        [
+          0.34,
+          0.6
+        ],
+        [
+          0.34,
+          0.67
+        ],
+        [
+          0.48,
+          0.72
+        ],
+        [
+          0.7,
+          0.86
+        ],
+        [
+          0.91,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "moveback",
+          "center": [
+            0.55,
+            0.46
+          ],
+          "radii": [
+            0.26,
+            0.16
+          ],
+          "shift": [
+            0.008,
+            0.0015
+          ]
+        }
+      ],
+      "offset_x": -0.035
+    },
+    {
+      "id": "T1S08",
+      "start": 13.833333333333334,
+      "plate": "../visual/track1/plates/A13.png",
+      "focus": [
+        0.5,
+        0.415
+      ],
+      "move": "withdraw",
+      "acting": "lean",
+      "zoom": 1.04,
+      "subject_poly": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0.57
+        ],
+        [
+          0.03,
+          0.48
+        ],
+        [
+          0.09,
+          0.45
+        ],
+        [
+          0.25,
+          0.418
+        ],
+        [
+          0.33,
+          0.417
+        ],
+        [
+          0.29,
+          0.385
+        ],
+        [
+          0.19,
+          0.371
+        ],
+        [
+          0.16,
+          0.315
+        ],
+        [
+          0.18,
+          0.2
+        ],
+        [
+          0.22,
+          0.12
+        ],
+        [
+          0.28,
+          0.066
+        ],
+        [
+          0.43,
+          0.02
+        ],
+        [
+          0.6,
+          0.02
+        ],
+        [
+          0.69,
+          0.062
+        ],
+        [
+          0.73,
+          0.133
+        ],
+        [
+          0.751,
+          0.206
+        ],
+        [
+          0.736,
+          0.28
+        ],
+        [
+          0.756,
+          0.34
+        ],
+        [
+          0.745,
+          0.374
+        ],
+        [
+          0.7,
+          0.4
+        ],
+        [
+          0.67,
+          0.414
+        ],
+        [
+          0.745,
+          0.436
+        ],
+        [
+          0.87,
+          0.446
+        ],
+        [
+          0.98,
+          0.48
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "T1S09",
+      "start": 16.3,
+      "plate": "../visual/track1/plates/A05.png",
+      "focus": [
+        0.45,
+        0.4
+      ],
+      "move": "right",
+      "acting": "recoil",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0,
+          0.396
+        ],
+        [
+          0.057,
+          0.375
+        ],
+        [
+          0.104,
+          0.351
+        ],
+        [
+          0.152,
+          0.337
+        ],
+        [
+          0.114,
+          0.326
+        ],
+        [
+          0.07,
+          0.324
+        ],
+        [
+          0.037,
+          0.31
+        ],
+        [
+          0.04,
+          0.242
+        ],
+        [
+          0.065,
+          0.19
+        ],
+        [
+          0.123,
+          0.16
+        ],
+        [
+          0.22,
+          0.147
+        ],
+        [
+          0.312,
+          0.15
+        ],
+        [
+          0.348,
+          0.177
+        ],
+        [
+          0.36,
+          0.223
+        ],
+        [
+          0.344,
+          0.271
+        ],
+        [
+          0.31,
+          0.301
+        ],
+        [
+          0.274,
+          0.323
+        ],
+        [
+          0.272,
+          0.348
+        ],
+        [
+          0.194,
+          0.369
+        ],
+        [
+          0.217,
+          0.404
+        ],
+        [
+          0.292,
+          0.447
+        ],
+        [
+          0.33,
+          0.49
+        ],
+        [
+          0.36,
+          0.56
+        ],
+        [
+          0.39,
+          0.617
+        ],
+        [
+          0.403,
+          0.687
+        ],
+        [
+          0.389,
+          0.784
+        ],
+        [
+          0.376,
+          0.88
+        ],
+        [
+          0.374,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "T1S10",
+      "start": 19.066666666666666,
+      "plate": "../visual/track1/plates/A09.png",
+      "focus": [
+        0.44,
+        0.37
+      ],
+      "move": "tilt_up",
+      "acting": "lean",
+      "zoom": 1.01,
+      "subject_poly": [
+        [
+          0,
+          0.725
+        ],
+        [
+          0.14,
+          0.67
+        ],
+        [
+          0.3,
+          0.63
+        ],
+        [
+          0.34,
+          0.59
+        ],
+        [
+          0.24,
+          0.59
+        ],
+        [
+          0.13,
+          0.55
+        ],
+        [
+          0.06,
+          0.46
+        ],
+        [
+          0.055,
+          0.32
+        ],
+        [
+          0.11,
+          0.18
+        ],
+        [
+          0.2,
+          0.09
+        ],
+        [
+          0.33,
+          0.035
+        ],
+        [
+          0.53,
+          0.015
+        ],
+        [
+          0.69,
+          0.03
+        ],
+        [
+          0.84,
+          0.09
+        ],
+        [
+          0.94,
+          0.19
+        ],
+        [
+          0.99,
+          0.3
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          0.91,
+          0.56
+        ],
+        [
+          0.84,
+          0.58
+        ],
+        [
+          0.8,
+          0.62
+        ],
+        [
+          0.84,
+          0.72
+        ],
+        [
+          1,
+          0.82
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "T1S11",
+      "start": 20.9,
+      "plate": "../visual/track1/plates/A07.png",
+      "focus": [
+        0.49,
+        0.43
+      ],
+      "move": "rack",
+      "acting": "pass",
+      "zoom": 1.04,
+      "subject_poly": [
+        [
+          0,
+          0.49
+        ],
+        [
+          0.065,
+          0.48
+        ],
+        [
+          0.125,
+          0.54
+        ],
+        [
+          0.17,
+          0.54
+        ],
+        [
+          0.17,
+          0.51
+        ],
+        [
+          0.27,
+          0.5
+        ],
+        [
+          0.285,
+          0.63
+        ],
+        [
+          0.298,
+          0.66
+        ],
+        [
+          0.326,
+          0.7
+        ],
+        [
+          0.366,
+          0.73
+        ],
+        [
+          0.445,
+          0.66
+        ],
+        [
+          0.47,
+          0.59
+        ],
+        [
+          0.58,
+          0.59
+        ],
+        [
+          0.6,
+          0.65
+        ],
+        [
+          0.66,
+          0.63
+        ],
+        [
+          0.71,
+          0.62
+        ],
+        [
+          0.77,
+          0.63
+        ],
+        [
+          0.84,
+          0.7
+        ],
+        [
+          0.91,
+          0.69
+        ],
+        [
+          0.93,
+          0.66
+        ],
+        [
+          0.92,
+          0.63
+        ],
+        [
+          0.93,
+          0.55
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "T1S12",
+      "start": 22.433333333333334,
+      "plate": "../visual/track1/plates/A06.png",
+      "focus": [
+        0.7,
+        0.33
+      ],
+      "move": "doubt",
+      "acting": "nod",
+      "zoom": 1.1,
+      "subject_poly": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0.5
+        ],
+        [
+          0.085,
+          0.29
+        ],
+        [
+          0.15,
+          0.16
+        ],
+        [
+          0.25,
+          0.08
+        ],
+        [
+          0.36,
+          0.035
+        ],
+        [
+          0.49,
+          0.025
+        ],
+        [
+          0.65,
+          0.036
+        ],
+        [
+          0.79,
+          0.085
+        ],
+        [
+          0.86,
+          0.16
+        ],
+        [
+          0.89,
+          0.22
+        ],
+        [
+          0.9,
+          0.29
+        ],
+        [
+          0.935,
+          0.36
+        ],
+        [
+          0.89,
+          0.38
+        ],
+        [
+          0.88,
+          0.45
+        ],
+        [
+          0.83,
+          0.5
+        ],
+        [
+          0.71,
+          0.53
+        ],
+        [
+          0.73,
+          0.62
+        ],
+        [
+          0.94,
+          0.69
+        ],
+        [
+          1,
+          0.73
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "nod",
+          "center": [
+            0.69,
+            0.42
+          ],
+          "radii": [
+            0.28,
+            0.11
+          ],
+          "shift": [
+            0.003,
+            0.002
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T1S13",
+      "start": 24.966666666666665,
+      "plate": "../visual/track1/plates/A07.png",
+      "focus": [
+        0.41,
+        0.67
+      ],
+      "move": "slide_l",
+      "acting": "pass",
+      "zoom": 1.28,
+      "subject_poly": [
+        [
+          0,
+          0.49
+        ],
+        [
+          0.065,
+          0.48
+        ],
+        [
+          0.125,
+          0.54
+        ],
+        [
+          0.17,
+          0.54
+        ],
+        [
+          0.17,
+          0.51
+        ],
+        [
+          0.27,
+          0.5
+        ],
+        [
+          0.285,
+          0.63
+        ],
+        [
+          0.298,
+          0.66
+        ],
+        [
+          0.326,
+          0.7
+        ],
+        [
+          0.366,
+          0.73
+        ],
+        [
+          0.445,
+          0.66
+        ],
+        [
+          0.47,
+          0.59
+        ],
+        [
+          0.58,
+          0.59
+        ],
+        [
+          0.6,
+          0.65
+        ],
+        [
+          0.66,
+          0.63
+        ],
+        [
+          0.71,
+          0.62
+        ],
+        [
+          0.77,
+          0.63
+        ],
+        [
+          0.84,
+          0.7
+        ],
+        [
+          0.91,
+          0.69
+        ],
+        [
+          0.93,
+          0.66
+        ],
+        [
+          0.92,
+          0.63
+        ],
+        [
+          0.93,
+          0.55
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "offset_y": -0.06
+    },
+    {
+      "id": "T1S14",
+      "start": 26.766666666666666,
+      "plate": "../visual/track1/plates/A09.png",
+      "focus": [
+        0.47,
+        0.3
+      ],
+      "move": "left",
+      "acting": "lean",
+      "zoom": 1.3,
+      "subject_poly": [
+        [
+          0,
+          0.725
+        ],
+        [
+          0.14,
+          0.67
+        ],
+        [
+          0.3,
+          0.63
+        ],
+        [
+          0.34,
+          0.59
+        ],
+        [
+          0.24,
+          0.59
+        ],
+        [
+          0.13,
+          0.55
+        ],
+        [
+          0.06,
+          0.46
+        ],
+        [
+          0.055,
+          0.32
+        ],
+        [
+          0.11,
+          0.18
+        ],
+        [
+          0.2,
+          0.09
+        ],
+        [
+          0.33,
+          0.035
+        ],
+        [
+          0.53,
+          0.015
+        ],
+        [
+          0.69,
+          0.03
+        ],
+        [
+          0.84,
+          0.09
+        ],
+        [
+          0.94,
+          0.19
+        ],
+        [
+          0.99,
+          0.3
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          0.91,
+          0.56
+        ],
+        [
+          0.84,
+          0.58
+        ],
+        [
+          0.8,
+          0.62
+        ],
+        [
+          0.84,
+          0.72
+        ],
+        [
+          1,
+          0.82
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "offset_y": 0.034
+    },
+    {
+      "id": "T1S15",
+      "start": 28.3,
+      "plate": "../visual/track1/plates/A10.png",
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "press",
+      "acting": "nod",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0,
+          0.12
+        ],
+        [
+          0.16,
+          0.13
+        ],
+        [
+          0.23,
+          0.16
+        ],
+        [
+          0.26,
+          0.22
+        ],
+        [
+          0.29,
+          0.29
+        ],
+        [
+          0.34,
+          0.35
+        ],
+        [
+          0.31,
+          0.37
+        ],
+        [
+          0.29,
+          0.44
+        ],
+        [
+          0.22,
+          0.47
+        ],
+        [
+          0.14,
+          0.49
+        ],
+        [
+          0.13,
+          0.55
+        ],
+        [
+          0.19,
+          0.62
+        ],
+        [
+          0.27,
+          0.7
+        ],
+        [
+          0.34,
+          0.78
+        ],
+        [
+          0.42,
+          0.94
+        ],
+        [
+          0.47,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "T1S16",
+      "start": 30.6,
+      "plate": "../visual/track1/plates/A02.png",
+      "focus": [
+        0.66,
+        0.5
+      ],
+      "move": "right",
+      "acting": "lean",
+      "zoom": 1.08,
+      "subject_poly": [
+        [
+          0.15,
+          1
+        ],
+        [
+          0.076,
+          0.89
+        ],
+        [
+          0.035,
+          0.74
+        ],
+        [
+          0,
+          0.67
+        ],
+        [
+          0.02,
+          0.59
+        ],
+        [
+          0.048,
+          0.51
+        ],
+        [
+          0.104,
+          0.47
+        ],
+        [
+          0.22,
+          0.439
+        ],
+        [
+          0.29,
+          0.414
+        ],
+        [
+          0.31,
+          0.391
+        ],
+        [
+          0.247,
+          0.4
+        ],
+        [
+          0.203,
+          0.39
+        ],
+        [
+          0.174,
+          0.369
+        ],
+        [
+          0.17,
+          0.277
+        ],
+        [
+          0.192,
+          0.175
+        ],
+        [
+          0.24,
+          0.102
+        ],
+        [
+          0.31,
+          0.045
+        ],
+        [
+          0.43,
+          0.012
+        ],
+        [
+          0.54,
+          0.01
+        ],
+        [
+          0.67,
+          0.035
+        ],
+        [
+          0.735,
+          0.095
+        ],
+        [
+          0.788,
+          0.175
+        ],
+        [
+          0.802,
+          0.252
+        ],
+        [
+          0.796,
+          0.317
+        ],
+        [
+          0.763,
+          0.38
+        ],
+        [
+          0.699,
+          0.408
+        ],
+        [
+          0.631,
+          0.405
+        ],
+        [
+          0.609,
+          0.436
+        ],
+        [
+          0.678,
+          0.494
+        ],
+        [
+          0.753,
+          0.52
+        ],
+        [
+          0.837,
+          0.546
+        ],
+        [
+          0.937,
+          0.58
+        ],
+        [
+          0.973,
+          0.67
+        ],
+        [
+          1,
+          0.756
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "offset_x": 0.005,
+      "offset_y": -0.012
+    },
+    {
+      "id": "T1S17",
+      "start": 33.43333333333333,
+      "plate": "../visual/track1/plates/A08.png",
+      "focus": [
+        0.48,
+        0.39
+      ],
+      "move": "lock",
+      "acting": "none",
+      "zoom": 1.36,
+      "subject_poly": [
+        [
+          0,
+          0.84
+        ],
+        [
+          0.044,
+          0.773
+        ],
+        [
+          0.05,
+          0.608
+        ],
+        [
+          0.097,
+          0.51
+        ],
+        [
+          0.142,
+          0.459
+        ],
+        [
+          0.158,
+          0.4
+        ],
+        [
+          0.194,
+          0.38
+        ],
+        [
+          0.23,
+          0.392
+        ],
+        [
+          0.231,
+          0.17
+        ],
+        [
+          0.247,
+          0.141
+        ],
+        [
+          0.279,
+          0.132
+        ],
+        [
+          0.713,
+          0.132
+        ],
+        [
+          0.75,
+          0.141
+        ],
+        [
+          0.766,
+          0.16
+        ],
+        [
+          0.769,
+          0.385
+        ],
+        [
+          0.791,
+          0.386
+        ],
+        [
+          0.826,
+          0.396
+        ],
+        [
+          0.839,
+          0.418
+        ],
+        [
+          0.821,
+          0.446
+        ],
+        [
+          0.802,
+          0.457
+        ],
+        [
+          0.835,
+          0.483
+        ],
+        [
+          0.826,
+          0.522
+        ],
+        [
+          0.802,
+          0.535
+        ],
+        [
+          0.838,
+          0.558
+        ],
+        [
+          0.833,
+          0.587
+        ],
+        [
+          0.801,
+          0.603
+        ],
+        [
+          0.832,
+          0.625
+        ],
+        [
+          0.826,
+          0.663
+        ],
+        [
+          0.799,
+          0.68
+        ],
+        [
+          0.77,
+          0.685
+        ],
+        [
+          0.753,
+          0.718
+        ],
+        [
+          0.718,
+          0.732
+        ],
+        [
+          0.62,
+          0.734
+        ],
+        [
+          0.53,
+          0.777
+        ],
+        [
+          0.406,
+          0.85
+        ],
+        [
+          0.343,
+          0.898
+        ],
+        [
+          0.313,
+          0.945
+        ],
+        [
+          0.329,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "caption_anchor": [
+        495,
+        1434
+      ],
+      "evidence": {
+        "quad": [
+          [
+            0.269,
+            0.348
+          ],
+          [
+            0.739,
+            0.348
+          ],
+          [
+            0.739,
+            0.46
+          ],
+          [
+            0.269,
+            0.46
+          ]
+        ],
+        "color": "#332D2A",
+        "style": "incoming",
+        "text": [
+          "진아가 부케 받으면",
+          "영상 끄지 마세요"
+        ]
+      }
+    },
+    {
+      "id": "T1S18",
+      "start": 35.43333333333333,
+      "plate": "../visual/track1/plates/A10.png",
+      "focus": [
+        0.74,
+        0.35
+      ],
+      "move": "doubt",
+      "acting": "nod",
+      "zoom": 1.33,
+      "subject_poly": [
+        [
+          1,
+          0.15
+        ],
+        [
+          0.9,
+          0.14
+        ],
+        [
+          0.77,
+          0.15
+        ],
+        [
+          0.65,
+          0.2
+        ],
+        [
+          0.6,
+          0.26
+        ],
+        [
+          0.59,
+          0.31
+        ],
+        [
+          0.62,
+          0.36
+        ],
+        [
+          0.59,
+          0.4
+        ],
+        [
+          0.62,
+          0.43
+        ],
+        [
+          0.65,
+          0.47
+        ],
+        [
+          0.74,
+          0.5
+        ],
+        [
+          0.76,
+          0.54
+        ],
+        [
+          0.73,
+          0.58
+        ],
+        [
+          0.81,
+          0.65
+        ],
+        [
+          0.76,
+          0.78
+        ],
+        [
+          0.71,
+          0.95
+        ],
+        [
+          0.69,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "offset_x": -0.105,
+      "offset_y": 0.052
+    },
+    {
+      "id": "T1S19",
+      "start": 38.266666666666666,
+      "plate": "../visual/track1/plates/A09.png",
+      "focus": [
+        0.44,
+        0.37
+      ],
+      "move": "deadpan",
+      "acting": "lean",
+      "zoom": 1.02,
+      "subject_poly": [
+        [
+          0,
+          0.725
+        ],
+        [
+          0.14,
+          0.67
+        ],
+        [
+          0.3,
+          0.63
+        ],
+        [
+          0.34,
+          0.59
+        ],
+        [
+          0.24,
+          0.59
+        ],
+        [
+          0.13,
+          0.55
+        ],
+        [
+          0.06,
+          0.46
+        ],
+        [
+          0.055,
+          0.32
+        ],
+        [
+          0.11,
+          0.18
+        ],
+        [
+          0.2,
+          0.09
+        ],
+        [
+          0.33,
+          0.035
+        ],
+        [
+          0.53,
+          0.015
+        ],
+        [
+          0.69,
+          0.03
+        ],
+        [
+          0.84,
+          0.09
+        ],
+        [
+          0.94,
+          0.19
+        ],
+        [
+          0.99,
+          0.3
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          0.91,
+          0.56
+        ],
+        [
+          0.84,
+          0.58
+        ],
+        [
+          0.8,
+          0.62
+        ],
+        [
+          0.84,
+          0.72
+        ],
+        [
+          1,
+          0.82
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "nod",
+          "center": [
+            0.51,
+            0.46
+          ],
+          "radii": [
+            0.31,
+            0.19
+          ],
+          "shift": [
+            -0.003,
+            0.004
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T1S20",
+      "start": 40.36666666666667,
+      "plate": "../visual/track1/plates/A14.png",
+      "focus": [
+        0.52,
+        0.31
+      ],
+      "move": "press",
+      "acting": "lean",
+      "zoom": 1.03,
+      "subject_poly": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0.25
+        ],
+        [
+          0.061,
+          0.145
+        ],
+        [
+          0.11,
+          0.075
+        ],
+        [
+          0.23,
+          0.02
+        ],
+        [
+          0.31,
+          0
+        ],
+        [
+          0.53,
+          0
+        ],
+        [
+          0.68,
+          0.067
+        ],
+        [
+          0.74,
+          0.15
+        ],
+        [
+          0.76,
+          0.235
+        ],
+        [
+          0.79,
+          0.3
+        ],
+        [
+          0.75,
+          0.335
+        ],
+        [
+          0.726,
+          0.407
+        ],
+        [
+          0.652,
+          0.467
+        ],
+        [
+          0.596,
+          0.499
+        ],
+        [
+          0.601,
+          0.573
+        ],
+        [
+          0.68,
+          0.67
+        ],
+        [
+          0.73,
+          0.73
+        ],
+        [
+          0.86,
+          0.8
+        ],
+        [
+          0.903,
+          0.89
+        ],
+        [
+          0.905,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "blink",
+          "center": [
+            0.49,
+            0.269
+          ],
+          "radii": [
+            0.28,
+            0.075
+          ],
+          "amount": 0.38,
+          "seconds": 0.24,
+          "lead": 0.04,
+          "time": 40.89
+        }
+      ]
+    },
+    {
+      "id": "T1S21",
+      "start": 42.1,
+      "plate": "../visual/track1/plates/A06.png",
+      "focus": [
+        0.61,
+        0.31
+      ],
+      "move": "snap",
+      "acting": "recoil",
+      "zoom": 1.35,
+      "subject_poly": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0.5
+        ],
+        [
+          0.085,
+          0.29
+        ],
+        [
+          0.15,
+          0.16
+        ],
+        [
+          0.25,
+          0.08
+        ],
+        [
+          0.36,
+          0.035
+        ],
+        [
+          0.49,
+          0.025
+        ],
+        [
+          0.65,
+          0.036
+        ],
+        [
+          0.79,
+          0.085
+        ],
+        [
+          0.86,
+          0.16
+        ],
+        [
+          0.89,
+          0.22
+        ],
+        [
+          0.9,
+          0.29
+        ],
+        [
+          0.935,
+          0.36
+        ],
+        [
+          0.89,
+          0.38
+        ],
+        [
+          0.88,
+          0.45
+        ],
+        [
+          0.83,
+          0.5
+        ],
+        [
+          0.71,
+          0.53
+        ],
+        [
+          0.73,
+          0.62
+        ],
+        [
+          0.94,
+          0.69
+        ],
+        [
+          1,
+          0.73
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "blink",
+          "center": [
+            0.66,
+            0.3
+          ],
+          "radii": [
+            0.28,
+            0.065
+          ],
+          "amount": 0.48,
+          "seconds": 0.19,
+          "time": 42.687
+        }
+      ],
+      "offset_y": 0.02
+    },
+    {
+      "id": "T1S22",
+      "start": 43.86666666666667,
+      "plate": "../visual/track1/plates/A10.png",
+      "focus": [
+        0.76,
+        0.36
+      ],
+      "move": "pivot",
+      "acting": "lean",
+      "zoom": 1.24,
+      "subject_poly": [
+        [
+          1,
+          0.15
+        ],
+        [
+          0.9,
+          0.14
+        ],
+        [
+          0.77,
+          0.15
+        ],
+        [
+          0.65,
+          0.2
+        ],
+        [
+          0.6,
+          0.26
+        ],
+        [
+          0.59,
+          0.31
+        ],
+        [
+          0.62,
+          0.36
+        ],
+        [
+          0.59,
+          0.4
+        ],
+        [
+          0.62,
+          0.43
+        ],
+        [
+          0.65,
+          0.47
+        ],
+        [
+          0.74,
+          0.5
+        ],
+        [
+          0.76,
+          0.54
+        ],
+        [
+          0.73,
+          0.58
+        ],
+        [
+          0.81,
+          0.65
+        ],
+        [
+          0.76,
+          0.78
+        ],
+        [
+          0.71,
+          0.95
+        ],
+        [
+          0.69,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "offset_x": -0.028,
+      "offset_y": -0.023
+    },
+    {
+      "id": "T1S23",
+      "start": 45.4,
+      "plate": "../visual/track1/plates/A09.png",
+      "focus": [
+        0.42,
+        0.33
+      ],
+      "move": "press",
+      "acting": "nod",
+      "zoom": 1.19,
+      "subject_poly": [
+        [
+          0,
+          0.725
+        ],
+        [
+          0.14,
+          0.67
+        ],
+        [
+          0.3,
+          0.63
+        ],
+        [
+          0.34,
+          0.59
+        ],
+        [
+          0.24,
+          0.59
+        ],
+        [
+          0.13,
+          0.55
+        ],
+        [
+          0.06,
+          0.46
+        ],
+        [
+          0.055,
+          0.32
+        ],
+        [
+          0.11,
+          0.18
+        ],
+        [
+          0.2,
+          0.09
+        ],
+        [
+          0.33,
+          0.035
+        ],
+        [
+          0.53,
+          0.015
+        ],
+        [
+          0.69,
+          0.03
+        ],
+        [
+          0.84,
+          0.09
+        ],
+        [
+          0.94,
+          0.19
+        ],
+        [
+          0.99,
+          0.3
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          0.91,
+          0.56
+        ],
+        [
+          0.84,
+          0.58
+        ],
+        [
+          0.8,
+          0.62
+        ],
+        [
+          0.84,
+          0.72
+        ],
+        [
+          1,
+          0.82
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "offset_x": 0.023
+    },
+    {
+      "id": "T1S24",
+      "start": 47.4,
+      "plate": "../visual/track1/plates/A07.png",
+      "focus": [
+        0.4,
+        0.48
+      ],
+      "move": "slide_l",
+      "acting": "lean",
+      "zoom": 1.025,
+      "subject_poly": null,
+      "mask": "mattes/A07phones.png",
+      "crop": [
+        0.04,
+        0.33,
+        0.6,
+        0.89
+      ],
+      "caption_anchor": [
+        501,
+        1421
+      ]
+    },
+    {
+      "id": "T1S25",
+      "start": 49.13333333333333,
+      "plate": "../visual/track1/plates/A05.png",
+      "focus": [
+        0.42,
+        0.36
+      ],
+      "move": "right",
+      "acting": "nod",
+      "zoom": 1.08,
+      "subject_poly": [
+        [
+          0,
+          0.396
+        ],
+        [
+          0.057,
+          0.375
+        ],
+        [
+          0.104,
+          0.351
+        ],
+        [
+          0.152,
+          0.337
+        ],
+        [
+          0.114,
+          0.326
+        ],
+        [
+          0.07,
+          0.324
+        ],
+        [
+          0.037,
+          0.31
+        ],
+        [
+          0.04,
+          0.242
+        ],
+        [
+          0.065,
+          0.19
+        ],
+        [
+          0.123,
+          0.16
+        ],
+        [
+          0.22,
+          0.147
+        ],
+        [
+          0.312,
+          0.15
+        ],
+        [
+          0.348,
+          0.177
+        ],
+        [
+          0.36,
+          0.223
+        ],
+        [
+          0.344,
+          0.271
+        ],
+        [
+          0.31,
+          0.301
+        ],
+        [
+          0.274,
+          0.323
+        ],
+        [
+          0.272,
+          0.348
+        ],
+        [
+          0.194,
+          0.369
+        ],
+        [
+          0.217,
+          0.404
+        ],
+        [
+          0.292,
+          0.447
+        ],
+        [
+          0.33,
+          0.49
+        ],
+        [
+          0.36,
+          0.56
+        ],
+        [
+          0.39,
+          0.617
+        ],
+        [
+          0.403,
+          0.687
+        ],
+        [
+          0.389,
+          0.784
+        ],
+        [
+          0.376,
+          0.88
+        ],
+        [
+          0.374,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "offset_x": 0.012
+    },
+    {
+      "id": "T1S26",
+      "start": 51.833333333333336,
+      "plate": "../visual/track1/plates/A11.png",
+      "focus": [
+        0.43,
+        0.55
+      ],
+      "move": "tilt_up",
+      "acting": "pass",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0.38,
+          0
+        ],
+        [
+          0.47,
+          0
+        ],
+        [
+          0.5,
+          0.12
+        ],
+        [
+          0.48,
+          0.2
+        ],
+        [
+          0.41,
+          0.34
+        ],
+        [
+          0.36,
+          0.49
+        ],
+        [
+          0.32,
+          0.58
+        ],
+        [
+          0.28,
+          0.64
+        ],
+        [
+          0.25,
+          0.68
+        ],
+        [
+          0.24,
+          0.74
+        ],
+        [
+          0.26,
+          0.8
+        ],
+        [
+          0.2,
+          0.86
+        ],
+        [
+          0.17,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "events": [
+        {
+          "type": "shift",
+          "center": [
+            0.25,
+            0.71
+          ],
+          "radii": [
+            0.14,
+            0.14
+          ],
+          "shift": [
+            -0.009,
+            0.005
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T1S27",
+      "start": 54.06666666666667,
+      "plate": "../visual/track1/plates/A15.png",
+      "focus": [
+        0.5,
+        0.73
+      ],
+      "move": "tilt_down",
+      "acting": "pass",
+      "zoom": 1.075,
+      "subject_poly": [
+        [
+          0.04,
+          1
+        ],
+        [
+          0.014,
+          0.884
+        ],
+        [
+          0.132,
+          0.835
+        ],
+        [
+          0.259,
+          0.822
+        ],
+        [
+          0.32,
+          0.791
+        ],
+        [
+          0.369,
+          0.815
+        ],
+        [
+          0.402,
+          0.831
+        ],
+        [
+          0.482,
+          0.838
+        ],
+        [
+          0.494,
+          0.868
+        ],
+        [
+          0.479,
+          0.891
+        ],
+        [
+          0.399,
+          0.915
+        ],
+        [
+          0.353,
+          0.933
+        ],
+        [
+          0.273,
+          0.941
+        ],
+        [
+          0.208,
+          0.931
+        ],
+        [
+          0.171,
+          0.916
+        ],
+        [
+          0.149,
+          0.944
+        ],
+        [
+          0.153,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "shift",
+          "center": [
+            0.34,
+            0.874
+          ],
+          "radii": [
+            0.22,
+            0.08
+          ],
+          "shift": [
+            0.008,
+            -0.006
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T1S28",
+      "start": 55.36666666666667,
+      "plate": "../visual/track1/plates/A12.png",
+      "focus": [
+        0.46,
+        0.622
+      ],
+      "move": "drop",
+      "acting": "pass",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0,
+          0.1
+        ],
+        [
+          0.13,
+          0.092
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.31,
+          0.15
+        ],
+        [
+          0.32,
+          0.23
+        ],
+        [
+          0.3,
+          0.26
+        ],
+        [
+          0.34,
+          0.3
+        ],
+        [
+          0.29,
+          0.32
+        ],
+        [
+          0.29,
+          0.36
+        ],
+        [
+          0.24,
+          0.4
+        ],
+        [
+          0.17,
+          0.42
+        ],
+        [
+          0.14,
+          0.44
+        ],
+        [
+          0.17,
+          0.49
+        ],
+        [
+          0.17,
+          0.56
+        ],
+        [
+          0.25,
+          0.63
+        ],
+        [
+          0.24,
+          0.72
+        ],
+        [
+          0.43,
+          0.72
+        ],
+        [
+          0.47,
+          0.735
+        ],
+        [
+          0.48,
+          0.77
+        ],
+        [
+          0.45,
+          0.79
+        ],
+        [
+          0.37,
+          0.8
+        ],
+        [
+          0.31,
+          0.8
+        ],
+        [
+          0.3,
+          0.84
+        ],
+        [
+          0.24,
+          0.85
+        ],
+        [
+          0.21,
+          0.91
+        ],
+        [
+          0.24,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "moveback",
+          "center": [
+            0.51,
+            0.85
+          ],
+          "radii": [
+            0.15,
+            0.13
+          ],
+          "shift": [
+            0.017,
+            -0.004
+          ]
+        },
+        {
+          "type": "shift",
+          "center": [
+            0.48,
+            0.648
+          ],
+          "radii": [
+            0.19,
+            0.11
+          ],
+          "shift": [
+            -0.011,
+            0.003
+          ]
+        }
+      ]
+    }
+  ],
+  "audio": "../audio/t1/master.wav"
+}

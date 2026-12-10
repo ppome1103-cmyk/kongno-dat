@@ -1,0 +1,35 @@
+{
+  "kind": "cast_test",
+  "lines": [
+    {
+      "id": "test_01",
+      "speaker": "소연",
+      "text": "아니, 너 그 꽃 진짜 가져가게?",
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "emotion": "angry",
+      "intensity": 0.65,
+      "tempo": 1.08,
+      "pitch": 1
+    },
+    {
+      "id": "test_02",
+      "speaker": "진아",
+      "text": "응. 난 그냥 꽃이 갖고 싶었어.",
+      "voice_id": "tc_6a7446c19f2d7dfed990a900",
+      "emotion": "tonedown",
+      "intensity": 0.56,
+      "tempo": 1.06,
+      "pitch": -1
+    },
+    {
+      "id": "test_03",
+      "speaker": "모서리",
+      "text": "오, 뒤통수가 아주… 뒤에 있네요.",
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "emotion": "tonedown",
+      "intensity": 0.7,
+      "tempo": 1.11,
+      "pitch": 0
+    }
+  ]
+}

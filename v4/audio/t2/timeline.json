@@ -1,0 +1,1049 @@
+{
+  "duration": 51.833333333333336,
+  "source": "Typecast SSFM v3.1 + native word timings, audible boundary trim",
+  "natural_duration": 51.83567,
+  "timeline_fps": 30,
+  "lines": [
+    {
+      "id": "t2_01",
+      "speaker": "모서리",
+      "text": "뒤통수 보여 주면, 너네 뭘 봐?",
+      "start": 0.05,
+      "end": 2.449,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "뒤통수",
+          "start": 0.0513,
+          "end": 0.6013
+        },
+        {
+          "text": "보여",
+          "start": 0.6013,
+          "end": 0.9513
+        },
+        {
+          "text": "주면,",
+          "start": 0.9513,
+          "end": 1.4083
+        },
+        {
+          "text": "너네",
+          "start": 1.5513,
+          "end": 1.9013
+        },
+        {
+          "text": "뭘",
+          "start": 1.9013,
+          "end": 2.2013
+        },
+        {
+          "text": "봐?",
+          "start": 2.2013,
+          "end": 2.449
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.7
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 222.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "fa3b6d0988bb7766c4599bde77fc794e72f552abbd98e897d5addad3ac1dd7b8"
+    },
+    {
+      "id": "t2_02",
+      "speaker": "모서리",
+      "text": "난 일단 턱을 딱 당겨. 뭘 좀 아는 사람처럼.",
+      "start": 2.569,
+      "end": 6.024,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "난",
+          "start": 2.569,
+          "end": 2.8363
+        },
+        {
+          "text": "일단",
+          "start": 2.8363,
+          "end": 3.3363
+        },
+        {
+          "text": "턱을",
+          "start": 3.3363,
+          "end": 3.7863
+        },
+        {
+          "text": "딱",
+          "start": 3.7863,
+          "end": 3.9363
+        },
+        {
+          "text": "당겨.",
+          "start": 3.9363,
+          "end": 4.3723
+        },
+        {
+          "text": "뭘",
+          "start": 4.6363,
+          "end": 4.8863
+        },
+        {
+          "text": "좀",
+          "start": 4.8863,
+          "end": 5.0363
+        },
+        {
+          "text": "아는",
+          "start": 5.0363,
+          "end": 5.3863
+        },
+        {
+          "text": "사람처럼.",
+          "start": 5.3863,
+          "end": 6.024
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.65
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 234.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.4235,
+      "source_sha256": "327834f4c87210a547ffadf0d10a63ccb6f99484e6fe5acdf1bcca877fc0788a"
+    },
+    {
+      "id": "t2_03",
+      "speaker": "모서리",
+      "text": "왼쪽 한 번. 오른쪽 한 번. 음.",
+      "start": 6.144,
+      "end": 9.4663,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "왼쪽",
+          "start": 6.144,
+          "end": 6.6163
+        },
+        {
+          "text": "한",
+          "start": 6.6163,
+          "end": 6.9163
+        },
+        {
+          "text": "번.",
+          "start": 6.9163,
+          "end": 7.0553
+        },
+        {
+          "text": "오른쪽",
+          "start": 7.3873,
+          "end": 7.9373
+        },
+        {
+          "text": "한",
+          "start": 7.9373,
+          "end": 8.2873
+        },
+        {
+          "text": "번.",
+          "start": 8.2873,
+          "end": 8.3823
+        },
+        {
+          "text": "음.",
+          "start": 8.7873,
+          "end": 9.4663
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.5
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.08,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 141.6,
+      "intraline_silence_trim_ms": 229.0,
+      "linear_gain": 2.2,
+      "source_sha256": "9a62e228674e645b2172414e6454aafd45c24f2728645e1a6774de3e77e6e29a"
+    },
+    {
+      "id": "t2_04",
+      "speaker": "모서리",
+      "text": "근데 그 뒤통수, 나도 오늘 처음 뵙거든.",
+      "start": 9.5863,
+      "end": 12.4713,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "근데",
+          "start": 9.5957,
+          "end": 9.8957
+        },
+        {
+          "text": "그",
+          "start": 9.8957,
+          "end": 10.0457
+        },
+        {
+          "text": "뒤통수,",
+          "start": 10.0457,
+          "end": 10.6857
+        },
+        {
+          "text": "나도",
+          "start": 10.8957,
+          "end": 11.1457
+        },
+        {
+          "text": "오늘",
+          "start": 11.1457,
+          "end": 11.5957
+        },
+        {
+          "text": "처음",
+          "start": 11.5957,
+          "end": 11.9457
+        },
+        {
+          "text": "뵙거든.",
+          "start": 11.9457,
+          "end": 12.4713
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.57
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 206.8,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "eb7573af4b71988764f8b3994c7d1fe25151b7a3219b98595e264fc10e54393c"
+    },
+    {
+      "id": "t2_05",
+      "speaker": "모서리",
+      "text": "어제 거랑 뭐가 다른지 내가 어떻게 알아?",
+      "start": 12.5913,
+      "end": 15.7817,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "어제",
+          "start": 12.5913,
+          "end": 12.9777
+        },
+        {
+          "text": "거랑",
+          "start": 12.9777,
+          "end": 13.1777
+        },
+        {
+          "text": "뭐가",
+          "start": 13.1777,
+          "end": 13.4777
+        },
+        {
+          "text": "다른지",
+          "start": 13.4777,
+          "end": 14.3657
+        },
+        {
+          "text": "내가",
+          "start": 14.5467,
+          "end": 14.7967
+        },
+        {
+          "text": "어떻게",
+          "start": 14.7967,
+          "end": 15.2467
+        },
+        {
+          "text": "알아?",
+          "start": 15.2467,
+          "end": 15.7817
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "angry",
+        "emotion_intensity": 0.45
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 35.7,
+      "trim_end_ms": 238.2,
+      "intraline_silence_trim_ms": 181.0,
+      "linear_gain": 1.4272,
+      "source_sha256": "40cdb9fb38371270051f00f8ae179f5886780ef45ac7cda7d06347985dd27825"
+    },
+    {
+      "id": "t2_06",
+      "speaker": "모서리",
+      "text": "거울을 또 한 바퀴 돌려 주셔. 뭐 놓쳤나?",
+      "start": 15.9017,
+      "end": 18.4867,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "거울을",
+          "start": 15.9017,
+          "end": 16.342
+        },
+        {
+          "text": "또",
+          "start": 16.342,
+          "end": 16.542
+        },
+        {
+          "text": "한",
+          "start": 16.542,
+          "end": 16.642
+        },
+        {
+          "text": "바퀴",
+          "start": 16.642,
+          "end": 16.942
+        },
+        {
+          "text": "돌려",
+          "start": 16.942,
+          "end": 17.292
+        },
+        {
+          "text": "주셔.",
+          "start": 17.292,
+          "end": 17.591
+        },
+        {
+          "text": "뭐",
+          "start": 17.892,
+          "end": 17.992
+        },
+        {
+          "text": "놓쳤나?",
+          "start": 17.992,
+          "end": 18.4867
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.67
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 219.5,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "3483dea93e31a369e3955ded0b6d63b2fbb5193dcc0a332604c4ed65a2af2946"
+    },
+    {
+      "id": "t2_07",
+      "speaker": "모서리",
+      "text": "그래서 오늘은 진짜 열심히 봤어.",
+      "start": 18.6067,
+      "end": 20.5917,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "그래서",
+          "start": 18.6067,
+          "end": 18.93
+        },
+        {
+          "text": "오늘은",
+          "start": 18.93,
+          "end": 19.43
+        },
+        {
+          "text": "진짜",
+          "start": 19.43,
+          "end": 19.73
+        },
+        {
+          "text": "열심히",
+          "start": 19.73,
+          "end": 20.18
+        },
+        {
+          "text": "봤어.",
+          "start": 20.18,
+          "end": 20.5917
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.07,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 212.7,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.1832,
+      "source_sha256": "b4a7ce7c486b44cc6de2e7c281fa6312e009baa833bcfba1867dc8f9648b08b0"
+    },
+    {
+      "id": "t2_08",
+      "speaker": "모서리",
+      "text": "목덜미에 삐죽, 꼬리 한 가닥. 드디어 찾았다.",
+      "start": 20.7117,
+      "end": 23.7467,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "목덜미에",
+          "start": 20.732,
+          "end": 21.382
+        },
+        {
+          "text": "삐죽,",
+          "start": 21.382,
+          "end": 21.764
+        },
+        {
+          "text": "꼬리",
+          "start": 21.932,
+          "end": 22.232
+        },
+        {
+          "text": "한",
+          "start": 22.232,
+          "end": 22.432
+        },
+        {
+          "text": "가닥.",
+          "start": 22.432,
+          "end": 22.693
+        },
+        {
+          "text": "드디어",
+          "start": 22.782,
+          "end": 23.232
+        },
+        {
+          "text": "찾았다.",
+          "start": 23.232,
+          "end": 23.7467
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "happy",
+        "emotion_intensity": 0.67
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 213.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.5779,
+      "source_sha256": "e5f3d9bb6d754f1b8c185d8181900ee3a83a124397c1bda35794e0cb7a8c5c18"
+    },
+    {
+      "id": "t2_09",
+      "speaker": "모서리",
+      "text": "원장님, 저 꼬리만 좀… 하는데,",
+      "start": 23.8667,
+      "end": 26.599,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "원장님,",
+          "start": 23.8667,
+          "end": 24.279
+        },
+        {
+          "text": "저",
+          "start": 24.486,
+          "end": 25.136
+        },
+        {
+          "text": "꼬리만",
+          "start": 25.136,
+          "end": 25.586
+        },
+        {
+          "text": "좀…",
+          "start": 25.586,
+          "end": 25.936
+        },
+        {
+          "text": "하는데,",
+          "start": 25.986,
+          "end": 26.599
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.5
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.08,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 203.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "c8632bedcff0d303d9c03f5f4871eac51803f4c2f9f436057a1ec2aa072ed5f2"
+    },
+    {
+      "id": "t2_10",
+      "speaker": "모서리",
+      "text": "손가락으로 슥 닦으셔. 거울에 붙은 머리카락이야.",
+      "start": 26.719,
+      "end": 30.1597,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "손가락으로",
+          "start": 26.7547,
+          "end": 27.4547
+        },
+        {
+          "text": "슥",
+          "start": 27.4547,
+          "end": 27.5927
+        },
+        {
+          "text": "닦으셔.",
+          "start": 27.7177,
+          "end": 28.2567
+        },
+        {
+          "text": "거울에",
+          "start": 28.7547,
+          "end": 29.1047
+        },
+        {
+          "text": "붙은",
+          "start": 29.1047,
+          "end": 29.4047
+        },
+        {
+          "text": "머리카락이야.",
+          "start": 29.4047,
+          "end": 30.1597
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.66
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 68.7,
+      "trim_end_ms": 211.5,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.102,
+      "source_sha256": "047266612020754a8b9e795c19df62e617114e2899ed495e1dcd367397e84c52"
+    },
+    {
+      "id": "t2_11",
+      "speaker": "모서리",
+      "text": "그 옆에 누런 네모도 보여. 어? 저거 내 안경인데.",
+      "start": 30.2797,
+      "end": 33.471,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "그",
+          "start": 30.2797,
+          "end": 30.5543
+        },
+        {
+          "text": "옆에",
+          "start": 30.6663,
+          "end": 30.8663
+        },
+        {
+          "text": "누런",
+          "start": 30.8663,
+          "end": 31.2163
+        },
+        {
+          "text": "네모도",
+          "start": 31.2163,
+          "end": 31.6663
+        },
+        {
+          "text": "보여.",
+          "start": 31.6663,
+          "end": 31.8903
+        },
+        {
+          "text": "어?",
+          "start": 32.1623,
+          "end": 32.3063
+        },
+        {
+          "text": "저거",
+          "start": 32.4493,
+          "end": 32.6993
+        },
+        {
+          "text": "내",
+          "start": 32.6993,
+          "end": 32.8493
+        },
+        {
+          "text": "안경인데.",
+          "start": 32.8493,
+          "end": 33.471
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.75
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 53.7,
+      "trim_end_ms": 256.5,
+      "intraline_silence_trim_ms": 217.0,
+      "linear_gain": 2.1568,
+      "source_sha256": "c09e0981c9b9d3101b5efa0f9522f27a4d7ceb4cfe9e1873b5ce5dcdd8dc99aa"
+    },
+    {
+      "id": "t2_12",
+      "speaker": "모서리",
+      "text": "나 샴푸할 때 안경 벗었잖아.",
+      "start": 33.591,
+      "end": 35.222,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "나",
+          "start": 33.591,
+          "end": 33.7733
+        },
+        {
+          "text": "샴푸할",
+          "start": 33.7733,
+          "end": 34.1733
+        },
+        {
+          "text": "때",
+          "start": 34.1733,
+          "end": 34.2733
+        },
+        {
+          "text": "안경",
+          "start": 34.2733,
+          "end": 34.6233
+        },
+        {
+          "text": "벗었잖아.",
+          "start": 34.6233,
+          "end": 35.222
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.09,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 285.3,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.7272,
+      "source_sha256": "4146469f13f2f556610a8b713752e80d9e028bf70c7e1681affc908aec8664d9"
+    },
+    {
+      "id": "t2_13",
+      "speaker": "모서리",
+      "text": "방금까지 구경한 거, 살구색 동그라미 하나야.",
+      "start": 35.342,
+      "end": 39.061,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "방금까지",
+          "start": 35.342,
+          "end": 35.9903
+        },
+        {
+          "text": "구경한",
+          "start": 35.9903,
+          "end": 36.4903
+        },
+        {
+          "text": "거,",
+          "start": 36.4903,
+          "end": 36.8063
+        },
+        {
+          "text": "살구색",
+          "start": 37.1903,
+          "end": 37.7153
+        },
+        {
+          "text": "동그라미",
+          "start": 37.8403,
+          "end": 38.3903
+        },
+        {
+          "text": "하나야.",
+          "start": 38.3903,
+          "end": 39.061
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.58
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 258.0,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "644f00c5b48d9829db11754cfbf7680b2f1612b4c45e34c50c4b5b78438780da"
+    },
+    {
+      "id": "t2_14",
+      "speaker": "모서리",
+      "text": "안경 쓰고 다시 봤지. 와, 되게 선명해.",
+      "start": 39.181,
+      "end": 42.306,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "안경",
+          "start": 39.181,
+          "end": 39.6053
+        },
+        {
+          "text": "쓰고",
+          "start": 39.6053,
+          "end": 39.8553
+        },
+        {
+          "text": "다시",
+          "start": 39.8553,
+          "end": 40.2803
+        },
+        {
+          "text": "봤지.",
+          "start": 40.4053,
+          "end": 40.5923
+        },
+        {
+          "text": "와,",
+          "start": 40.7053,
+          "end": 40.9643
+        },
+        {
+          "text": "되게",
+          "start": 41.2553,
+          "end": 41.6553
+        },
+        {
+          "text": "선명해.",
+          "start": 41.6553,
+          "end": 42.306
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "happy",
+        "emotion_intensity": 0.64
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 222.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.7729,
+      "source_sha256": "602037c9119aa1d6ff6b8c87b8f8e82d2ed2d2bffe9194b5c396c97ac9f4894d"
+    },
+    {
+      "id": "t2_15",
+      "speaker": "모서리",
+      "text": "근데 선명하게 봐도, 잘 자른 건진 모르겠어.",
+      "start": 42.426,
+      "end": 46.172,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "근데",
+          "start": 42.4463,
+          "end": 42.7463
+        },
+        {
+          "text": "선명하게",
+          "start": 42.7463,
+          "end": 43.3963
+        },
+        {
+          "text": "봐도,",
+          "start": 43.3963,
+          "end": 44.0823
+        },
+        {
+          "text": "잘",
+          "start": 44.4963,
+          "end": 44.7463
+        },
+        {
+          "text": "자른",
+          "start": 44.7463,
+          "end": 45.0463
+        },
+        {
+          "text": "건진",
+          "start": 45.0463,
+          "end": 45.4463
+        },
+        {
+          "text": "모르겠어.",
+          "start": 45.4463,
+          "end": 46.172
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.66
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.09,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 254.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.1081,
+      "source_sha256": "3285cc19d06a7b3ddc9f32aacc04b172421b3fb15c25cbde8c4e9e87f6d03b02"
+    },
+    {
+      "id": "t2_16",
+      "speaker": "모서리",
+      "text": "거울이 앞으로 오길래 딱 한마디 했어.",
+      "start": 46.292,
+      "end": 48.97,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "거울이",
+          "start": 46.3143,
+          "end": 46.7643
+        },
+        {
+          "text": "앞으로",
+          "start": 46.7643,
+          "end": 47.1643
+        },
+        {
+          "text": "오길래",
+          "start": 47.1643,
+          "end": 47.7523
+        },
+        {
+          "text": "딱",
+          "start": 47.9643,
+          "end": 48.0523
+        },
+        {
+          "text": "한마디",
+          "start": 48.2143,
+          "end": 48.6143
+        },
+        {
+          "text": "했어.",
+          "start": 48.6143,
+          "end": 48.97
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.58
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 280.2,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "eafaef3b47671b20b428c914f28f706b87530612a1e851c0bc705d36f91ba707"
+    },
+    {
+      "id": "t2_17",
+      "speaker": "모서리",
+      "text": "앞머리는 제가 볼게요. 여긴 제 담당이에요.",
+      "start": 49.09,
+      "end": 51.5313,
+      "gap_after": 0,
+      "words": [
+        {
+          "text": "앞머리는",
+          "start": 49.0937,
+          "end": 49.5937
+        },
+        {
+          "text": "제가",
+          "start": 49.5937,
+          "end": 49.8937
+        },
+        {
+          "text": "볼게요.",
+          "start": 49.8937,
+          "end": 50.1397
+        },
+        {
+          "text": "여긴",
+          "start": 50.3437,
+          "end": 50.7437
+        },
+        {
+          "text": "제",
+          "start": 50.7437,
+          "end": 50.8437
+        },
+        {
+          "text": "담당이에요.",
+          "start": 50.8437,
+          "end": 51.5313
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "happy",
+        "emotion_intensity": 0.45
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 279.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.8097,
+      "source_sha256": "3a0f66b59f331c961eaffcef218cd1af581cad75ff55ff366c4f894525e45011"
+    }
+  ]
+}

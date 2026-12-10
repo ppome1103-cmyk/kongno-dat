@@ -1,0 +1,196 @@
+{
+  "file": "track2_r0.mp4",
+  "bytes": 26479160,
+  "sha256": "c143f0ab51077ad27a6c0e3d97100cdcc2b535e225de3ec7aff48efd39eb3b50",
+  "geometry": {
+    "width": 1080,
+    "height": 1920,
+    "avg_frame_rate": "30/1",
+    "r_frame_rate": "30/1",
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "sample_aspect_ratio": null
+  },
+  "audio_format": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2
+  },
+  "seconds": 51.833333,
+  "decoded_frame_count": 1555,
+  "frame_compare_method": "Every delivered frame; downsampled 180x320; 0.5s scene lag, excludes lower caption area. Near-static = MAD<1.4 gray levels and <4% pixels move 8+; long candidates need human check. A camera move does not establish character acting.",
+  "edges_dark_bands_ge_half_second": {
+    "top": [],
+    "bottom": [],
+    "left": [],
+    "right": []
+  },
+  "downsample_duplicate_streaks_3s": [],
+  "potential_static_3s_ending_intervals": [],
+  "median_halfsecond_art_change": 24.143,
+  "halfsecond_change_p05": 8.753,
+  "loudnorm_measured_from_decoded_AAC": {
+    "input_i": -14.02,
+    "input_tp": -1.38,
+    "input_lra": 2.5,
+    "input_thresh": -24.2
+  },
+  "aac_rms_below_minus48dB_intervals_ge_250ms": [],
+  "voice_log": {
+    "speakers": [
+      "모서리"
+    ],
+    "actors": [
+      "{'eng': 'Daeun', 'kor': '다은'}"
+    ],
+    "roles_lines": {
+      "모서리": 17
+    },
+    "provider_tempo": [
+      1.07,
+      1.08,
+      1.09,
+      1.1,
+      1.12,
+      1.13
+    ],
+    "edit_tempo": [
+      1.0
+    ],
+    "full_chain_tempos": [
+      1.07,
+      1.08,
+      1.09,
+      1.1,
+      1.12,
+      1.13
+    ],
+    "pitch_settings": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "gaps_s": [
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12
+    ],
+    "nonstandard_indices": [],
+    "dramatic_gaps": [],
+    "word_count": 113,
+    "native_offset_collapse": 0
+  },
+  "source_vs_aac_corr": {
+    "t2_01": {
+      "lag_ms": 0.0,
+      "corr": 0.997
+    },
+    "t2_02": {
+      "lag_ms": 0.0,
+      "corr": 0.999
+    },
+    "t2_03": {
+      "lag_ms": 0.0,
+      "corr": 0.997
+    },
+    "t2_04": {
+      "lag_ms": 0.0,
+      "corr": 0.998
+    },
+    "t2_05": {
+      "lag_ms": 0.0,
+      "corr": 0.999
+    },
+    "t2_06": {
+      "lag_ms": 0.0,
+      "corr": 0.996
+    },
+    "t2_07": {
+      "lag_ms": 0.0,
+      "corr": 0.999
+    },
+    "t2_08": {
+      "lag_ms": 0.0,
+      "corr": 0.998
+    },
+    "t2_09": {
+      "lag_ms": 0.0,
+      "corr": 0.999
+    },
+    "t2_10": {
+      "lag_ms": 0.0,
+      "corr": 0.998
+    },
+    "t2_11": {
+      "lag_ms": 0.0,
+      "corr": 0.999
+    },
+    "t2_12": {
+      "lag_ms": 0.0,
+      "corr": 0.994
+    },
+    "t2_13": {
+      "lag_ms": 0.0,
+      "corr": 0.999
+    },
+    "t2_14": {
+      "lag_ms": 0.0,
+      "corr": 0.996
+    },
+    "t2_15": {
+      "lag_ms": 0.0,
+      "corr": 0.999
+    },
+    "t2_16": {
+      "lag_ms": 0.0,
+      "corr": 1.0
+    },
+    "t2_17": {
+      "lag_ms": 0.0,
+      "corr": 1.0
+    }
+  },
+  "dialogue_rms_below_minus45dB_intervals_ge_350ms": [
+    [
+      36.82,
+      37.2
+    ],
+    [
+      44.06,
+      44.49
+    ]
+  ],
+  "render_sidecar_checks": {
+    "source_note": "Official compositor glyph bounds, not independent OCR. Inspect each grid and tool-cut detail visually.",
+    "count_shots": 27,
+    "mean_cut": 1.9198,
+    "max_cut": 2.8333,
+    "depth_modes": {
+      "restored_edge+segmented_actor": 27
+    },
+    "unique_caption_events": 38,
+    "unsafe_estimated_caption_boxes": [],
+    "caption_lines_gt14_nonspace": []
+  },
+  "mix_sidecar_checks": {
+    "sfx_count": 27,
+    "measured_physically_unique_not_asserted": 23,
+    "duck_dB_target": 9,
+    "sample_library": "VSCO 2 CE",
+    "license_verification": "Compare sample filenames and credits manually. Timing manifest alone cannot prove each sound is audible."
+  },
+  "verdict": "PENDING manual frame/contact, payoff/sync/voice and licence review. Metrics are not overall creative PASS."
+}

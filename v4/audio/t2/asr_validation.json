@@ -1,0 +1,230 @@
+{
+  "engine": "independent faster-whisper/base CPU int8, KO, beam=3, no script prompt, mixed master",
+  "reference_hangul_characters": 254,
+  "decoded_hangul_characters": 252,
+  "character_error_rate": 0.0591,
+  "differences": [
+    [
+      "replace",
+      "뒤",
+      "뒷"
+    ],
+    [
+      "replace",
+      "뒤",
+      "뒷"
+    ],
+    [
+      "replace",
+      "뵙",
+      "맵"
+    ],
+    [
+      "replace",
+      "제",
+      "젯"
+    ],
+    [
+      "delete",
+      "을",
+      ""
+    ],
+    [
+      "replace",
+      "덜미에",
+      "달의"
+    ],
+    [
+      "replace",
+      "슥",
+      "습"
+    ],
+    [
+      "replace",
+      "런네",
+      "른내"
+    ],
+    [
+      "replace",
+      "할",
+      "를"
+    ],
+    [
+      "replace",
+      "벗었",
+      "보셨"
+    ],
+    [
+      "replace",
+      "진",
+      "지"
+    ]
+  ],
+  "transcription": [
+    {
+      "text": " 뒷통수 보여주면 너네 뭘 봐?",
+      "start": 0.0,
+      "end": 2.5
+    },
+    {
+      "text": " 난 일단 턱을 딱 당겨",
+      "start": 2.5,
+      "end": 4.5
+    },
+    {
+      "text": " 뭘 좀 아는 사람처럼",
+      "start": 4.5,
+      "end": 6.0
+    },
+    {
+      "text": " 왼쪽 한 번",
+      "start": 6.0,
+      "end": 7.2
+    },
+    {
+      "text": " 오른쪽 한 번",
+      "start": 7.2,
+      "end": 8.5
+    },
+    {
+      "text": " 음",
+      "start": 8.5,
+      "end": 9.5
+    },
+    {
+      "text": " 근데 그 뒷통수",
+      "start": 9.5,
+      "end": 10.8
+    },
+    {
+      "text": " 나도 오늘 처음 맵거든",
+      "start": 10.8,
+      "end": 12.5
+    },
+    {
+      "text": " 어젯거랑 뭐가 다른지",
+      "start": 12.5,
+      "end": 14.5
+    },
+    {
+      "text": " 내가 어떻게 알아?",
+      "start": 14.5,
+      "end": 15.8
+    },
+    {
+      "text": " 거울 또 한 바퀴 돌려주셔",
+      "start": 15.8,
+      "end": 17.8
+    },
+    {
+      "text": " 뭐 놓쳤나?",
+      "start": 17.8,
+      "end": 18.6
+    },
+    {
+      "text": " 그래서 오늘은 진짜 열심히 봤어",
+      "start": 18.6,
+      "end": 20.6
+    },
+    {
+      "text": " 목달��의 삐죽",
+      "start": 20.6,
+      "end": 21.8
+    },
+    {
+      "text": " 꼬리 한가닥 드디어 찾았다",
+      "start": 21.8,
+      "end": 23.8
+    },
+    {
+      "text": " 원장님 저 꼬리만 좀 하는데",
+      "start": 23.8,
+      "end": 26.6
+    },
+    {
+      "text": " 손가락으로 습 닦으셔",
+      "start": 26.6,
+      "end": 28.6
+    },
+    {
+      "text": " 거울에 붙은 머리카락이야",
+      "start": 28.6,
+      "end": 30.14
+    },
+    {
+      "text": " 그 옆에 누른 내 모도 보여",
+      "start": 30.14,
+      "end": 32.02
+    },
+    {
+      "text": " 어? 저거 내 안경인데",
+      "start": 32.02,
+      "end": 33.48
+    },
+    {
+      "text": " 나 샴푸를 때 안경 보셨잖아",
+      "start": 33.48,
+      "end": 35.24
+    },
+    {
+      "text": " 방금까지 구경한 거",
+      "start": 35.24,
+      "end": 37.08
+    },
+    {
+      "text": " 살구색 동그라미 하나야",
+      "start": 37.08,
+      "end": 39.08
+    },
+    {
+      "text": " 안경 쓰고 다시 봤지",
+      "start": 39.08,
+      "end": 40.64
+    },
+    {
+      "text": " 와 되게 선명해",
+      "start": 40.64,
+      "end": 42.28
+    },
+    {
+      "text": " 근데 선명하게 봐도",
+      "start": 42.28,
+      "end": 44.28
+    },
+    {
+      "text": " 잘 자른 건지 모르겠어",
+      "start": 44.28,
+      "end": 46.2
+    },
+    {
+      "text": " 거울이 앞으로 오길래",
+      "start": 46.2,
+      "end": 47.88
+    },
+    {
+      "text": " 딱 한마디 했어",
+      "start": 47.88,
+      "end": 48.98
+    },
+    {
+      "text": " 앞머리는 제가 볼게요",
+      "start": 48.98,
+      "end": 50.32
+    },
+    {
+      "text": " 여긴 제 담당이에요",
+      "start": 50.32,
+      "end": 51.68
+    }
+  ],
+  "limitation": "ASR errors are not proof of mispronunciation, emotional quality or human listening.",
+  "check_isolated_provider_file": {
+    "t2_12": [
+      {
+        "text": " 나 샴푸를 때 안경 벗었잖아",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  }
+}

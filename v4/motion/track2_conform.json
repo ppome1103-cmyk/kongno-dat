@@ -1,0 +1,4276 @@
+{
+  "track": 2,
+  "title": "뒤통수 감정사",
+  "duration": 51.833333333333336,
+  "palette": {
+    "소연": "#FFC19C",
+    "진아": "#95DED0",
+    "모서리": "#F38F72"
+  },
+  "lines": [
+    {
+      "id": "t2_01",
+      "speaker": "모서리",
+      "text": "뒤통수 보여 주면, 너네 뭘 봐?",
+      "start": 0.05,
+      "end": 2.449,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "뒤통수",
+          "start": 0.0513,
+          "end": 0.6013
+        },
+        {
+          "text": "보여",
+          "start": 0.6013,
+          "end": 0.9513
+        },
+        {
+          "text": "주면,",
+          "start": 0.9513,
+          "end": 1.4083
+        },
+        {
+          "text": "너네",
+          "start": 1.5513,
+          "end": 1.9013
+        },
+        {
+          "text": "뭘",
+          "start": 1.9013,
+          "end": 2.2013
+        },
+        {
+          "text": "봐?",
+          "start": 2.2013,
+          "end": 2.449
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.7
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 222.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "fa3b6d0988bb7766c4599bde77fc794e72f552abbd98e897d5addad3ac1dd7b8",
+      "keyword": "뒤통수",
+      "subtitle_chunks": [
+        "뒤통수 보여 주면,",
+        "너네 뭘 봐?"
+      ]
+    },
+    {
+      "id": "t2_02",
+      "speaker": "모서리",
+      "text": "난 일단 턱을 딱 당겨. 뭘 좀 아는 사람처럼.",
+      "start": 2.569,
+      "end": 6.024,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "난",
+          "start": 2.569,
+          "end": 2.8363
+        },
+        {
+          "text": "일단",
+          "start": 2.8363,
+          "end": 3.3363
+        },
+        {
+          "text": "턱을",
+          "start": 3.3363,
+          "end": 3.7863
+        },
+        {
+          "text": "딱",
+          "start": 3.7863,
+          "end": 3.9363
+        },
+        {
+          "text": "당겨.",
+          "start": 3.9363,
+          "end": 4.3723
+        },
+        {
+          "text": "뭘",
+          "start": 4.6363,
+          "end": 4.8863
+        },
+        {
+          "text": "좀",
+          "start": 4.8863,
+          "end": 5.0363
+        },
+        {
+          "text": "아는",
+          "start": 5.0363,
+          "end": 5.3863
+        },
+        {
+          "text": "사람처럼.",
+          "start": 5.3863,
+          "end": 6.024
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.65
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 234.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.4235,
+      "source_sha256": "327834f4c87210a547ffadf0d10a63ccb6f99484e6fe5acdf1bcca877fc0788a",
+      "keyword": "턱",
+      "subtitle_chunks": [
+        "난 일단 턱을 딱 당겨.",
+        "뭘 좀 아는 사람처럼."
+      ]
+    },
+    {
+      "id": "t2_03",
+      "speaker": "모서리",
+      "text": "왼쪽 한 번. 오른쪽 한 번. 음.",
+      "start": 6.144,
+      "end": 9.4663,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "왼쪽",
+          "start": 6.144,
+          "end": 6.6163
+        },
+        {
+          "text": "한",
+          "start": 6.6163,
+          "end": 6.9163
+        },
+        {
+          "text": "번.",
+          "start": 6.9163,
+          "end": 7.0553
+        },
+        {
+          "text": "오른쪽",
+          "start": 7.3873,
+          "end": 7.9373
+        },
+        {
+          "text": "한",
+          "start": 7.9373,
+          "end": 8.2873
+        },
+        {
+          "text": "번.",
+          "start": 8.2873,
+          "end": 8.3823
+        },
+        {
+          "text": "음.",
+          "start": 8.7873,
+          "end": 9.4663
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.5
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.08,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 141.6,
+      "intraline_silence_trim_ms": 229.0,
+      "linear_gain": 2.2,
+      "source_sha256": "9a62e228674e645b2172414e6454aafd45c24f2728645e1a6774de3e77e6e29a",
+      "keyword": "왼쪽",
+      "subtitle_chunks": [
+        "왼쪽 한 번.",
+        "오른쪽 한 번. 음."
+      ]
+    },
+    {
+      "id": "t2_04",
+      "speaker": "모서리",
+      "text": "근데 그 뒤통수, 나도 오늘 처음 뵙거든.",
+      "start": 9.5863,
+      "end": 12.4713,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "근데",
+          "start": 9.5957,
+          "end": 9.8957
+        },
+        {
+          "text": "그",
+          "start": 9.8957,
+          "end": 10.0457
+        },
+        {
+          "text": "뒤통수,",
+          "start": 10.0457,
+          "end": 10.6857
+        },
+        {
+          "text": "나도",
+          "start": 10.8957,
+          "end": 11.1457
+        },
+        {
+          "text": "오늘",
+          "start": 11.1457,
+          "end": 11.5957
+        },
+        {
+          "text": "처음",
+          "start": 11.5957,
+          "end": 11.9457
+        },
+        {
+          "text": "뵙거든.",
+          "start": 11.9457,
+          "end": 12.4713
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.57
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 206.8,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "eb7573af4b71988764f8b3994c7d1fe25151b7a3219b98595e264fc10e54393c",
+      "keyword": "처음",
+      "subtitle_chunks": [
+        "근데 그 뒤통수,",
+        "나도 오늘 처음 뵙거든."
+      ]
+    },
+    {
+      "id": "t2_05",
+      "speaker": "모서리",
+      "text": "어제 거랑 뭐가 다른지 내가 어떻게 알아?",
+      "start": 12.5913,
+      "end": 15.7817,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "어제",
+          "start": 12.5913,
+          "end": 12.9777
+        },
+        {
+          "text": "거랑",
+          "start": 12.9777,
+          "end": 13.1777
+        },
+        {
+          "text": "뭐가",
+          "start": 13.1777,
+          "end": 13.4777
+        },
+        {
+          "text": "다른지",
+          "start": 13.4777,
+          "end": 14.3657
+        },
+        {
+          "text": "내가",
+          "start": 14.5467,
+          "end": 14.7967
+        },
+        {
+          "text": "어떻게",
+          "start": 14.7967,
+          "end": 15.2467
+        },
+        {
+          "text": "알아?",
+          "start": 15.2467,
+          "end": 15.7817
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "angry",
+        "emotion_intensity": 0.45
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 35.7,
+      "trim_end_ms": 238.2,
+      "intraline_silence_trim_ms": 181.0,
+      "linear_gain": 1.4272,
+      "source_sha256": "40cdb9fb38371270051f00f8ae179f5886780ef45ac7cda7d06347985dd27825",
+      "keyword": "어제",
+      "subtitle_chunks": [
+        "어제 거랑 뭐가 다른지",
+        "내가 어떻게 알아?"
+      ]
+    },
+    {
+      "id": "t2_06",
+      "speaker": "모서리",
+      "text": "거울을 또 한 바퀴 돌려 주셔. 뭐 놓쳤나?",
+      "start": 15.9017,
+      "end": 18.4867,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "거울을",
+          "start": 15.9017,
+          "end": 16.342
+        },
+        {
+          "text": "또",
+          "start": 16.342,
+          "end": 16.542
+        },
+        {
+          "text": "한",
+          "start": 16.542,
+          "end": 16.642
+        },
+        {
+          "text": "바퀴",
+          "start": 16.642,
+          "end": 16.942
+        },
+        {
+          "text": "돌려",
+          "start": 16.942,
+          "end": 17.292
+        },
+        {
+          "text": "주셔.",
+          "start": 17.292,
+          "end": 17.591
+        },
+        {
+          "text": "뭐",
+          "start": 17.892,
+          "end": 17.992
+        },
+        {
+          "text": "놓쳤나?",
+          "start": 17.992,
+          "end": 18.4867
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.67
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 219.5,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "3483dea93e31a369e3955ded0b6d63b2fbb5193dcc0a332604c4ed65a2af2946",
+      "keyword": "한 바퀴",
+      "subtitle_chunks": [
+        "거울을 또 한 바퀴",
+        "돌려 주셔.",
+        "뭐 놓쳤나?"
+      ]
+    },
+    {
+      "id": "t2_07",
+      "speaker": "모서리",
+      "text": "그래서 오늘은 진짜 열심히 봤어.",
+      "start": 18.6067,
+      "end": 20.5917,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "그래서",
+          "start": 18.6067,
+          "end": 18.93
+        },
+        {
+          "text": "오늘은",
+          "start": 18.93,
+          "end": 19.43
+        },
+        {
+          "text": "진짜",
+          "start": 19.43,
+          "end": 19.73
+        },
+        {
+          "text": "열심히",
+          "start": 19.73,
+          "end": 20.18
+        },
+        {
+          "text": "봤어.",
+          "start": 20.18,
+          "end": 20.5917
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.07,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 212.7,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.1832,
+      "source_sha256": "b4a7ce7c486b44cc6de2e7c281fa6312e009baa833bcfba1867dc8f9648b08b0",
+      "keyword": "열심히",
+      "subtitle_chunks": [
+        "그래서 오늘은 진짜",
+        "열심히 봤어."
+      ]
+    },
+    {
+      "id": "t2_08",
+      "speaker": "모서리",
+      "text": "목덜미에 삐죽, 꼬리 한 가닥. 드디어 찾았다.",
+      "start": 20.7117,
+      "end": 23.7467,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "목덜미에",
+          "start": 20.732,
+          "end": 21.382
+        },
+        {
+          "text": "삐죽,",
+          "start": 21.382,
+          "end": 21.764
+        },
+        {
+          "text": "꼬리",
+          "start": 21.932,
+          "end": 22.232
+        },
+        {
+          "text": "한",
+          "start": 22.232,
+          "end": 22.432
+        },
+        {
+          "text": "가닥.",
+          "start": 22.432,
+          "end": 22.693
+        },
+        {
+          "text": "드디어",
+          "start": 22.782,
+          "end": 23.232
+        },
+        {
+          "text": "찾았다.",
+          "start": 23.232,
+          "end": 23.7467
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "happy",
+        "emotion_intensity": 0.67
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 213.6,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.5779,
+      "source_sha256": "e5f3d9bb6d754f1b8c185d8181900ee3a83a124397c1bda35794e0cb7a8c5c18",
+      "keyword": "한 가닥",
+      "subtitle_chunks": [
+        "목덜미에 삐죽,",
+        "꼬리 한 가닥.",
+        "드디어 찾았다."
+      ]
+    },
+    {
+      "id": "t2_09",
+      "speaker": "모서리",
+      "text": "원장님, 저 꼬리만 좀… 하는데,",
+      "start": 23.8667,
+      "end": 26.599,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "원장님,",
+          "start": 23.8667,
+          "end": 24.279
+        },
+        {
+          "text": "저",
+          "start": 24.486,
+          "end": 25.136
+        },
+        {
+          "text": "꼬리만",
+          "start": 25.136,
+          "end": 25.586
+        },
+        {
+          "text": "좀…",
+          "start": 25.586,
+          "end": 25.936
+        },
+        {
+          "text": "하는데,",
+          "start": 25.986,
+          "end": 26.599
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.5
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.08,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 203.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "c8632bedcff0d303d9c03f5f4871eac51803f4c2f9f436057a1ec2aa072ed5f2",
+      "keyword": "꼬리",
+      "subtitle_chunks": [
+        "원장님, 저 꼬리만 좀…",
+        "하는데,"
+      ]
+    },
+    {
+      "id": "t2_10",
+      "speaker": "모서리",
+      "text": "손가락으로 슥 닦으셔. 거울에 붙은 머리카락이야.",
+      "start": 26.719,
+      "end": 30.1597,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "손가락으로",
+          "start": 26.7547,
+          "end": 27.4547
+        },
+        {
+          "text": "슥",
+          "start": 27.4547,
+          "end": 27.5927
+        },
+        {
+          "text": "닦으셔.",
+          "start": 27.7177,
+          "end": 28.2567
+        },
+        {
+          "text": "거울에",
+          "start": 28.7547,
+          "end": 29.1047
+        },
+        {
+          "text": "붙은",
+          "start": 29.1047,
+          "end": 29.4047
+        },
+        {
+          "text": "머리카락이야.",
+          "start": 29.4047,
+          "end": 30.1597
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.66
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 68.7,
+      "trim_end_ms": 211.5,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.102,
+      "source_sha256": "047266612020754a8b9e795c19df62e617114e2899ed495e1dcd367397e84c52",
+      "keyword": "거울에",
+      "subtitle_chunks": [
+        "손가락으로 슥 닦으셔.",
+        "거울에 붙은",
+        "머리카락이야."
+      ]
+    },
+    {
+      "id": "t2_11",
+      "speaker": "모서리",
+      "text": "그 옆에 누런 네모도 보여. 어? 저거 내 안경인데.",
+      "start": 30.2797,
+      "end": 33.471,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "그",
+          "start": 30.2797,
+          "end": 30.5543
+        },
+        {
+          "text": "옆에",
+          "start": 30.6663,
+          "end": 30.8663
+        },
+        {
+          "text": "누런",
+          "start": 30.8663,
+          "end": 31.2163
+        },
+        {
+          "text": "네모도",
+          "start": 31.2163,
+          "end": 31.6663
+        },
+        {
+          "text": "보여.",
+          "start": 31.6663,
+          "end": 31.8903
+        },
+        {
+          "text": "어?",
+          "start": 32.1623,
+          "end": 32.3063
+        },
+        {
+          "text": "저거",
+          "start": 32.4493,
+          "end": 32.6993
+        },
+        {
+          "text": "내",
+          "start": 32.6993,
+          "end": 32.8493
+        },
+        {
+          "text": "안경인데.",
+          "start": 32.8493,
+          "end": 33.471
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.75
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 53.7,
+      "trim_end_ms": 256.5,
+      "intraline_silence_trim_ms": 217.0,
+      "linear_gain": 2.1568,
+      "source_sha256": "c09e0981c9b9d3101b5efa0f9522f27a4d7ceb4cfe9e1873b5ce5dcdd8dc99aa",
+      "keyword": "안경",
+      "subtitle_chunks": [
+        "그 옆에",
+        "누런 네모도 보여.",
+        "어? 저거 내 안경인데."
+      ]
+    },
+    {
+      "id": "t2_12",
+      "speaker": "모서리",
+      "text": "나 샴푸할 때 안경 벗었잖아.",
+      "start": 33.591,
+      "end": 35.222,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "나",
+          "start": 33.591,
+          "end": 33.7733
+        },
+        {
+          "text": "샴푸할",
+          "start": 33.7733,
+          "end": 34.1733
+        },
+        {
+          "text": "때",
+          "start": 34.1733,
+          "end": 34.2733
+        },
+        {
+          "text": "안경",
+          "start": 34.2733,
+          "end": 34.6233
+        },
+        {
+          "text": "벗었잖아.",
+          "start": 34.6233,
+          "end": 35.222
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.55
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.09,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 56.7,
+      "trim_end_ms": 285.3,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.7272,
+      "source_sha256": "4146469f13f2f556610a8b713752e80d9e028bf70c7e1681affc908aec8664d9",
+      "keyword": "샴푸",
+      "subtitle_chunks": [
+        "나 샴푸할 때",
+        "안경 벗었잖아."
+      ]
+    },
+    {
+      "id": "t2_13",
+      "speaker": "모서리",
+      "text": "방금까지 구경한 거, 살구색 동그라미 하나야.",
+      "start": 35.342,
+      "end": 39.061,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "방금까지",
+          "start": 35.342,
+          "end": 35.9903
+        },
+        {
+          "text": "구경한",
+          "start": 35.9903,
+          "end": 36.4903
+        },
+        {
+          "text": "거,",
+          "start": 36.4903,
+          "end": 36.8063
+        },
+        {
+          "text": "살구색",
+          "start": 37.1903,
+          "end": 37.7153
+        },
+        {
+          "text": "동그라미",
+          "start": 37.8403,
+          "end": 38.3903
+        },
+        {
+          "text": "하나야.",
+          "start": 38.3903,
+          "end": 39.061
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.58
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.12,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 258.0,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "644f00c5b48d9829db11754cfbf7680b2f1612b4c45e34c50c4b5b78438780da",
+      "keyword": "동그라미",
+      "subtitle_chunks": [
+        "방금까지 구경한 거,",
+        "살구색 동그라미 하나야."
+      ]
+    },
+    {
+      "id": "t2_14",
+      "speaker": "모서리",
+      "text": "안경 쓰고 다시 봤지. 와, 되게 선명해.",
+      "start": 39.181,
+      "end": 42.306,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "안경",
+          "start": 39.181,
+          "end": 39.6053
+        },
+        {
+          "text": "쓰고",
+          "start": 39.6053,
+          "end": 39.8553
+        },
+        {
+          "text": "다시",
+          "start": 39.8553,
+          "end": 40.2803
+        },
+        {
+          "text": "봤지.",
+          "start": 40.4053,
+          "end": 40.5923
+        },
+        {
+          "text": "와,",
+          "start": 40.7053,
+          "end": 40.9643
+        },
+        {
+          "text": "되게",
+          "start": 41.2553,
+          "end": 41.6553
+        },
+        {
+          "text": "선명해.",
+          "start": 41.6553,
+          "end": 42.306
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "happy",
+        "emotion_intensity": 0.64
+      },
+      "provider_pitch": 1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 222.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.7729,
+      "source_sha256": "602037c9119aa1d6ff6b8c87b8f8e82d2ed2d2bffe9194b5c396c97ac9f4894d",
+      "keyword": "선명해",
+      "subtitle_chunks": [
+        "안경 쓰고 다시 봤지.",
+        "와, 되게 선명해."
+      ]
+    },
+    {
+      "id": "t2_15",
+      "speaker": "모서리",
+      "text": "근데 선명하게 봐도, 잘 자른 건진 모르겠어.",
+      "start": 42.426,
+      "end": 46.172,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "근데",
+          "start": 42.4463,
+          "end": 42.7463
+        },
+        {
+          "text": "선명하게",
+          "start": 42.7463,
+          "end": 43.3963
+        },
+        {
+          "text": "봐도,",
+          "start": 43.3963,
+          "end": 44.0823
+        },
+        {
+          "text": "잘",
+          "start": 44.4963,
+          "end": 44.7463
+        },
+        {
+          "text": "자른",
+          "start": 44.7463,
+          "end": 45.0463
+        },
+        {
+          "text": "건진",
+          "start": 45.0463,
+          "end": 45.4463
+        },
+        {
+          "text": "모르겠어.",
+          "start": 45.4463,
+          "end": 46.172
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "tonedown",
+        "emotion_intensity": 0.66
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.09,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 62.7,
+      "trim_end_ms": 254.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.1081,
+      "source_sha256": "3285cc19d06a7b3ddc9f32aacc04b172421b3fb15c25cbde8c4e9e87f6d03b02",
+      "keyword": "모르겠어",
+      "subtitle_chunks": [
+        "근데 선명하게 봐도,",
+        "잘 자른 건진 모르겠어."
+      ]
+    },
+    {
+      "id": "t2_16",
+      "speaker": "모서리",
+      "text": "거울이 앞으로 오길래 딱 한마디 했어.",
+      "start": 46.292,
+      "end": 48.97,
+      "gap_after": 0.12,
+      "words": [
+        {
+          "text": "거울이",
+          "start": 46.3143,
+          "end": 46.7643
+        },
+        {
+          "text": "앞으로",
+          "start": 46.7643,
+          "end": 47.1643
+        },
+        {
+          "text": "오길래",
+          "start": 47.1643,
+          "end": 47.7523
+        },
+        {
+          "text": "딱",
+          "start": 47.9643,
+          "end": 48.0523
+        },
+        {
+          "text": "한마디",
+          "start": 48.2143,
+          "end": 48.6143
+        },
+        {
+          "text": "했어.",
+          "start": 48.6143,
+          "end": 48.97
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.58
+      },
+      "provider_pitch": 0,
+      "provider_tempo": 1.13,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 280.2,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 2.2,
+      "source_sha256": "eafaef3b47671b20b428c914f28f706b87530612a1e851c0bc705d36f91ba707",
+      "keyword": "앞으로",
+      "subtitle_chunks": [
+        "거울이 앞으로 오길래",
+        "딱 한마디 했어."
+      ]
+    },
+    {
+      "id": "t2_17",
+      "speaker": "모서리",
+      "text": "앞머리는 제가 볼게요. 여긴 제 담당이에요.",
+      "start": 49.09,
+      "end": 51.5313,
+      "gap_after": 0,
+      "words": [
+        {
+          "text": "앞머리는",
+          "start": 49.0937,
+          "end": 49.5937
+        },
+        {
+          "text": "제가",
+          "start": 49.5937,
+          "end": 49.8937
+        },
+        {
+          "text": "볼게요.",
+          "start": 49.8937,
+          "end": 50.1397
+        },
+        {
+          "text": "여긴",
+          "start": 50.3437,
+          "end": 50.7437
+        },
+        {
+          "text": "제",
+          "start": 50.7437,
+          "end": 50.8437
+        },
+        {
+          "text": "담당이에요.",
+          "start": 50.8437,
+          "end": 51.5313
+        }
+      ],
+      "actor": {
+        "eng": "Daeun",
+        "kor": "다은"
+      },
+      "voice_id": "tc_692799c46508f6b9468c54c7",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "happy",
+        "emotion_intensity": 0.45
+      },
+      "provider_pitch": -1,
+      "provider_tempo": 1.1,
+      "edit_tempo": 1.0,
+      "trim_start_ms": 59.7,
+      "trim_end_ms": 279.1,
+      "intraline_silence_trim_ms": 0.0,
+      "linear_gain": 1.8097,
+      "source_sha256": "3a0f66b59f331c961eaffcef218cd1af581cad75ff55ff366c4f894525e45011",
+      "keyword": "제 담당",
+      "subtitle_chunks": [
+        "앞머리는 제가 볼게요.",
+        "여긴 제 담당이에요."
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "T2S01",
+      "start": 0.0,
+      "plate": "../visual/track2/backup/B01.png",
+      "focus": [
+        0.45,
+        0.38
+      ],
+      "move": "press",
+      "acting": "lean",
+      "zoom": 1.04,
+      "subject_poly": [
+        [
+          0,
+          0.16
+        ],
+        [
+          0.13,
+          0.11
+        ],
+        [
+          0.24,
+          0.075
+        ],
+        [
+          0.4,
+          0.066
+        ],
+        [
+          0.55,
+          0.063
+        ],
+        [
+          0.73,
+          0.076
+        ],
+        [
+          0.82,
+          0.11
+        ],
+        [
+          0.84,
+          0.053
+        ],
+        [
+          0.98,
+          0.01
+        ],
+        [
+          0.99,
+          0.028
+        ],
+        [
+          0.87,
+          0.064
+        ],
+        [
+          0.84,
+          0.12
+        ],
+        [
+          1,
+          0.17
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "blink",
+          "center": [
+            0.498,
+            0.485
+          ],
+          "radii": [
+            0.47,
+            0.094
+          ],
+          "amount": 0.63,
+          "seconds": 0.21,
+          "lead": 0.01,
+          "time": 1.5513
+        }
+      ]
+    },
+    {
+      "id": "T2S02",
+      "start": 2.8333333333333335,
+      "plate": "../visual/track2/backup/B02.png",
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "drop",
+      "acting": "nod",
+      "zoom": 1.02,
+      "subject_poly": [
+        [
+          0.035,
+          0.899
+        ],
+        [
+          0.06,
+          0.784
+        ],
+        [
+          0.09,
+          0.69
+        ],
+        [
+          0.15,
+          0.6
+        ],
+        [
+          0.23,
+          0.52
+        ],
+        [
+          0.32,
+          0.487
+        ],
+        [
+          0.34,
+          0.465
+        ],
+        [
+          0.23,
+          0.475
+        ],
+        [
+          0.185,
+          0.451
+        ],
+        [
+          0.216,
+          0.36
+        ],
+        [
+          0.272,
+          0.293
+        ],
+        [
+          0.37,
+          0.249
+        ],
+        [
+          0.48,
+          0.229
+        ],
+        [
+          0.61,
+          0.235
+        ],
+        [
+          0.64,
+          0.21
+        ],
+        [
+          0.68,
+          0.206
+        ],
+        [
+          0.69,
+          0.24
+        ],
+        [
+          0.74,
+          0.251
+        ],
+        [
+          0.81,
+          0.3
+        ],
+        [
+          0.84,
+          0.382
+        ],
+        [
+          0.84,
+          0.474
+        ],
+        [
+          0.73,
+          0.48
+        ],
+        [
+          0.72,
+          0.51
+        ],
+        [
+          0.78,
+          0.56
+        ],
+        [
+          0.81,
+          0.65
+        ],
+        [
+          0.865,
+          0.765
+        ],
+        [
+          0.812,
+          0.82
+        ],
+        [
+          0.795,
+          0.94
+        ],
+        [
+          0.47,
+          0.938
+        ]
+      ],
+      "events": [
+        {
+          "type": "nod",
+          "center": [
+            0.5,
+            0.488
+          ],
+          "radii": [
+            0.3,
+            0.153
+          ],
+          "shift": [
+            0.0,
+            0.023
+          ],
+          "lead": 0.07,
+          "seconds": 0.6,
+          "time": 3.3363
+        }
+      ]
+    },
+    {
+      "id": "T2S03",
+      "start": 5.666666666666667,
+      "plate": "../visual/track2/backup/B04.png",
+      "focus": [
+        0.57,
+        0.414
+      ],
+      "move": "swivel",
+      "acting": "lean",
+      "zoom": 1.075,
+      "subject_poly": [
+        [
+          0.14,
+          0.39
+        ],
+        [
+          0.24,
+          0.29
+        ],
+        [
+          0.34,
+          0.22
+        ],
+        [
+          0.45,
+          0.176
+        ],
+        [
+          0.65,
+          0.168
+        ],
+        [
+          0.74,
+          0.181
+        ],
+        [
+          0.79,
+          0.103
+        ],
+        [
+          0.92,
+          0.103
+        ],
+        [
+          0.98,
+          0.135
+        ],
+        [
+          0.89,
+          0.113
+        ],
+        [
+          0.83,
+          0.119
+        ],
+        [
+          0.79,
+          0.181
+        ],
+        [
+          0.92,
+          0.218
+        ],
+        [
+          0.98,
+          0.258
+        ],
+        [
+          1,
+          0.281
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0.776
+        ],
+        [
+          0.12,
+          0.718
+        ],
+        [
+          0.225,
+          0.684
+        ],
+        [
+          0.333,
+          0.665
+        ],
+        [
+          0.51,
+          0.655
+        ],
+        [
+          0.4,
+          0.625
+        ],
+        [
+          0.35,
+          0.66
+        ],
+        [
+          0.252,
+          0.638
+        ],
+        [
+          0.182,
+          0.609
+        ]
+      ],
+      "gaze": {
+        "patches": [
+          [
+            0.3847457627118644,
+            0.3969465648854962,
+            0.4427118644067796,
+            0.42442748091603055
+          ],
+          [
+            0.6440677966101694,
+            0.4019083969465649,
+            0.7023728813559321,
+            0.42748091603053434
+          ]
+        ],
+        "left_at": 6.144,
+        "right_at": 7.3873,
+        "left_dx": -0.018,
+        "right_dx": 0.067
+      }
+    },
+    {
+      "id": "T2S04",
+      "start": 8.5,
+      "plate": "../visual/track2/backup/B03.png",
+      "focus": [
+        0.45,
+        0.43
+      ],
+      "move": "withdraw",
+      "acting": "nod",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0,
+          0.15
+        ],
+        [
+          0.06,
+          0.092
+        ],
+        [
+          0.13,
+          0.054
+        ],
+        [
+          0.22,
+          0.026
+        ],
+        [
+          0.42,
+          0.01
+        ],
+        [
+          0.61,
+          0.014
+        ],
+        [
+          0.77,
+          0.046
+        ],
+        [
+          0.88,
+          0.09
+        ],
+        [
+          1,
+          0.16
+        ],
+        [
+          1,
+          0.7
+        ],
+        [
+          0.86,
+          0.76
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0.61,
+          0.825
+        ],
+        [
+          0.64,
+          0.895
+        ],
+        [
+          0.68,
+          0.96
+        ],
+        [
+          0.69,
+          1
+        ],
+        [
+          0.25,
+          1
+        ],
+        [
+          0.31,
+          0.926
+        ],
+        [
+          0.34,
+          0.845
+        ],
+        [
+          0.36,
+          0.823
+        ],
+        [
+          0.19,
+          0.773
+        ],
+        [
+          0.1,
+          0.72
+        ],
+        [
+          0,
+          0.64
+        ]
+      ]
+    },
+    {
+      "id": "T2S05",
+      "start": 11.166666666666666,
+      "plate": "../visual/track2/backup/B01.png",
+      "focus": [
+        0.63,
+        0.469
+      ],
+      "move": "right",
+      "acting": "recoil",
+      "zoom": 1.22,
+      "subject_poly": [
+        [
+          0,
+          0.16
+        ],
+        [
+          0.13,
+          0.11
+        ],
+        [
+          0.24,
+          0.075
+        ],
+        [
+          0.4,
+          0.066
+        ],
+        [
+          0.55,
+          0.063
+        ],
+        [
+          0.73,
+          0.076
+        ],
+        [
+          0.82,
+          0.11
+        ],
+        [
+          0.84,
+          0.053
+        ],
+        [
+          0.98,
+          0.01
+        ],
+        [
+          0.99,
+          0.028
+        ],
+        [
+          0.87,
+          0.064
+        ],
+        [
+          0.84,
+          0.12
+        ],
+        [
+          1,
+          0.17
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "offset_x": -0.02,
+      "events": [
+        {
+          "type": "moveback",
+          "center": [
+            0.68,
+            0.478
+          ],
+          "radii": [
+            0.24,
+            0.082
+          ],
+          "shift": [
+            -0.012,
+            0.004
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T2S06",
+      "start": 12.6,
+      "plate": "../visual/track2/backup/B03.png",
+      "focus": [
+        0.45,
+        0.43
+      ],
+      "move": "press",
+      "acting": "lean",
+      "zoom": 1.17,
+      "subject_poly": [
+        [
+          0,
+          0.15
+        ],
+        [
+          0.06,
+          0.092
+        ],
+        [
+          0.13,
+          0.054
+        ],
+        [
+          0.22,
+          0.026
+        ],
+        [
+          0.42,
+          0.01
+        ],
+        [
+          0.61,
+          0.014
+        ],
+        [
+          0.77,
+          0.046
+        ],
+        [
+          0.88,
+          0.09
+        ],
+        [
+          1,
+          0.16
+        ],
+        [
+          1,
+          0.7
+        ],
+        [
+          0.86,
+          0.76
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0.61,
+          0.825
+        ],
+        [
+          0.64,
+          0.895
+        ],
+        [
+          0.68,
+          0.96
+        ],
+        [
+          0.69,
+          1
+        ],
+        [
+          0.25,
+          1
+        ],
+        [
+          0.31,
+          0.926
+        ],
+        [
+          0.34,
+          0.845
+        ],
+        [
+          0.36,
+          0.823
+        ],
+        [
+          0.19,
+          0.773
+        ],
+        [
+          0.1,
+          0.72
+        ],
+        [
+          0,
+          0.64
+        ]
+      ]
+    },
+    {
+      "id": "T2S07",
+      "start": 14.366666666666667,
+      "plate": "../visual/track2/backup/B05.png",
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "follow",
+      "acting": "lean",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0.083,
+          0.431
+        ],
+        [
+          0.17,
+          0.383
+        ],
+        [
+          0.303,
+          0.355
+        ],
+        [
+          0.369,
+          0.357
+        ],
+        [
+          0.374,
+          0.315
+        ],
+        [
+          0.427,
+          0.271
+        ],
+        [
+          0.55,
+          0.243
+        ],
+        [
+          0.643,
+          0.234
+        ],
+        [
+          0.659,
+          0.206
+        ],
+        [
+          0.705,
+          0.203
+        ],
+        [
+          0.73,
+          0.222
+        ],
+        [
+          0.691,
+          0.213
+        ],
+        [
+          0.668,
+          0.239
+        ],
+        [
+          0.737,
+          0.259
+        ],
+        [
+          0.776,
+          0.322
+        ],
+        [
+          0.803,
+          0.412
+        ],
+        [
+          0.785,
+          0.442
+        ],
+        [
+          0.739,
+          0.452
+        ],
+        [
+          0.701,
+          0.493
+        ],
+        [
+          0.762,
+          0.487
+        ],
+        [
+          0.815,
+          0.456
+        ],
+        [
+          0.849,
+          0.426
+        ],
+        [
+          0.872,
+          0.449
+        ],
+        [
+          0.864,
+          0.492
+        ],
+        [
+          0.818,
+          0.532
+        ],
+        [
+          0.72,
+          0.574
+        ],
+        [
+          0.704,
+          0.625
+        ],
+        [
+          0.747,
+          0.76
+        ],
+        [
+          0.683,
+          0.787
+        ],
+        [
+          0.638,
+          0.837
+        ],
+        [
+          0.638,
+          0.876
+        ],
+        [
+          0.661,
+          0.905
+        ],
+        [
+          0.673,
+          0.934
+        ],
+        [
+          0.617,
+          0.94
+        ],
+        [
+          0.529,
+          0.913
+        ],
+        [
+          0.44,
+          0.93
+        ],
+        [
+          0.358,
+          0.924
+        ],
+        [
+          0.308,
+          0.907
+        ],
+        [
+          0.368,
+          0.87
+        ],
+        [
+          0.385,
+          0.824
+        ],
+        [
+          0.269,
+          0.792
+        ],
+        [
+          0.283,
+          0.73
+        ],
+        [
+          0.262,
+          0.606
+        ],
+        [
+          0.177,
+          0.567
+        ],
+        [
+          0.116,
+          0.579
+        ],
+        [
+          0.082,
+          0.549
+        ],
+        [
+          0.093,
+          0.514
+        ],
+        [
+          0.068,
+          0.483
+        ]
+      ]
+    },
+    {
+      "id": "T2S08",
+      "start": 15.9,
+      "plate": "../visual/track2/backup/B04.png",
+      "focus": [
+        0.352,
+        0.5
+      ],
+      "move": "orbit",
+      "acting": "pass",
+      "zoom": 1.17,
+      "subject_poly": [
+        [
+          0.14,
+          0.39
+        ],
+        [
+          0.24,
+          0.29
+        ],
+        [
+          0.34,
+          0.22
+        ],
+        [
+          0.45,
+          0.176
+        ],
+        [
+          0.65,
+          0.168
+        ],
+        [
+          0.74,
+          0.181
+        ],
+        [
+          0.79,
+          0.103
+        ],
+        [
+          0.92,
+          0.103
+        ],
+        [
+          0.98,
+          0.135
+        ],
+        [
+          0.89,
+          0.113
+        ],
+        [
+          0.83,
+          0.119
+        ],
+        [
+          0.79,
+          0.181
+        ],
+        [
+          0.92,
+          0.218
+        ],
+        [
+          0.98,
+          0.258
+        ],
+        [
+          1,
+          0.281
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0.776
+        ],
+        [
+          0.12,
+          0.718
+        ],
+        [
+          0.225,
+          0.684
+        ],
+        [
+          0.333,
+          0.665
+        ],
+        [
+          0.51,
+          0.655
+        ],
+        [
+          0.4,
+          0.625
+        ],
+        [
+          0.35,
+          0.66
+        ],
+        [
+          0.252,
+          0.638
+        ],
+        [
+          0.182,
+          0.609
+        ]
+      ]
+    },
+    {
+      "id": "T2S09",
+      "start": 17.333333333333332,
+      "plate": "../visual/track2/backup/B02.png",
+      "focus": [
+        0.5,
+        0.44
+      ],
+      "move": "snap",
+      "acting": "nod",
+      "zoom": 1.37,
+      "subject_poly": [
+        [
+          0.035,
+          0.899
+        ],
+        [
+          0.06,
+          0.784
+        ],
+        [
+          0.09,
+          0.69
+        ],
+        [
+          0.15,
+          0.6
+        ],
+        [
+          0.23,
+          0.52
+        ],
+        [
+          0.32,
+          0.487
+        ],
+        [
+          0.34,
+          0.465
+        ],
+        [
+          0.23,
+          0.475
+        ],
+        [
+          0.185,
+          0.451
+        ],
+        [
+          0.216,
+          0.36
+        ],
+        [
+          0.272,
+          0.293
+        ],
+        [
+          0.37,
+          0.249
+        ],
+        [
+          0.48,
+          0.229
+        ],
+        [
+          0.61,
+          0.235
+        ],
+        [
+          0.64,
+          0.21
+        ],
+        [
+          0.68,
+          0.206
+        ],
+        [
+          0.69,
+          0.24
+        ],
+        [
+          0.74,
+          0.251
+        ],
+        [
+          0.81,
+          0.3
+        ],
+        [
+          0.84,
+          0.382
+        ],
+        [
+          0.84,
+          0.474
+        ],
+        [
+          0.73,
+          0.48
+        ],
+        [
+          0.72,
+          0.51
+        ],
+        [
+          0.78,
+          0.56
+        ],
+        [
+          0.81,
+          0.65
+        ],
+        [
+          0.865,
+          0.765
+        ],
+        [
+          0.812,
+          0.82
+        ],
+        [
+          0.795,
+          0.94
+        ],
+        [
+          0.47,
+          0.938
+        ]
+      ],
+      "offset_y": 0.012
+    },
+    {
+      "id": "T2S10",
+      "start": 18.6,
+      "plate": "../visual/track2/backup/B05.png",
+      "focus": [
+        0.67,
+        0.385
+      ],
+      "move": "dolly",
+      "acting": "lean",
+      "zoom": 1.27,
+      "subject_poly": [
+        [
+          0.083,
+          0.431
+        ],
+        [
+          0.17,
+          0.383
+        ],
+        [
+          0.303,
+          0.355
+        ],
+        [
+          0.369,
+          0.357
+        ],
+        [
+          0.374,
+          0.315
+        ],
+        [
+          0.427,
+          0.271
+        ],
+        [
+          0.55,
+          0.243
+        ],
+        [
+          0.643,
+          0.234
+        ],
+        [
+          0.659,
+          0.206
+        ],
+        [
+          0.705,
+          0.203
+        ],
+        [
+          0.73,
+          0.222
+        ],
+        [
+          0.691,
+          0.213
+        ],
+        [
+          0.668,
+          0.239
+        ],
+        [
+          0.737,
+          0.259
+        ],
+        [
+          0.776,
+          0.322
+        ],
+        [
+          0.803,
+          0.412
+        ],
+        [
+          0.785,
+          0.442
+        ],
+        [
+          0.739,
+          0.452
+        ],
+        [
+          0.701,
+          0.493
+        ],
+        [
+          0.762,
+          0.487
+        ],
+        [
+          0.815,
+          0.456
+        ],
+        [
+          0.849,
+          0.426
+        ],
+        [
+          0.872,
+          0.449
+        ],
+        [
+          0.864,
+          0.492
+        ],
+        [
+          0.818,
+          0.532
+        ],
+        [
+          0.72,
+          0.574
+        ],
+        [
+          0.704,
+          0.625
+        ],
+        [
+          0.747,
+          0.76
+        ],
+        [
+          0.683,
+          0.787
+        ],
+        [
+          0.638,
+          0.837
+        ],
+        [
+          0.638,
+          0.876
+        ],
+        [
+          0.661,
+          0.905
+        ],
+        [
+          0.673,
+          0.934
+        ],
+        [
+          0.617,
+          0.94
+        ],
+        [
+          0.529,
+          0.913
+        ],
+        [
+          0.44,
+          0.93
+        ],
+        [
+          0.358,
+          0.924
+        ],
+        [
+          0.308,
+          0.907
+        ],
+        [
+          0.368,
+          0.87
+        ],
+        [
+          0.385,
+          0.824
+        ],
+        [
+          0.269,
+          0.792
+        ],
+        [
+          0.283,
+          0.73
+        ],
+        [
+          0.262,
+          0.606
+        ],
+        [
+          0.177,
+          0.567
+        ],
+        [
+          0.116,
+          0.579
+        ],
+        [
+          0.082,
+          0.549
+        ],
+        [
+          0.093,
+          0.514
+        ],
+        [
+          0.068,
+          0.483
+        ]
+      ],
+      "offset_x": -0.054,
+      "events": [
+        {
+          "type": "nod",
+          "center": [
+            0.64,
+            0.369
+          ],
+          "radii": [
+            0.3,
+            0.25
+          ],
+          "shift": [
+            0.012,
+            -0.006
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T2S11",
+      "start": 20.7,
+      "plate": "../visual/track2/backup/B06.png",
+      "focus": [
+        0.46,
+        0.46
+      ],
+      "move": "press",
+      "acting": "lean",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0,
+          0.199
+        ],
+        [
+          0.14,
+          0.129
+        ],
+        [
+          0.3,
+          0.093
+        ],
+        [
+          0.46,
+          0.086
+        ],
+        [
+          0.628,
+          0.112
+        ],
+        [
+          0.703,
+          0.173
+        ],
+        [
+          0.756,
+          0.256
+        ],
+        [
+          0.819,
+          0.369
+        ],
+        [
+          0.821,
+          0.449
+        ],
+        [
+          0.772,
+          0.446
+        ],
+        [
+          0.785,
+          0.522
+        ],
+        [
+          0.755,
+          0.522
+        ],
+        [
+          0.747,
+          0.571
+        ],
+        [
+          0.696,
+          0.574
+        ],
+        [
+          0.676,
+          0.587
+        ],
+        [
+          0.622,
+          0.575
+        ],
+        [
+          0.585,
+          0.59
+        ],
+        [
+          0.503,
+          0.585
+        ],
+        [
+          0.449,
+          0.605
+        ],
+        [
+          0.375,
+          0.585
+        ],
+        [
+          0.284,
+          0.593
+        ],
+        [
+          0.268,
+          0.575
+        ],
+        [
+          0.152,
+          0.579
+        ],
+        [
+          0.111,
+          0.567
+        ],
+        [
+          0.077,
+          0.58
+        ],
+        [
+          0,
+          0.573
+        ]
+      ]
+    },
+    {
+      "id": "T2S12",
+      "start": 22.233333333333334,
+      "plate": "../visual/track2/backup/B02.png",
+      "focus": [
+        0.58,
+        0.411
+      ],
+      "move": "swivel",
+      "acting": "nod",
+      "zoom": 1.27,
+      "subject_poly": [
+        [
+          0.035,
+          0.899
+        ],
+        [
+          0.06,
+          0.784
+        ],
+        [
+          0.09,
+          0.69
+        ],
+        [
+          0.15,
+          0.6
+        ],
+        [
+          0.23,
+          0.52
+        ],
+        [
+          0.32,
+          0.487
+        ],
+        [
+          0.34,
+          0.465
+        ],
+        [
+          0.23,
+          0.475
+        ],
+        [
+          0.185,
+          0.451
+        ],
+        [
+          0.216,
+          0.36
+        ],
+        [
+          0.272,
+          0.293
+        ],
+        [
+          0.37,
+          0.249
+        ],
+        [
+          0.48,
+          0.229
+        ],
+        [
+          0.61,
+          0.235
+        ],
+        [
+          0.64,
+          0.21
+        ],
+        [
+          0.68,
+          0.206
+        ],
+        [
+          0.69,
+          0.24
+        ],
+        [
+          0.74,
+          0.251
+        ],
+        [
+          0.81,
+          0.3
+        ],
+        [
+          0.84,
+          0.382
+        ],
+        [
+          0.84,
+          0.474
+        ],
+        [
+          0.73,
+          0.48
+        ],
+        [
+          0.72,
+          0.51
+        ],
+        [
+          0.78,
+          0.56
+        ],
+        [
+          0.81,
+          0.65
+        ],
+        [
+          0.865,
+          0.765
+        ],
+        [
+          0.812,
+          0.82
+        ],
+        [
+          0.795,
+          0.94
+        ],
+        [
+          0.47,
+          0.938
+        ]
+      ],
+      "offset_y": 0.023
+    },
+    {
+      "id": "T2S13",
+      "start": 24.966666666666665,
+      "plate": "../visual/track2/backup/B06.png",
+      "focus": [
+        0.74,
+        0.57
+      ],
+      "move": "hold",
+      "acting": "pass",
+      "zoom": 1.23,
+      "subject_poly": [
+        [
+          0,
+          0.199
+        ],
+        [
+          0.14,
+          0.129
+        ],
+        [
+          0.3,
+          0.093
+        ],
+        [
+          0.46,
+          0.086
+        ],
+        [
+          0.628,
+          0.112
+        ],
+        [
+          0.703,
+          0.173
+        ],
+        [
+          0.756,
+          0.256
+        ],
+        [
+          0.819,
+          0.369
+        ],
+        [
+          0.821,
+          0.449
+        ],
+        [
+          0.772,
+          0.446
+        ],
+        [
+          0.785,
+          0.522
+        ],
+        [
+          0.755,
+          0.522
+        ],
+        [
+          0.747,
+          0.571
+        ],
+        [
+          0.696,
+          0.574
+        ],
+        [
+          0.676,
+          0.587
+        ],
+        [
+          0.622,
+          0.575
+        ],
+        [
+          0.585,
+          0.59
+        ],
+        [
+          0.503,
+          0.585
+        ],
+        [
+          0.449,
+          0.605
+        ],
+        [
+          0.375,
+          0.585
+        ],
+        [
+          0.284,
+          0.593
+        ],
+        [
+          0.268,
+          0.575
+        ],
+        [
+          0.152,
+          0.579
+        ],
+        [
+          0.111,
+          0.567
+        ],
+        [
+          0.077,
+          0.58
+        ],
+        [
+          0,
+          0.573
+        ]
+      ],
+      "offset_x": -0.041,
+      "offset_y": -0.027,
+      "loose_ink": {
+        "line": [
+          [
+            0.741,
+            0.637
+          ],
+          [
+            0.755,
+            0.644
+          ],
+          [
+            0.777,
+            0.649
+          ],
+          [
+            0.798,
+            0.648
+          ],
+          [
+            0.822,
+            0.643
+          ],
+          [
+            0.85,
+            0.631
+          ],
+          [
+            0.871,
+            0.614
+          ],
+          [
+            0.888,
+            0.594
+          ],
+          [
+            0.891,
+            0.574
+          ]
+        ],
+        "width": 0.029,
+        "delta": [
+          0.104,
+          -0.035
+        ],
+        "seconds": 0.16,
+        "component_window": [
+          0.731,
+          0.563,
+          0.915,
+          0.663
+        ],
+        "time": 27.4547
+      }
+    },
+    {
+      "id": "T2S14",
+      "start": 27.733333333333334,
+      "plate": "../visual/track2/backup/B07.png",
+      "focus": [
+        0.43,
+        0.46
+      ],
+      "move": "slide_l",
+      "acting": "pass",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          1,
+          0.36
+        ],
+        [
+          0.915,
+          0.372
+        ],
+        [
+          0.862,
+          0.393
+        ],
+        [
+          0.818,
+          0.407
+        ],
+        [
+          0.768,
+          0.392
+        ],
+        [
+          0.715,
+          0.393
+        ],
+        [
+          0.686,
+          0.418
+        ],
+        [
+          0.691,
+          0.466
+        ],
+        [
+          0.724,
+          0.48
+        ],
+        [
+          0.715,
+          0.567
+        ],
+        [
+          0.673,
+          0.64
+        ],
+        [
+          0.682,
+          0.688
+        ],
+        [
+          0.747,
+          0.715
+        ],
+        [
+          0.796,
+          0.692
+        ],
+        [
+          0.846,
+          0.711
+        ],
+        [
+          0.883,
+          0.701
+        ],
+        [
+          0.929,
+          0.748
+        ],
+        [
+          0.975,
+          0.725
+        ],
+        [
+          1,
+          0.713
+        ]
+      ],
+      "loose_ink": null,
+      "events": [
+        {
+          "type": "shift",
+          "center": [
+            0.802,
+            0.537
+          ],
+          "radii": [
+            0.234,
+            0.223
+          ],
+          "shift": [
+            0.037,
+            -0.014
+          ],
+          "seconds": 0.3,
+          "time": 27.4547
+        }
+      ]
+    },
+    {
+      "id": "T2S15",
+      "start": 28.766666666666666,
+      "plate": "../visual/track2/backup/B01.png",
+      "focus": [
+        0.58,
+        0.493
+      ],
+      "move": "snap",
+      "acting": "recoil",
+      "zoom": 1.12,
+      "subject_poly": [
+        [
+          0,
+          0.16
+        ],
+        [
+          0.13,
+          0.11
+        ],
+        [
+          0.24,
+          0.075
+        ],
+        [
+          0.4,
+          0.066
+        ],
+        [
+          0.55,
+          0.063
+        ],
+        [
+          0.73,
+          0.076
+        ],
+        [
+          0.82,
+          0.11
+        ],
+        [
+          0.84,
+          0.053
+        ],
+        [
+          0.98,
+          0.01
+        ],
+        [
+          0.99,
+          0.028
+        ],
+        [
+          0.87,
+          0.064
+        ],
+        [
+          0.84,
+          0.12
+        ],
+        [
+          1,
+          0.17
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "type": "blink",
+          "center": [
+            0.5,
+            0.491
+          ],
+          "radii": [
+            0.48,
+            0.085
+          ],
+          "amount": 0.9
+        }
+      ]
+    },
+    {
+      "id": "T2S16",
+      "start": 30.266666666666666,
+      "plate": "../visual/track2/backup/B08.png",
+      "focus": [
+        0.44,
+        0.47
+      ],
+      "move": "rack",
+      "acting": "none",
+      "zoom": 1.01,
+      "subject_poly": [
+        [
+          0,
+          0.558
+        ],
+        [
+          0.048,
+          0.548
+        ],
+        [
+          0.182,
+          0.543
+        ],
+        [
+          0.274,
+          0.55
+        ],
+        [
+          0.307,
+          0.539
+        ],
+        [
+          0.337,
+          0.546
+        ],
+        [
+          0.432,
+          0.533
+        ],
+        [
+          0.6,
+          0.523
+        ],
+        [
+          0.658,
+          0.526
+        ],
+        [
+          0.684,
+          0.548
+        ],
+        [
+          0.692,
+          0.58
+        ],
+        [
+          0.688,
+          0.649
+        ],
+        [
+          0.647,
+          0.692
+        ],
+        [
+          0.568,
+          0.701
+        ],
+        [
+          0.431,
+          0.707
+        ],
+        [
+          0.353,
+          0.682
+        ],
+        [
+          0.338,
+          0.645
+        ],
+        [
+          0.305,
+          0.631
+        ],
+        [
+          0.285,
+          0.651
+        ],
+        [
+          0.266,
+          0.701
+        ],
+        [
+          0.196,
+          0.724
+        ],
+        [
+          0.074,
+          0.728
+        ],
+        [
+          0,
+          0.73
+        ]
+      ]
+    },
+    {
+      "id": "T2S17",
+      "start": 32.06666666666667,
+      "plate": "../visual/track2/backup/B05.png",
+      "focus": [
+        0.41,
+        0.604
+      ],
+      "move": "withdraw",
+      "acting": "nod",
+      "zoom": 1.23,
+      "subject_poly": [
+        [
+          0.083,
+          0.431
+        ],
+        [
+          0.17,
+          0.383
+        ],
+        [
+          0.303,
+          0.355
+        ],
+        [
+          0.369,
+          0.357
+        ],
+        [
+          0.374,
+          0.315
+        ],
+        [
+          0.427,
+          0.271
+        ],
+        [
+          0.55,
+          0.243
+        ],
+        [
+          0.643,
+          0.234
+        ],
+        [
+          0.659,
+          0.206
+        ],
+        [
+          0.705,
+          0.203
+        ],
+        [
+          0.73,
+          0.222
+        ],
+        [
+          0.691,
+          0.213
+        ],
+        [
+          0.668,
+          0.239
+        ],
+        [
+          0.737,
+          0.259
+        ],
+        [
+          0.776,
+          0.322
+        ],
+        [
+          0.803,
+          0.412
+        ],
+        [
+          0.785,
+          0.442
+        ],
+        [
+          0.739,
+          0.452
+        ],
+        [
+          0.701,
+          0.493
+        ],
+        [
+          0.762,
+          0.487
+        ],
+        [
+          0.815,
+          0.456
+        ],
+        [
+          0.849,
+          0.426
+        ],
+        [
+          0.872,
+          0.449
+        ],
+        [
+          0.864,
+          0.492
+        ],
+        [
+          0.818,
+          0.532
+        ],
+        [
+          0.72,
+          0.574
+        ],
+        [
+          0.704,
+          0.625
+        ],
+        [
+          0.747,
+          0.76
+        ],
+        [
+          0.683,
+          0.787
+        ],
+        [
+          0.638,
+          0.837
+        ],
+        [
+          0.638,
+          0.876
+        ],
+        [
+          0.661,
+          0.905
+        ],
+        [
+          0.673,
+          0.934
+        ],
+        [
+          0.617,
+          0.94
+        ],
+        [
+          0.529,
+          0.913
+        ],
+        [
+          0.44,
+          0.93
+        ],
+        [
+          0.358,
+          0.924
+        ],
+        [
+          0.308,
+          0.907
+        ],
+        [
+          0.368,
+          0.87
+        ],
+        [
+          0.385,
+          0.824
+        ],
+        [
+          0.269,
+          0.792
+        ],
+        [
+          0.283,
+          0.73
+        ],
+        [
+          0.262,
+          0.606
+        ],
+        [
+          0.177,
+          0.567
+        ],
+        [
+          0.116,
+          0.579
+        ],
+        [
+          0.082,
+          0.549
+        ],
+        [
+          0.093,
+          0.514
+        ],
+        [
+          0.068,
+          0.483
+        ]
+      ],
+      "offset_y": -0.021
+    },
+    {
+      "id": "T2S18",
+      "start": 33.6,
+      "plate": "../visual/track2/backup/B09.png",
+      "focus": [
+        0.27,
+        0.627
+      ],
+      "move": "tilt_down",
+      "acting": "pass",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0.345,
+          0.39
+        ],
+        [
+          0.359,
+          0.282
+        ],
+        [
+          0.423,
+          0.212
+        ],
+        [
+          0.518,
+          0.157
+        ],
+        [
+          0.655,
+          0.093
+        ],
+        [
+          0.794,
+          0.067
+        ],
+        [
+          0.948,
+          0.069
+        ],
+        [
+          1,
+          0.082
+        ],
+        [
+          1,
+          0.531
+        ],
+        [
+          0.936,
+          0.514
+        ],
+        [
+          0.864,
+          0.5
+        ],
+        [
+          0.822,
+          0.49
+        ],
+        [
+          0.723,
+          0.484
+        ],
+        [
+          0.664,
+          0.48
+        ],
+        [
+          0.566,
+          0.474
+        ],
+        [
+          0.5,
+          0.464
+        ],
+        [
+          0.455,
+          0.456
+        ]
+      ],
+      "events": [
+        {
+          "type": "moveback",
+          "center": [
+            0.275,
+            0.651
+          ],
+          "radii": [
+            0.247,
+            0.091
+          ],
+          "shift": [
+            0.008,
+            -0.004
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T2S19",
+      "start": 35.333333333333336,
+      "plate": "../visual/track2/backup/B04.png",
+      "focus": [
+        0.7,
+        0.42
+      ],
+      "move": "withdraw",
+      "acting": "lean",
+      "zoom": 1.15,
+      "subject_poly": [
+        [
+          0.14,
+          0.39
+        ],
+        [
+          0.24,
+          0.29
+        ],
+        [
+          0.34,
+          0.22
+        ],
+        [
+          0.45,
+          0.176
+        ],
+        [
+          0.65,
+          0.168
+        ],
+        [
+          0.74,
+          0.181
+        ],
+        [
+          0.79,
+          0.103
+        ],
+        [
+          0.92,
+          0.103
+        ],
+        [
+          0.98,
+          0.135
+        ],
+        [
+          0.89,
+          0.113
+        ],
+        [
+          0.83,
+          0.119
+        ],
+        [
+          0.79,
+          0.181
+        ],
+        [
+          0.92,
+          0.218
+        ],
+        [
+          0.98,
+          0.258
+        ],
+        [
+          1,
+          0.281
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0.776
+        ],
+        [
+          0.12,
+          0.718
+        ],
+        [
+          0.225,
+          0.684
+        ],
+        [
+          0.333,
+          0.665
+        ],
+        [
+          0.51,
+          0.655
+        ],
+        [
+          0.4,
+          0.625
+        ],
+        [
+          0.35,
+          0.66
+        ],
+        [
+          0.252,
+          0.638
+        ],
+        [
+          0.182,
+          0.609
+        ]
+      ],
+      "offset_x": -0.033
+    },
+    {
+      "id": "T2S20",
+      "start": 37.2,
+      "plate": "../visual/track2/backup/B10.png",
+      "focus": [
+        0.54,
+        0.5
+      ],
+      "move": "press",
+      "acting": "lean",
+      "zoom": 1.05,
+      "subject_poly": [
+        [
+          0,
+          0.1
+        ],
+        [
+          0.12,
+          0.065
+        ],
+        [
+          0.25,
+          0.041
+        ],
+        [
+          0.48,
+          0.036
+        ],
+        [
+          0.68,
+          0.034
+        ],
+        [
+          0.85,
+          0.06
+        ],
+        [
+          1,
+          0.104
+        ],
+        [
+          1,
+          0.836
+        ],
+        [
+          0.834,
+          0.897
+        ],
+        [
+          0.67,
+          0.928
+        ],
+        [
+          0.58,
+          0.947
+        ],
+        [
+          0.56,
+          1
+        ],
+        [
+          0.4,
+          1
+        ],
+        [
+          0.39,
+          0.94
+        ],
+        [
+          0.229,
+          0.92
+        ],
+        [
+          0.12,
+          0.897
+        ],
+        [
+          0,
+          0.854
+        ]
+      ],
+      "caption_anchor": [
+        497,
+        1440
+      ]
+    },
+    {
+      "id": "T2S21",
+      "start": 39.166666666666664,
+      "plate": "../visual/track2/backup/B11.png",
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "catch",
+      "acting": "recoil",
+      "zoom": 1.0,
+      "subject_poly": [
+        [
+          0.265,
+          0.707
+        ],
+        [
+          0.245,
+          0.642
+        ],
+        [
+          0.276,
+          0.608
+        ],
+        [
+          0.335,
+          0.577
+        ],
+        [
+          0.419,
+          0.557
+        ],
+        [
+          0.509,
+          0.554
+        ],
+        [
+          0.584,
+          0.566
+        ],
+        [
+          0.674,
+          0.594
+        ],
+        [
+          0.712,
+          0.634
+        ],
+        [
+          0.721,
+          0.686
+        ],
+        [
+          0.692,
+          0.731
+        ],
+        [
+          0.629,
+          0.76
+        ],
+        [
+          0.555,
+          0.78
+        ],
+        [
+          0.536,
+          0.807
+        ],
+        [
+          0.56,
+          0.822
+        ],
+        [
+          0.554,
+          0.879
+        ],
+        [
+          0.513,
+          0.903
+        ],
+        [
+          0.497,
+          1
+        ],
+        [
+          0.276,
+          1
+        ],
+        [
+          0.327,
+          0.915
+        ],
+        [
+          0.335,
+          0.853
+        ],
+        [
+          0.39,
+          0.805
+        ],
+        [
+          0.39,
+          0.782
+        ],
+        [
+          0.31,
+          0.749
+        ]
+      ],
+      "events": [
+        {
+          "type": "refocus",
+          "seconds": 0.66,
+          "lead": 0,
+          "time": 39.181
+        }
+      ]
+    },
+    {
+      "id": "T2S22",
+      "start": 40.86666666666667,
+      "plate": "../visual/track2/backup/B03.png",
+      "focus": [
+        0.61,
+        0.44
+      ],
+      "move": "right",
+      "acting": "nod",
+      "zoom": 1.26,
+      "subject_poly": [
+        [
+          0,
+          0.15
+        ],
+        [
+          0.06,
+          0.092
+        ],
+        [
+          0.13,
+          0.054
+        ],
+        [
+          0.22,
+          0.026
+        ],
+        [
+          0.42,
+          0.01
+        ],
+        [
+          0.61,
+          0.014
+        ],
+        [
+          0.77,
+          0.046
+        ],
+        [
+          0.88,
+          0.09
+        ],
+        [
+          1,
+          0.16
+        ],
+        [
+          1,
+          0.7
+        ],
+        [
+          0.86,
+          0.76
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0.61,
+          0.825
+        ],
+        [
+          0.64,
+          0.895
+        ],
+        [
+          0.68,
+          0.96
+        ],
+        [
+          0.69,
+          1
+        ],
+        [
+          0.25,
+          1
+        ],
+        [
+          0.31,
+          0.926
+        ],
+        [
+          0.34,
+          0.845
+        ],
+        [
+          0.36,
+          0.823
+        ],
+        [
+          0.19,
+          0.773
+        ],
+        [
+          0.1,
+          0.72
+        ],
+        [
+          0,
+          0.64
+        ]
+      ]
+    },
+    {
+      "id": "T2S23",
+      "start": 42.43333333333333,
+      "plate": "../visual/track2/backup/B11.png",
+      "focus": [
+        0.48,
+        0.397
+      ],
+      "move": "deadpan",
+      "acting": "lean",
+      "zoom": 1.3,
+      "subject_poly": [
+        [
+          0.265,
+          0.707
+        ],
+        [
+          0.245,
+          0.642
+        ],
+        [
+          0.276,
+          0.608
+        ],
+        [
+          0.335,
+          0.577
+        ],
+        [
+          0.419,
+          0.557
+        ],
+        [
+          0.509,
+          0.554
+        ],
+        [
+          0.584,
+          0.566
+        ],
+        [
+          0.674,
+          0.594
+        ],
+        [
+          0.712,
+          0.634
+        ],
+        [
+          0.721,
+          0.686
+        ],
+        [
+          0.692,
+          0.731
+        ],
+        [
+          0.629,
+          0.76
+        ],
+        [
+          0.555,
+          0.78
+        ],
+        [
+          0.536,
+          0.807
+        ],
+        [
+          0.56,
+          0.822
+        ],
+        [
+          0.554,
+          0.879
+        ],
+        [
+          0.513,
+          0.903
+        ],
+        [
+          0.497,
+          1
+        ],
+        [
+          0.276,
+          1
+        ],
+        [
+          0.327,
+          0.915
+        ],
+        [
+          0.335,
+          0.853
+        ],
+        [
+          0.39,
+          0.805
+        ],
+        [
+          0.39,
+          0.782
+        ],
+        [
+          0.31,
+          0.749
+        ]
+      ],
+      "offset_y": 0.044,
+      "events": [
+        {
+          "type": "moveback",
+          "center": [
+            0.63,
+            0.419
+          ],
+          "radii": [
+            0.192,
+            0.066
+          ],
+          "shift": [
+            0.011,
+            0.002
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T2S24",
+      "start": 44.5,
+      "plate": "../visual/track2/backup/B11.png",
+      "focus": [
+        0.48,
+        0.64
+      ],
+      "move": "tilt_down",
+      "acting": "nod",
+      "zoom": 1.015,
+      "subject_poly": null,
+      "mask": "mattes/B11_mirror.png",
+      "crop": [
+        0.18,
+        0.426,
+        0.87,
+        0.989
+      ],
+      "caption_anchor": [
+        519,
+        1410
+      ]
+    },
+    {
+      "id": "T2S25",
+      "start": 46.3,
+      "plate": "../visual/track2/backup/B11.png",
+      "focus": [
+        0.5,
+        0.47
+      ],
+      "move": "hold",
+      "acting": "pass",
+      "zoom": 1.008,
+      "subject_poly": null,
+      "crop": [
+        0.13,
+        0,
+        0.87,
+        0.535
+      ],
+      "entering_prop": {
+        "path": "mattes/B11_mirror.png",
+        "original_h": 1920,
+        "travel_y": -0.252,
+        "start": 0.03,
+        "end": 0.88
+      },
+      "caption_anchor": [
+        500,
+        1408
+      ]
+    },
+    {
+      "id": "T2S26",
+      "start": 47.8,
+      "plate": "../visual/track2/backup/B11.png",
+      "focus": [
+        0.5,
+        0.48
+      ],
+      "move": "withdraw",
+      "acting": "nod",
+      "zoom": 1.015,
+      "subject_poly": null,
+      "mask": "mattes/B11_mirror.png",
+      "crop": [
+        0.16,
+        0.19,
+        0.83,
+        0.84
+      ],
+      "caption_anchor": [
+        500,
+        1380
+      ]
+    },
+    {
+      "id": "T2S27",
+      "start": 49.1,
+      "plate": "../visual/track2/backup/B12.png",
+      "focus": [
+        0.43,
+        0.36
+      ],
+      "move": "punch",
+      "acting": "nod",
+      "zoom": 1.01,
+      "subject_poly": [
+        [
+          0,
+          0.191
+        ],
+        [
+          0.133,
+          0.159
+        ],
+        [
+          0.252,
+          0.141
+        ],
+        [
+          0.344,
+          0.143
+        ],
+        [
+          0.395,
+          0.134
+        ],
+        [
+          0.492,
+          0.121
+        ],
+        [
+          0.518,
+          0.135
+        ],
+        [
+          0.495,
+          0.151
+        ],
+        [
+          0.372,
+          0.163
+        ],
+        [
+          0.282,
+          0.18
+        ],
+        [
+          0.253,
+          0.222
+        ],
+        [
+          0.227,
+          0.248
+        ],
+        [
+          0.198,
+          0.256
+        ],
+        [
+          0.155,
+          0.244
+        ],
+        [
+          0.11,
+          0.26
+        ],
+        [
+          0.065,
+          0.28
+        ],
+        [
+          0,
+          0.306
+        ]
+      ],
+      "offset_y": 0,
+      "events": [
+        {
+          "type": "nod",
+          "center": [
+            0.27,
+            0.179
+          ],
+          "radii": [
+            0.247,
+            0.105
+          ],
+          "shift": [
+            0.016,
+            -0.006
+          ],
+          "seconds": 0.43,
+          "time": 50.8437
+        }
+      ]
+    }
+  ],
+  "audio": "../audio/t2/master.wav"
+}

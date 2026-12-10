@@ -1,0 +1,1798 @@
+{
+  "track": 1,
+  "width": 1080,
+  "height": 1920,
+  "out": "v4_track1_dialogue_twist.mp4",
+  "nframes": 1712,
+  "duration": 57.06666666666667,
+  "actual_probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1080,
+        "height": 1920,
+        "coded_width": 1080,
+        "coded_height": 1920,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 876544,
+        "duration": "57.066667",
+        "bit_rate": "2633774",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1712",
+        "extradata_size": 49,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2739168,
+        "duration": "57.066000",
+        "bit_rate": "224684",
+        "nb_frames": "2676",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "filename": "v4_track1_dialogue_twist.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "57.066667",
+      "size": "20455189",
+      "bit_rate": "2867549",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf61.7.103"
+      }
+    }
+  },
+  "cut_count": 28,
+  "caption_count": 46,
+  "shot_mean": 2.0380952380952384,
+  "shot_max": 2.8333333333333335,
+  "cpu_wall_s": 6.5,
+  "shots": [
+    {
+      "shot": "T1S01",
+      "range": [
+        0,
+        48
+      ],
+      "seconds": 1.6,
+      "source": "A01.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.8442,
+        "bbox": [
+          0,
+          0,
+          1080,
+          1920
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "tilt_down",
+      "acting": "lean",
+      "frame_MAD_motion_median": 1.372,
+      "captions": [
+        {
+          "text": "너, 일부러 안 받았지?",
+          "start": 0.0983,
+          "end": 1.4803,
+          "bbox_1080": [
+            174,
+            1270,
+            823,
+            1402
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S02",
+      "range": [
+        48,
+        108
+      ],
+      "seconds": 2.0,
+      "source": "A02.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.71753,
+        "bbox": [
+          0,
+          0,
+          1080,
+          1920
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "right",
+      "acting": "recoil",
+      "frame_MAD_motion_median": 0.707,
+      "captions": [
+        {
+          "text": "봤어?",
+          "start": 1.6003,
+          "end": 2.1667,
+          "bbox_1080": [
+            404,
+            1274,
+            591,
+            1398
+          ]
+        },
+        {
+          "text": "나 손 뒤로 빼는 거.",
+          "start": 2.3387,
+          "end": 3.4923,
+          "bbox_1080": [
+            214,
+            1296,
+            782,
+            1377
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S03",
+      "range": [
+        108,
+        181
+      ],
+      "seconds": 2.433333333333333,
+      "source": "A03.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.24406,
+        "bbox": [
+          0,
+          846,
+          1026,
+          975
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "tilt_down",
+      "acting": "none",
+      "frame_MAD_motion_median": 1.085,
+      "captions": [
+        {
+          "text": "다 봤지.",
+          "start": 3.6307,
+          "end": 4.4727,
+          "bbox_1080": [
+            370,
+            1297,
+            625,
+            1375
+          ]
+        },
+        {
+          "text": "꽃이 네 구두에",
+          "start": 5.0307,
+          "end": 6.8807,
+          "bbox_1080": [
+            276,
+            1296,
+            719,
+            1376
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S04",
+      "range": [
+        181,
+        248
+      ],
+      "seconds": 2.2333333333333334,
+      "source": "A03.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.24406,
+        "bbox": [
+          0,
+          846,
+          1026,
+          975
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "drop",
+      "acting": "pass",
+      "frame_MAD_motion_median": 1.427,
+      "captions": [
+        {
+          "text": "꽃이 네 구두에",
+          "start": 5.0307,
+          "end": 6.8807,
+          "bbox_1080": [
+            276,
+            1296,
+            719,
+            1376
+          ]
+        },
+        {
+          "text": "딱 떨어졌잖아.",
+          "start": 6.8807,
+          "end": 8.1413,
+          "bbox_1080": [
+            276,
+            1297,
+            721,
+            1375
+          ]
+        },
+        {
+          "text": "어디 봐.",
+          "start": 8.263,
+          "end": 9.009,
+          "bbox_1080": [
+            370,
+            1297,
+            625,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S05",
+      "range": [
+        248,
+        304
+      ],
+      "seconds": 1.8666666666666667,
+      "source": "A04.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.62458,
+        "bbox": [
+          0,
+          0,
+          970,
+          1920
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "swivel",
+      "acting": "pass",
+      "frame_MAD_motion_median": 1.046,
+      "captions": [
+        {
+          "text": "어디 봐.",
+          "start": 8.263,
+          "end": 9.009,
+          "bbox_1080": [
+            370,
+            1297,
+            625,
+            1375
+          ]
+        },
+        {
+          "text": "많이 꺾였어?",
+          "start": 9.237,
+          "end": 10.03,
+          "bbox_1080": [
+            298,
+            1296,
+            699,
+            1377
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S06",
+      "range": [
+        304,
+        365
+      ],
+      "seconds": 2.033333333333333,
+      "source": "A06.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.80373,
+        "bbox": [
+          0,
+          51,
+          1080,
+          1869
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "press",
+      "acting": "nod",
+      "frame_MAD_motion_median": 0.821,
+      "captions": [
+        {
+          "text": "그게 궁금해?",
+          "start": 10.15,
+          "end": 11.1393,
+          "bbox_1080": [
+            300,
+            1297,
+            697,
+            1375
+          ]
+        },
+        {
+          "text": "너 이 색 좋아해서",
+          "start": 11.1553,
+          "end": 12.3923,
+          "bbox_1080": [
+            236,
+            1297,
+            759,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S07",
+      "range": [
+        365,
+        415
+      ],
+      "seconds": 1.6666666666666667,
+      "source": "A04.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.62458,
+        "bbox": [
+          0,
+          0,
+          970,
+          1920
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "left",
+      "acting": "pass",
+      "frame_MAD_motion_median": 0.952,
+      "captions": [
+        {
+          "text": "너 이 색 좋아해서",
+          "start": 11.1553,
+          "end": 12.3923,
+          "bbox_1080": [
+            236,
+            1297,
+            759,
+            1375
+          ]
+        },
+        {
+          "text": "꽃집을 두 군데나 갔어.",
+          "start": 12.3923,
+          "end": 13.7033,
+          "bbox_1080": [
+            158,
+            1296,
+            838,
+            1377
+          ]
+        },
+        {
+          "text": "알아. 나 그 꽃",
+          "start": 13.8233,
+          "end": 15.2527,
+          "bbox_1080": [
+            288,
+            1297,
+            707,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S08",
+      "range": [
+        415,
+        489
+      ],
+      "seconds": 2.466666666666667,
+      "source": "A13.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.77299,
+        "bbox": [
+          0,
+          11,
+          1080,
+          1909
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "withdraw",
+      "acting": "lean",
+      "frame_MAD_motion_median": 0.506,
+      "captions": [
+        {
+          "text": "알아. 나 그 꽃",
+          "start": 13.8233,
+          "end": 15.2527,
+          "bbox_1080": [
+            288,
+            1297,
+            707,
+            1375
+          ]
+        },
+        {
+          "text": "진짜 갖고 싶어.",
+          "start": 15.2527,
+          "end": 16.1863,
+          "bbox_1080": [
+            262,
+            1296,
+            735,
+            1377
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S09",
+      "range": [
+        489,
+        572
+      ],
+      "seconds": 2.7666666666666666,
+      "source": "A05.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.28972,
+        "bbox": [
+          0,
+          277,
+          448,
+          1643
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "right",
+      "acting": "recoil",
+      "frame_MAD_motion_median": 0.703,
+      "captions": [
+        {
+          "text": "갖고 싶은 애가",
+          "start": 16.3267,
+          "end": 17.5767,
+          "bbox_1080": [
+            276,
+            1297,
+            721,
+            1375
+          ]
+        },
+        {
+          "text": "왜 이만큼 뒤로 가?",
+          "start": 17.5767,
+          "end": 18.9633,
+          "bbox_1080": [
+            218,
+            1296,
+            779,
+            1377
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S10",
+      "range": [
+        572,
+        627
+      ],
+      "seconds": 1.8333333333333333,
+      "source": "A09.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.82269,
+        "bbox": [
+          0,
+          22,
+          1080,
+          1898
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "tilt_up",
+      "acting": "lean",
+      "frame_MAD_motion_median": 0.993,
+      "captions": [
+        {
+          "text": "소연아. 꽃 던질 때,",
+          "start": 19.0957,
+          "end": 20.8327,
+          "bbox_1080": [
+            214,
+            1293,
+            781,
+            1379
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S11",
+      "range": [
+        627,
+        673
+      ],
+      "seconds": 1.5333333333333334,
+      "source": "A07.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.41534,
+        "bbox": [
+          0,
+          929,
+          1080,
+          991
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "rack",
+      "acting": "pass",
+      "frame_MAD_motion_median": 1.071,
+      "captions": [
+        {
+          "text": "다들 어디 보고 있었어?",
+          "start": 20.9947,
+          "end": 22.3073,
+          "bbox_1080": [
+            154,
+            1296,
+            841,
+            1377
+          ]
+        },
+        {
+          "text": "나 아니야?",
+          "start": 22.4273,
+          "end": 22.9927,
+          "bbox_1080": [
+            332,
+            1297,
+            665,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S12",
+      "range": [
+        673,
+        749
+      ],
+      "seconds": 2.533333333333333,
+      "source": "A06.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.80373,
+        "bbox": [
+          0,
+          51,
+          1080,
+          1869
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "doubt",
+      "acting": "nod",
+      "frame_MAD_motion_median": 0.589,
+      "captions": [
+        {
+          "text": "나 아니야?",
+          "start": 22.4273,
+          "end": 22.9927,
+          "bbox_1080": [
+            332,
+            1297,
+            665,
+            1375
+          ]
+        },
+        {
+          "text": "나 돈 주고",
+          "start": 23.2507,
+          "end": 23.9377,
+          "bbox_1080": [
+            340,
+            1297,
+            657,
+            1375
+          ]
+        },
+        {
+          "text": "머리도 했는데?",
+          "start": 23.9377,
+          "end": 24.8377,
+          "bbox_1080": [
+            265,
+            1296,
+            731,
+            1377
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S13",
+      "range": [
+        749,
+        803
+      ],
+      "seconds": 1.8,
+      "source": "A07.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.41539,
+        "bbox": [
+          0,
+          929,
+          1080,
+          991
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "slide_l",
+      "acting": "pass",
+      "frame_MAD_motion_median": 0.997,
+      "captions": [
+        {
+          "text": "너한텐 기사님 하나.",
+          "start": 24.978,
+          "end": 26.227,
+          "bbox_1080": [
+            202,
+            1297,
+            794,
+            1375
+          ]
+        },
+        {
+          "text": "나한텐 폰이",
+          "start": 26.386,
+          "end": 27.336,
+          "bbox_1080": [
+            318,
+            1296,
+            679,
+            1377
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S14",
+      "range": [
+        803,
+        849
+      ],
+      "seconds": 1.5333333333333334,
+      "source": "A09.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.82269,
+        "bbox": [
+          0,
+          22,
+          1080,
+          1898
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "left",
+      "acting": "lean",
+      "frame_MAD_motion_median": 0.931,
+      "captions": [
+        {
+          "text": "나한텐 폰이",
+          "start": 26.386,
+          "end": 27.336,
+          "bbox_1080": [
+            318,
+            1296,
+            679,
+            1377
+          ]
+        },
+        {
+          "text": "쫙 올라오더라.",
+          "start": 27.336,
+          "end": 28.1847,
+          "bbox_1080": [
+            276,
+            1297,
+            721,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S15",
+      "range": [
+        849,
+        918
+      ],
+      "seconds": 2.3,
+      "source": "A10.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.26393,
+        "bbox": [
+          0,
+          238,
+          502,
+          1682
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "press",
+      "acting": "nod",
+      "frame_MAD_motion_median": 0.583,
+      "captions": [
+        {
+          "text": "받는 거 찍어 주려고",
+          "start": 28.326,
+          "end": 29.576,
+          "bbox_1080": [
+            204,
+            1296,
+            793,
+            1377
+          ]
+        },
+        {
+          "text": "그랬겠지.",
+          "start": 29.576,
+          "end": 30.4517,
+          "bbox_1080": [
+            348,
+            1297,
+            647,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S16",
+      "range": [
+        918,
+        1003
+      ],
+      "seconds": 2.8333333333333335,
+      "source": "A02.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.71767,
+        "bbox": [
+          0,
+          0,
+          1080,
+          1920
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "right",
+      "acting": "lean",
+      "frame_MAD_motion_median": 0.502,
+      "captions": [
+        {
+          "text": "나도 그랬어.",
+          "start": 30.625,
+          "end": 31.647000000000002,
+          "bbox_1080": [
+            307,
+            1297,
+            689,
+            1375
+          ]
+        },
+        {
+          "text": "네 동생이 이거",
+          "start": 31.875,
+          "end": 33.765,
+          "bbox_1080": [
+            278,
+            1296,
+            719,
+            1377
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S17",
+      "range": [
+        1003,
+        1063
+      ],
+      "seconds": 2.0,
+      "source": "A08.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.50266,
+        "bbox": [
+          0,
+          245,
+          914,
+          1675
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "lock",
+      "acting": "none",
+      "frame_MAD_motion_median": 0.519,
+      "captions": [
+        {
+          "text": "네 동생이 이거",
+          "start": 31.875,
+          "end": 33.765,
+          "bbox_1080": [
+            274,
+            1394,
+            715,
+            1475
+          ]
+        },
+        {
+          "text": "보여 주기 전까진.",
+          "start": 33.775,
+          "end": 35.2387,
+          "bbox_1080": [
+            231,
+            1395,
+            759,
+            1473
+          ]
+        },
+        {
+          "text": "영상 끄지 마세요?",
+          "start": 35.377,
+          "end": 36.47,
+          "bbox_1080": [
+            222,
+            1394,
+            767,
+            1474
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S18",
+      "range": [
+        1063,
+        1148
+      ],
+      "seconds": 2.8333333333333335,
+      "source": "A10.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.26687,
+        "bbox": [
+          616,
+          241,
+          464,
+          1679
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "doubt",
+      "acting": "nod",
+      "frame_MAD_motion_median": 0.446,
+      "captions": [
+        {
+          "text": "영상 끄지 마세요?",
+          "start": 35.377,
+          "end": 36.47,
+          "bbox_1080": [
+            226,
+            1296,
+            771,
+            1376
+          ]
+        },
+        {
+          "text": "누가 이걸 보냈어?",
+          "start": 36.877,
+          "end": 37.9737,
+          "bbox_1080": [
+            226,
+            1297,
+            769,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S19",
+      "range": [
+        1148,
+        1211
+      ],
+      "seconds": 2.1,
+      "source": "A09.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.82263,
+        "bbox": [
+          0,
+          22,
+          1080,
+          1898
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "deadpan",
+      "acting": "lean",
+      "frame_MAD_motion_median": 0.326,
+      "captions": [
+        {
+          "text": "민수.",
+          "start": 38.39,
+          "end": 39.0,
+          "bbox_1080": [
+            412,
+            1297,
+            584,
+            1375
+          ]
+        },
+        {
+          "text": "내가 부케 받으면,",
+          "start": 39.29,
+          "end": 40.463,
+          "bbox_1080": [
+            234,
+            1293,
+            763,
+            1379
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S20",
+      "range": [
+        1211,
+        1263
+      ],
+      "seconds": 1.7333333333333334,
+      "source": "A14.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.72278,
+        "bbox": [
+          0,
+          0,
+          986,
+          1920
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "press",
+      "acting": "lean",
+      "frame_MAD_motion_median": 0.893,
+      "captions": [
+        {
+          "text": "내가 부케 받으면,",
+          "start": 39.29,
+          "end": 40.463,
+          "bbox_1080": [
+            234,
+            1293,
+            763,
+            1379
+          ]
+        },
+        {
+          "text": "거기서 반지 꺼내려고.",
+          "start": 40.54,
+          "end": 41.9787,
+          "bbox_1080": [
+            172,
+            1296,
+            825,
+            1377
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S21",
+      "range": [
+        1263,
+        1316
+      ],
+      "seconds": 1.7666666666666666,
+      "source": "A06.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.80373,
+        "bbox": [
+          0,
+          51,
+          1080,
+          1869
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "snap",
+      "acting": "recoil",
+      "frame_MAD_motion_median": 0.315,
+      "captions": [
+        {
+          "text": "잠깐. 내 결혼식에서?",
+          "start": 42.137,
+          "end": 43.696,
+          "bbox_1080": [
+            180,
+            1296,
+            817,
+            1377
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S22",
+      "range": [
+        1316,
+        1362
+      ],
+      "seconds": 1.5333333333333334,
+      "source": "A10.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.26686,
+        "bbox": [
+          616,
+          241,
+          464,
+          1679
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "pivot",
+      "acting": "lean",
+      "frame_MAD_motion_median": 0.792,
+      "captions": [
+        {
+          "text": "나한텐 말도 안 했는데?",
+          "start": 43.987,
+          "end": 45.2897,
+          "bbox_1080": [
+            154,
+            1297,
+            843,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S23",
+      "range": [
+        1362,
+        1422
+      ],
+      "seconds": 2.0,
+      "source": "A09.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.8223,
+        "bbox": [
+          0,
+          22,
+          1080,
+          1898
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "press",
+      "acting": "nod",
+      "frame_MAD_motion_median": 0.777,
+      "captions": [
+        {
+          "text": "나한테도. 싫으면,",
+          "start": 45.439,
+          "end": 46.931,
+          "bbox_1080": [
+            234,
+            1293,
+            762,
+            1379
+          ]
+        },
+        {
+          "text": "거기서 다 듣게",
+          "start": 47.036,
+          "end": 48.286,
+          "bbox_1080": [
+            274,
+            1296,
+            721,
+            1377
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S24",
+      "range": [
+        1422,
+        1474
+      ],
+      "seconds": 1.7333333333333334,
+      "source": "A07.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        43,
+        634,
+        648,
+        1709
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.56838,
+        "bbox": [
+          0,
+          528,
+          1080,
+          1392
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "slide_l",
+      "acting": "lean",
+      "frame_MAD_motion_median": 0.979,
+      "captions": [
+        {
+          "text": "거기서 다 듣게",
+          "start": 47.036,
+          "end": 48.286,
+          "bbox_1080": [
+            278,
+            1380,
+            725,
+            1461
+          ]
+        },
+        {
+          "text": "말하라고?",
+          "start": 48.286,
+          "end": 48.999,
+          "bbox_1080": [
+            344,
+            1382,
+            658,
+            1460
+          ]
+        },
+        {
+          "text": "꽃 하나 받는데",
+          "start": 49.119,
+          "end": 50.3573,
+          "bbox_1080": [
+            280,
+            1382,
+            721,
+            1460
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S25",
+      "range": [
+        1474,
+        1555
+      ],
+      "seconds": 2.7,
+      "source": "A05.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.28972,
+        "bbox": [
+          0,
+          277,
+          448,
+          1643
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "right",
+      "acting": "nod",
+      "frame_MAD_motion_median": 0.722,
+      "captions": [
+        {
+          "text": "꽃 하나 받는데",
+          "start": 49.119,
+          "end": 50.3573,
+          "bbox_1080": [
+            278,
+            1297,
+            719,
+            1375
+          ]
+        },
+        {
+          "text": "식을 두 번 할 뻔했네.",
+          "start": 50.3573,
+          "end": 51.7043,
+          "bbox_1080": [
+            184,
+            1296,
+            813,
+            1377
+          ]
+        },
+        {
+          "text": "근데 너.",
+          "start": 51.8243,
+          "end": 52.5137,
+          "bbox_1080": [
+            370,
+            1297,
+            625,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S26",
+      "range": [
+        1555,
+        1622
+      ],
+      "seconds": 2.2333333333333334,
+      "source": "A11.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.66959,
+        "bbox": [
+          153,
+          0,
+          927,
+          1920
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "tilt_up",
+      "acting": "pass",
+      "frame_MAD_motion_median": 0.736,
+      "captions": [
+        {
+          "text": "근데 너.",
+          "start": 51.8243,
+          "end": 52.5137,
+          "bbox_1080": [
+            370,
+            1297,
+            625,
+            1375
+          ]
+        },
+        {
+          "text": "그건 왜 자꾸 숨겨?",
+          "start": 52.8047,
+          "end": 53.9323,
+          "bbox_1080": [
+            216,
+            1296,
+            780,
+            1377
+          ]
+        },
+        {
+          "text": "이거?",
+          "start": 54.0523,
+          "end": 54.5117,
+          "bbox_1080": [
+            404,
+            1297,
+            591,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S27",
+      "range": [
+        1622,
+        1661
+      ],
+      "seconds": 1.3,
+      "source": "A15.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.06646,
+        "bbox": [
+          0,
+          1524,
+          547,
+          396
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "tilt_down",
+      "acting": "pass",
+      "frame_MAD_motion_median": 1.944,
+      "captions": [
+        {
+          "text": "이거?",
+          "start": 54.0523,
+          "end": 54.5117,
+          "bbox_1080": [
+            404,
+            1297,
+            591,
+            1375
+          ]
+        },
+        {
+          "text": "다시 던져?",
+          "start": 54.5697,
+          "end": 55.2333,
+          "bbox_1080": [
+            330,
+            1296,
+            665,
+            1377
+          ]
+        },
+        {
+          "text": "아니.",
+          "start": 55.3547,
+          "end": 55.679700000000004,
+          "bbox_1080": [
+            412,
+            1297,
+            584,
+            1375
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "T1S28",
+      "range": [
+        1661,
+        1712
+      ],
+      "seconds": 1.7,
+      "source": "A12.png",
+      "source_size": [
+        1080,
+        1920
+      ],
+      "cover_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "depth": {
+        "mode": "restored_edge+segmented_actor",
+        "coverage": 0.24325,
+        "bbox": [
+          0,
+          178,
+          540,
+          1742
+        ],
+        "repair_radius_px": 22
+      },
+      "action": "drop",
+      "acting": "pass",
+      "frame_MAD_motion_median": 1.163,
+      "captions": [
+        {
+          "text": "아니.",
+          "start": 55.3547,
+          "end": 55.679700000000004,
+          "bbox_1080": [
+            412,
+            1297,
+            584,
+            1375
+          ]
+        },
+        {
+          "text": "손으로 줘.",
+          "start": 56.0547,
+          "end": 56.7717,
+          "bbox_1080": [
+            336,
+            1297,
+            659,
+            1375
+          ]
+        }
+      ]
+    }
+  ],
+  "captions_container_onset_max_ms": 33.03,
+  "caption_source_token_coverage_errors": [],
+  "actual_decoded_frame_count": 1712,
+  "final_sha256": "b924b67166a96e52d309932694ed91c4362c52240bba88618ac3023989a98805"
+}

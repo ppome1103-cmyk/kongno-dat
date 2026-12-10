@@ -1,0 +1,432 @@
+[
+  {
+    "voice_id": "tc_6b10f20be4467966f0f4780e",
+    "voice_name": {
+      "eng": "Hoseong",
+      "kor": "호성"
+    },
+    "gender": "male",
+    "age": "middle_age",
+    "use_cases": [
+      "Conversational"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_6af54d77f4d336c400d1370d",
+    "voice_name": {
+      "eng": "Jinheon",
+      "kor": "진헌"
+    },
+    "gender": "male",
+    "age": "young_adult",
+    "use_cases": [
+      "Voicemail/Voice Assistant"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_6ae2b38a6c6f117dcc049386",
+    "voice_name": {
+      "eng": "Ayun",
+      "kor": "아윤"
+    },
+    "gender": "female",
+    "age": "child",
+    "use_cases": [
+      "Game",
+      "Anime"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_6a98d65b0402016f616a7ac3",
+    "voice_name": {
+      "eng": "Junwoo",
+      "kor": "준우"
+    },
+    "gender": "male",
+    "age": "child",
+    "use_cases": [
+      "Anime",
+      "Game"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_6a7446c19f2d7dfed990a900",
+    "voice_name": {
+      "eng": "Eunkyung",
+      "kor": "은경"
+    },
+    "gender": "female",
+    "age": "young_adult",
+    "use_cases": [
+      "Conversational",
+      "Radio/Podcast"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_6a4f2130d153a5cac8e19996",
+    "voice_name": {
+      "eng": "Jiseon",
+      "kor": "지선"
+    },
+    "gender": "female",
+    "age": "middle_age",
+    "use_cases": [
+      "Audiobook/Storytelling",
+      "Radio/Podcast"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_6a3350f8e5a50a4abe948fa8",
+    "voice_name": {
+      "eng": "Doyoon",
+      "kor": "도윤"
+    },
+    "gender": "male",
+    "age": "young_adult",
+    "use_cases": [
+      "Conversational",
+      "TikTok/Reels/Shorts"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_6a21054564d676539427427e",
+    "voice_name": {
+      "eng": "Hyejin",
+      "kor": "혜진"
+    },
+    "gender": "female",
+    "age": "middle_age",
+    "use_cases": [
+      "Conversational",
+      "TikTok/Reels/Shorts"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_69f2e455ea79fd197aa0476f",
+    "voice_name": {
+      "eng": "Seohyeon",
+      "kor": "서현"
+    },
+    "gender": "female",
+    "age": "young_adult",
+    "use_cases": [
+      "Announcer",
+      "Conversational"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_699d27b557c86e3f4249c051",
+    "voice_name": {
+      "eng": "Okji",
+      "kor": "옥지"
+    },
+    "gender": "female",
+    "age": "child",
+    "use_cases": [
+      "TikTok/Reels/Shorts",
+      "Conversational"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_699d27ef573c4c4d91aa411d",
+    "voice_name": {
+      "eng": "Eogwool",
+      "kor": "억울이"
+    },
+    "gender": "female",
+    "age": "child",
+    "use_cases": [
+      "TikTok/Reels/Shorts",
+      "Conversational"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_694b51e6dc12c8f4ec1a959c",
+    "voice_name": {
+      "eng": "Jungsook",
+      "kor": "정숙"
+    },
+    "gender": "female",
+    "age": "middle_age",
+    "use_cases": [
+      "Conversational",
+      "TikTok/Reels/Shorts"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_694395d43f2c8d9d43e9a897",
+    "voice_name": {
+      "eng": "Byunghun",
+      "kor": "병훈"
+    },
+    "gender": "male",
+    "age": "middle_age",
+    "use_cases": [
+      "Conversational",
+      "TikTok/Reels/Shorts"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_68f0727fd62a5934102f7ec0",
+    "voice_name": {
+      "eng": "Minuk",
+      "kor": "민욱"
+    },
+    "gender": "male",
+    "age": "middle_age",
+    "use_cases": [
+      "Conversational",
+      "Radio/Podcast"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+    "voice_name": {
+      "eng": "Heesu",
+      "kor": "희수"
+    },
+    "gender": "female",
+    "age": "young_adult",
+    "use_cases": [
+      "Conversational",
+      "TikTok/Reels/Shorts"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "voice_id": "tc_692799c46508f6b9468c54c7",
+    "voice_name": {
+      "eng": "Daeun",
+      "kor": "다은"
+    },
+    "gender": "female",
+    "age": "young_adult",
+    "use_cases": [
+      "TikTok/Reels/Shorts",
+      "Conversational"
+    ],
+    "models": [
+      {
+        "version": "ssfm-v31",
+        "emotions": [
+          "angry",
+          "happy",
+          "normal",
+          "sad",
+          "tonedown",
+          "toneup",
+          "whisper"
+        ]
+      }
+    ]
+  }
+]

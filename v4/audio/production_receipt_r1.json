@@ -1,0 +1,44 @@
+{
+  "r0_receipt": "production_receipt.json",
+  "r1_pickup_workflow": "https://github.com/ppome1103-cmyk/kongno-dat/actions/runs/48594528051",
+  "r1_commit": "d54bd1f22c345cf425864499917a8f25377cb1b6",
+  "r1_artifact_sha256": "9d42290275459e51af51ee81db198180657c8f30f7af0b99a477f322a02c655a",
+  "regenerated_lines": [
+    "t1_14"
+  ],
+  "previous": "민수. 내가 부케 받으면 거기서 무릎 꿇으려고.",
+  "replacement": "민수. 내가 부케 받으면, 거기서 반지 꺼내려고.",
+  "tts_request": {
+    "text": "민수. 내가 부케 받으면, 거기서 반지 꺼내려고.",
+    "model": "ssfm-v31",
+    "voice_id": "tc_6a7446c19f2d7dfed990a900",
+    "language": "KOR",
+    "output": {
+      "tempo": 1.07,
+      "audio_pitch": -1,
+      "audio_format": "mp3"
+    },
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "tonedown",
+      "emotion_intensity": 0.65
+    }
+  },
+  "original_master_sha256": "c059ef3e64e3db762c228ec09b67c0f5f5a802d89cf57310b6dab6148271643c",
+  "current_master_sha256": "ceb566f9e5fe6389194b0182403480868a528e0e76641661360aeac4dd30ce87",
+  "t2_master_sha256_same_as_r0": "ae40714ae301b79c163cac3ba540be51a8d450fa309adbb868abe45f51683012",
+  "ring_word_start": 40.89,
+  "full_track_asr_contains": "반지 꺼내려고",
+  "isolated_asr": {
+    "t1_14": [
+      {
+        "text": " 민수, 내가 부케받으면 거기서 반지 꺼내려고",
+        "start": 0.0,
+        "end": 3.68
+      }
+    ]
+  },
+  "post_mix_character_error_rate": 0.0451,
+  "duration": 57.06666666666667,
+  "global_tempo_change": 1.0
+}

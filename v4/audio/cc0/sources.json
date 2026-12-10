@@ -1,0 +1,47 @@
+[
+  {
+    "id": "snip",
+    "creator": "Breviceps",
+    "source": "https://freesound.org/people/Breviceps/sounds/445965/",
+    "file": "snip.mp3",
+    "preview": "https://cdn.freesound.org/previews/445/445965_9159316-hq.mp3",
+    "license": "CC0 1.0",
+    "sha256": "11fc76630617435febc1b1dd818194c073a88e83ad8604a4d64fb66b0e7fd681"
+  },
+  {
+    "id": "buzz",
+    "creator": "StarTowerStudio",
+    "source": "https://freesound.org/people/StarTowerStudio/sounds/424986/",
+    "file": "buzz.mp3",
+    "preview": "https://cdn.freesound.org/previews/424/424986_8533382-hq.mp3",
+    "license": "CC0 1.0",
+    "sha256": "854be80fb6f0c00f6517eba5120ef280f9f9322257f0540d718db3c15e557fa4"
+  },
+  {
+    "id": "wrap",
+    "creator": "G.M_Isaac",
+    "source": "https://freesound.org/people/G.M_Isaac/sounds/860166/",
+    "file": "wrap.mp3",
+    "preview": "https://cdn.freesound.org/previews/860/860166_18954119-hq.mp3",
+    "license": "CC0 1.0",
+    "sha256": "c6ff6e22adedaf062366a5080597c4008e62bcb970f3c077fa437d30c504326f"
+  },
+  {
+    "id": "hall",
+    "creator": "klankbeeld",
+    "source": "https://freesound.org/people/klankbeeld/sounds/171462/",
+    "file": "hall.mp3",
+    "preview": "https://cdn.freesound.org/previews/171/171462_1648170-hq.mp3",
+    "license": "CC0 1.0",
+    "sha256": "caff12aa3016c53f3ec95a4eb085bb51d8097fc9edbadf8d3f2176012bb2c910"
+  },
+  {
+    "id": "dryer",
+    "creator": "Breviceps",
+    "source": "https://freesound.org/people/Breviceps/sounds/457028/",
+    "file": "dryer.mp3",
+    "preview": "https://cdn.freesound.org/previews/457/457028_9159316-hq.mp3",
+    "license": "CC0 1.0",
+    "sha256": "8f186b793e3de19e2d89e1a163601d4def73bdb6257c1e19fdf58987fdc52622"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "provider": "Typecast SSFM v3.1, official API",
+  "workflow": "https://github.com/ppome1103-cmyk/kongno-dat/actions/runs/48593474559",
+  "job": "149319537326",
+  "commit": "5a321fdd4c212c29118743b6793e839e1eb28368",
+  "artifact_zip_sha256": "db55c2ecc18a343989662ffb63ff40381cc5350920ce9599e31597d90bfb41a3",
+  "encryption": "GitHub Actions emits CMS AES256 encrypted packet only. Its envelope was verified by SHA-256 locally before decrypt. Restricted original takes not included.",
+  "local_checks": {
+    "t1": {
+      "master_sha256": "c059ef3e64e3db762c228ec09b67c0f5f5a802d89cf57310b6dab6148271643c",
+      "words": 126,
+      "lufs": "-14.03",
+      "true_peak_dbtp": "-1.70",
+      "foley": 29,
+      "duration": 57.0,
+      "edited_duration_change_ratio": 1.0,
+      "asr_character_error_rate": 0.0526
+    },
+    "t2": {
+      "master_sha256": "ae40714ae301b79c163cac3ba540be51a8d450fa309adbb868abe45f51683012",
+      "words": 113,
+      "lufs": "-14.00",
+      "true_peak_dbtp": "-1.70",
+      "foley": 27,
+      "duration": 51.833333333333336,
+      "edited_duration_change_ratio": 1.0,
+      "asr_character_error_rate": 0.0591
+    }
+  }
+}
