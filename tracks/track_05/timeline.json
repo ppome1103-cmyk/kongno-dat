@@ -1,0 +1,384 @@
+[
+  {
+    "scene": 1,
+    "start": 0,
+    "end": 2.4667,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "지구에",
+        "start": 0.104,
+        "duration": 0.5
+      },
+      {
+        "text": "줄을",
+        "start": 0.604,
+        "duration": 0.238
+      },
+      {
+        "text": "딱",
+        "start": 0.954,
+        "duration": 0.25
+      },
+      {
+        "text": "맞게",
+        "start": 1.204,
+        "duration": 0.3
+      },
+      {
+        "text": "감았어.",
+        "start": 1.504,
+        "duration": 0.536
+      }
+    ]
+  },
+  {
+    "scene": 2,
+    "start": 2.4667,
+    "end": 5.3667,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "줄을",
+        "start": 2.5737,
+        "duration": 0.3
+      },
+      {
+        "text": "일",
+        "start": 2.8737,
+        "duration": 0.25
+      },
+      {
+        "text": "미터만",
+        "start": 3.1237,
+        "duration": 0.4
+      },
+      {
+        "text": "늘려서",
+        "start": 3.5237,
+        "duration": 0.45
+      },
+      {
+        "text": "고르게",
+        "start": 3.9737,
+        "duration": 0.4
+      },
+      {
+        "text": "띄우면?",
+        "start": 4.3737,
+        "duration": 0.543
+      }
+    ]
+  },
+  {
+    "scene": 3,
+    "start": 5.3667,
+    "end": 7.9,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "지나갈",
+        "start": 5.4677,
+        "duration": 0.4
+      },
+      {
+        "text": "수",
+        "start": 5.8677,
+        "duration": 0.05
+      },
+      {
+        "text": "있는",
+        "start": 5.9177,
+        "duration": 0.35
+      },
+      {
+        "text": "가장",
+        "start": 6.2677,
+        "duration": 0.45
+      },
+      {
+        "text": "큰",
+        "start": 6.7177,
+        "duration": 0.25
+      },
+      {
+        "text": "건?",
+        "start": 6.9677,
+        "duration": 0.45
+      }
+    ]
+  },
+  {
+    "scene": 4,
+    "start": 7.9,
+    "end": 10.4333,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "종이?",
+        "start": 8.007,
+        "duration": 0.465
+      },
+      {
+        "text": "개미?",
+        "start": 8.807,
+        "duration": 0.344
+      },
+      {
+        "text": "고양이?",
+        "start": 9.407,
+        "duration": 0.583
+      }
+    ]
+  },
+  {
+    "scene": 5,
+    "start": 10.4333,
+    "end": 11.8667,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "삼.",
+        "start": 10.4993,
+        "duration": 0.524
+      }
+    ]
+  },
+  {
+    "scene": 6,
+    "start": 11.8667,
+    "end": 13.3,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "이.",
+        "start": 11.9197,
+        "duration": 0.447
+      }
+    ]
+  },
+  {
+    "scene": 7,
+    "start": 13.3,
+    "end": 14.7333,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "일.",
+        "start": 13.367,
+        "duration": 0.453
+      }
+    ]
+  },
+  {
+    "scene": 8,
+    "start": 14.7333,
+    "end": 17.1333,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "정답은",
+        "start": 14.8283,
+        "duration": 0.55
+      },
+      {
+        "text": "약",
+        "start": 15.3783,
+        "duration": 0.3
+      },
+      {
+        "text": "십육",
+        "start": 15.6783,
+        "duration": 0.35
+      },
+      {
+        "text": "센티미터!",
+        "start": 16.0283,
+        "duration": 0.665
+      }
+    ]
+  },
+  {
+    "scene": 9,
+    "start": 17.1333,
+    "end": 20.6,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "작은",
+        "start": 17.2383,
+        "duration": 0.45
+      },
+      {
+        "text": "고양이도",
+        "start": 17.6883,
+        "duration": 0.6
+      },
+      {
+        "text": "몸을",
+        "start": 18.2883,
+        "duration": 0.4
+      },
+      {
+        "text": "낮추면",
+        "start": 18.6883,
+        "duration": 0.5
+      },
+      {
+        "text": "통과할",
+        "start": 19.1883,
+        "duration": 0.5
+      },
+      {
+        "text": "틈이야.",
+        "start": 19.6883,
+        "duration": 0.485
+      }
+    ]
+  },
+  {
+    "scene": 10,
+    "start": 20.6,
+    "end": 24.1,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "둘레가",
+        "start": 20.672,
+        "duration": 0.5
+      },
+      {
+        "text": "늘어난",
+        "start": 21.172,
+        "duration": 0.35
+      },
+      {
+        "text": "만큼을",
+        "start": 21.522,
+        "duration": 0.525
+      },
+      {
+        "text": "이",
+        "start": 22.222,
+        "duration": 0.2
+      },
+      {
+        "text": "파이로",
+        "start": 22.422,
+        "duration": 0.4
+      },
+      {
+        "text": "나누면",
+        "start": 22.822,
+        "duration": 0.45
+      },
+      {
+        "text": "돼.",
+        "start": 23.272,
+        "duration": 0.378
+      }
+    ]
+  },
+  {
+    "scene": 11,
+    "start": 24.1,
+    "end": 26.9667,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "원래",
+        "start": 24.197,
+        "duration": 0.35
+      },
+      {
+        "text": "지구",
+        "start": 24.547,
+        "duration": 0.3
+      },
+      {
+        "text": "크기는",
+        "start": 24.847,
+        "duration": 0.6
+      },
+      {
+        "text": "계산에서",
+        "start": 25.447,
+        "duration": 0.5
+      },
+      {
+        "text": "사라져.",
+        "start": 25.947,
+        "duration": 0.583
+      }
+    ]
+  },
+  {
+    "scene": 12,
+    "start": 26.9667,
+    "end": 29.3,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "그래서",
+        "start": 27.0157,
+        "duration": 0.55
+      },
+      {
+        "text": "테니스공도",
+        "start": 27.5657,
+        "duration": 0.6
+      },
+      {
+        "text": "똑같아.",
+        "start": 28.1657,
+        "duration": 0.681
+      }
+    ]
+  },
+  {
+    "scene": 13,
+    "start": 29.3,
+    "end": 31.5667,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "너는",
+        "start": 29.404,
+        "duration": 0.3
+      },
+      {
+        "text": "처음에",
+        "start": 29.704,
+        "duration": 0.4
+      },
+      {
+        "text": "몇",
+        "start": 30.104,
+        "duration": 0.15
+      },
+      {
+        "text": "번",
+        "start": 30.254,
+        "duration": 0.25
+      },
+      {
+        "text": "골랐어?",
+        "start": 30.504,
+        "duration": 0.626
+      }
+    ]
+  }
+]

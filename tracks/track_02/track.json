@@ -1,0 +1,95 @@
+{
+  "track": 2,
+  "slug": "noodle_cooling_disaster",
+  "title": "라면 한 젓가락 식히는 법",
+  "voice": "ko-KR-InJoonNeural",
+  "scenes": [
+    {
+      "tts": "라면이 뜨거움. 그래서 선풍기를 붙임.",
+      "caption": "라면이 뜨거움",
+      "image": "00.png",
+      "video": "motion/heat_00.mp4"
+    },
+    {
+      "tts": "면 하나가 안 식어서 선풍기를 키움.",
+      "caption": "선풍기를 키움",
+      "image": "01.png",
+      "video": "motion/motion_01.mp4"
+    },
+    {
+      "tts": "이제 사람이 날아감. 의자를 고정함.",
+      "caption": "사람이 먼저 식음",
+      "image": "02.png",
+      "video": "motion/motion_02.mp4"
+    },
+    {
+      "tts": "바람이 아까워서 풍력 발전기를 세움.",
+      "caption": "① 바람 재활용",
+      "image": "03.png",
+      "video": "motion/motion_03.mp4"
+    },
+    {
+      "tts": "전기가 남아서 라면 공장을 돌림.",
+      "caption": "라면이 더 뜨거워짐",
+      "image": "04.png"
+    },
+    {
+      "tts": "뜨거운 라면이 늘어남. 구름 냉각기를 만듦.",
+      "caption": "② 구름 냉각기",
+      "image": "05.png"
+    },
+    {
+      "tts": "구름이 비를 뿌림. 라면이 싱거워짐.",
+      "caption": "물 조절 실패",
+      "image": "06.png"
+    },
+    {
+      "tts": "국물을 지키려고 그릇 위에 댐을 지음.",
+      "caption": "③ 국물 보호 댐",
+      "image": "07.png"
+    },
+    {
+      "tts": "댐에서 전기가 또 나옴. 공장이 늘어남.",
+      "caption": "전기가 또 남음",
+      "image": "08.png"
+    },
+    {
+      "tts": "라면 때문에 도시가 더워짐. 도시를 냉장함.",
+      "caption": "④ 도시 냉장고",
+      "image": "09.png"
+    },
+    {
+      "tts": "냉장고 뒤에서 더운 바람이 나옴.",
+      "caption": "뒤쪽이 문제였음",
+      "image": "10.png"
+    },
+    {
+      "tts": "열을 우주로 쏘는 굴뚝을 달음.",
+      "caption": "⑤ 우주 배기 굴뚝",
+      "image": "11.png"
+    },
+    {
+      "tts": "달이 녹기 시작함. 달에 선풍기를 붙임.",
+      "caption": "달까지 더워짐",
+      "image": "12.png",
+      "video": "motion/motion_12.mp4"
+    },
+    {
+      "tts": "달 선풍기가 지구를 밀어냄. 지구에 브레이크를 달음.",
+      "caption": "⑥ 지구 브레이크",
+      "image": "13.png"
+    },
+    {
+      "tts": "드디어 라면이 식음. 근데 면이 다 불음.",
+      "caption": "완벽하게 식었음",
+      "image": "14.png"
+    },
+    {
+      "tts": "전자레인지에 넣음. 이번에는 얼마나 키워야 됨?",
+      "caption": "이번에는 데워야 됨",
+      "image": "15.png",
+      "video": "motion/heat_15.mp4"
+    }
+  ],
+  "pitch": "+13Hz"
+}

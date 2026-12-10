@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK KR,72,&H00FFFFFF,&H000000FF,&H00131313,&H88000000,-1,0,0,0,100,100,-2,0,1,6,2,2,130,195,428,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.20,Default,,0,0,0,,지구에 딱 맞게
+Dialogue: 0,0:00:01.20,0:00:02.26,Default,,0,0,0,,감은 줄
+Dialogue: 0,0:00:02.57,0:00:03.97,Default,,0,0,0,,1m 늘려서 고르게
+Dialogue: 0,0:00:03.97,0:00:05.14,Default,,0,0,0,,띄우면?
+Dialogue: 0,0:00:05.47,0:00:06.27,Default,,0,0,0,,지나갈 수 있는
+Dialogue: 0,0:00:06.27,0:00:07.66,Default,,0,0,0,,가장 큰 것은?
+Dialogue: 0,0:00:08.01,0:00:08.81,Default,,0,0,0,,① 종이
+Dialogue: 0,0:00:08.81,0:00:09.41,Default,,0,0,0,,② 개미
+Dialogue: 0,0:00:09.41,0:00:10.21,Default,,0,0,0,,③ 고양이
+Dialogue: 0,0:00:10.45,0:00:11.24,Default,,0,0,0,,골랐어?
+Dialogue: 0,0:00:11.89,0:00:12.59,Default,,0,0,0,,생각보다 넓을까?
+Dialogue: 0,0:00:13.32,0:00:14.04,Default,,0,0,0,,정답 공개!
+Dialogue: 0,0:00:14.83,0:00:16.91,Default,,0,0,0,,약 15.9cm!
+Dialogue: 0,0:00:17.24,0:00:19.19,Default,,0,0,0,,작은 고양이가 낮게
+Dialogue: 0,0:00:19.19,0:00:20.39,Default,,0,0,0,,지나갈 틈
+Dialogue: 0,0:00:20.67,0:00:22.22,Default,,0,0,0,,늘어난 둘레를
+Dialogue: 0,0:00:22.22,0:00:23.87,Default,,0,0,0,,2π로 나누면 돼
+Dialogue: 0,0:00:24.20,0:00:26.75,Default,,0,0,0,,원래 반지름은 사라진다
+Dialogue: 0,0:00:27.02,0:00:28.17,Default,,0,0,0,,테니스공도 똑같이
+Dialogue: 0,0:00:28.17,0:00:29.07,Default,,0,0,0,,15.9cm
+Dialogue: 0,0:00:29.40,0:00:30.50,Default,,0,0,0,,처음에 몇 번
+Dialogue: 0,0:00:30.50,0:00:31.35,Default,,0,0,0,,골랐어?

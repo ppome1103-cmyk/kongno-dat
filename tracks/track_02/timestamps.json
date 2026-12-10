@@ -1,0 +1,585 @@
+[
+  {
+    "duration": 3.21305,
+    "engine": "Typecast",
+    "source": "라면이 뜨거움. 그래서 선풍기를 붙임.",
+    "words": [
+      {
+        "text": "라면이",
+        "start": 0.112,
+        "duration": 0.5
+      },
+      {
+        "text": "뜨거움.",
+        "start": 0.612,
+        "duration": 0.383
+      },
+      {
+        "text": "그래서",
+        "start": 1.262,
+        "duration": 0.5249999999999999
+      },
+      {
+        "text": "선풍기를",
+        "start": 1.962,
+        "duration": 0.5999999999999999
+      },
+      {
+        "text": "붙임.",
+        "start": 2.562,
+        "duration": 0.6000000000000001
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 2.87345,
+    "engine": "Typecast",
+    "source": "면 하나가 안 식어서 선풍기를 키움.",
+    "words": [
+      {
+        "text": "면",
+        "start": 0.039,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "하나가",
+        "start": 0.339,
+        "duration": 0.39999999999999997
+      },
+      {
+        "text": "안",
+        "start": 0.739,
+        "duration": 0.19999999999999996
+      },
+      {
+        "text": "식어서",
+        "start": 0.939,
+        "duration": 0.6
+      },
+      {
+        "text": "선풍기를",
+        "start": 1.539,
+        "duration": 0.7500000000000002
+      },
+      {
+        "text": "키움.",
+        "start": 2.289,
+        "duration": 0.5499999999999998
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.239175,
+    "engine": "Typecast",
+    "source": "이제 사람이 날아감. 의자를 고정함.",
+    "words": [
+      {
+        "text": "이제",
+        "start": 0.102,
+        "duration": 0.35000000000000003
+      },
+      {
+        "text": "사람이",
+        "start": 0.452,
+        "duration": 0.45
+      },
+      {
+        "text": "날아감.",
+        "start": 0.902,
+        "duration": 0.5159999999999999
+      },
+      {
+        "text": "의자를",
+        "start": 1.702,
+        "duration": 0.6000000000000001
+      },
+      {
+        "text": "고정함.",
+        "start": 2.302,
+        "duration": 0.8999999999999999
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.134675,
+    "engine": "Typecast",
+    "source": "바람이 아까워서 풍력 발전기를 세움.",
+    "words": [
+      {
+        "text": "바람이",
+        "start": 0.09,
+        "duration": 0.4
+      },
+      {
+        "text": "아까워서",
+        "start": 0.49,
+        "duration": 0.738
+      },
+      {
+        "text": "풍력",
+        "start": 1.44,
+        "duration": 0.3500000000000001
+      },
+      {
+        "text": "발전기를",
+        "start": 1.79,
+        "duration": 0.6499999999999999
+      },
+      {
+        "text": "세움.",
+        "start": 2.44,
+        "duration": 0.6499999999999999
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.343675,
+    "engine": "Typecast",
+    "source": "전기가 남아서 라면 공장을 돌림.",
+    "words": [
+      {
+        "text": "전기가",
+        "start": 0.1,
+        "duration": 0.5
+      },
+      {
+        "text": "남아서",
+        "start": 0.6,
+        "duration": 0.9500000000000001
+      },
+      {
+        "text": "라면",
+        "start": 1.55,
+        "duration": 0.4999999999999998
+      },
+      {
+        "text": "공장을",
+        "start": 2.05,
+        "duration": 0.5500000000000003
+      },
+      {
+        "text": "돌림.",
+        "start": 2.6,
+        "duration": 0.6999999999999997
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.709375,
+    "engine": "Typecast",
+    "source": "뜨거운 라면이 늘어남. 구름 냉각기를 만듦.",
+    "words": [
+      {
+        "text": "뜨거운",
+        "start": 0.081,
+        "duration": 0.537
+      },
+      {
+        "text": "라면이",
+        "start": 0.618,
+        "duration": 0.5000000000000001
+      },
+      {
+        "text": "늘어남.",
+        "start": 1.118,
+        "duration": 0.5609999999999999
+      },
+      {
+        "text": "구름",
+        "start": 1.918,
+        "duration": 0.34999999999999987
+      },
+      {
+        "text": "냉각기를",
+        "start": 2.268,
+        "duration": 0.7000000000000002
+      },
+      {
+        "text": "만듦.",
+        "start": 2.968,
+        "duration": 0.7000000000000002
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.578775,
+    "engine": "Typecast",
+    "source": "구름이 비를 뿌림. 라면이 싱거워짐.",
+    "words": [
+      {
+        "text": "구름이",
+        "start": 0.1,
+        "duration": 0.55
+      },
+      {
+        "text": "비를",
+        "start": 0.65,
+        "duration": 0.4
+      },
+      {
+        "text": "뿌림.",
+        "start": 1.05,
+        "duration": 0.2869999999999999
+      },
+      {
+        "text": "라면이",
+        "start": 1.85,
+        "duration": 0.6499999999999999
+      },
+      {
+        "text": "싱거워짐.",
+        "start": 2.5,
+        "duration": 1.0499999999999998
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.68325,
+    "engine": "Typecast",
+    "source": "국물을 지키려고 그릇 위에 댐을 지음.",
+    "words": [
+      {
+        "text": "국물을",
+        "start": 0.043,
+        "duration": 0.5
+      },
+      {
+        "text": "지키려고",
+        "start": 0.543,
+        "duration": 0.8749999999999999
+      },
+      {
+        "text": "그릇",
+        "start": 1.593,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "위에",
+        "start": 1.893,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "댐을",
+        "start": 2.343,
+        "duration": 0.4500000000000002
+      },
+      {
+        "text": "지음.",
+        "start": 2.793,
+        "duration": 0.8499999999999996
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.944475,
+    "engine": "Typecast",
+    "source": "댐에서 전기가 또 나옴. 공장이 늘어남.",
+    "words": [
+      {
+        "text": "댐에서",
+        "start": 0.053,
+        "duration": 0.6499999999999999
+      },
+      {
+        "text": "전기가",
+        "start": 0.703,
+        "duration": 0.7000000000000001
+      },
+      {
+        "text": "또",
+        "start": 1.403,
+        "duration": 0.25
+      },
+      {
+        "text": "나옴.",
+        "start": 1.653,
+        "duration": 0.504
+      },
+      {
+        "text": "공장이",
+        "start": 2.466,
+        "duration": 0.637
+      },
+      {
+        "text": "늘어남.",
+        "start": 3.103,
+        "duration": 0.7999999999999998
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.996725,
+    "engine": "Typecast",
+    "source": "라면 때문에 도시가 더워짐. 도시를 냉장함.",
+    "words": [
+      {
+        "text": "라면",
+        "start": 0.054,
+        "duration": 0.45
+      },
+      {
+        "text": "때문에",
+        "start": 0.504,
+        "duration": 0.5
+      },
+      {
+        "text": "도시가",
+        "start": 1.004,
+        "duration": 0.5
+      },
+      {
+        "text": "더워짐.",
+        "start": 1.504,
+        "duration": 0.496
+      },
+      {
+        "text": "도시를",
+        "start": 2.354,
+        "duration": 0.6999999999999997
+      },
+      {
+        "text": "냉장함.",
+        "start": 3.054,
+        "duration": 0.9000000000000004
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 2.6906,
+    "engine": "Typecast",
+    "source": "냉장고 뒤에서 더운 바람이 나옴.",
+    "words": [
+      {
+        "text": "냉장고",
+        "start": 0.105,
+        "duration": 0.5
+      },
+      {
+        "text": "뒤에서",
+        "start": 0.605,
+        "duration": 0.55
+      },
+      {
+        "text": "더운",
+        "start": 1.355,
+        "duration": 0.3500000000000001
+      },
+      {
+        "text": "바람이",
+        "start": 1.705,
+        "duration": 0.3999999999999999
+      },
+      {
+        "text": "나옴.",
+        "start": 2.105,
+        "duration": 0.5499999999999998
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 2.612225,
+    "engine": "Typecast",
+    "source": "열을 우주로 쏘는 굴뚝을 달음.",
+    "words": [
+      {
+        "text": "열을",
+        "start": 0.076,
+        "duration": 0.39999999999999997
+      },
+      {
+        "text": "우주로",
+        "start": 0.476,
+        "duration": 0.5
+      },
+      {
+        "text": "쏘는",
+        "start": 0.976,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "굴뚝을",
+        "start": 1.426,
+        "duration": 0.55
+      },
+      {
+        "text": "달음.",
+        "start": 1.976,
+        "duration": 0.6000000000000001
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.68325,
+    "engine": "Typecast",
+    "source": "달이 녹기 시작함. 달에 선풍기를 붙임.",
+    "words": [
+      {
+        "text": "달이",
+        "start": 0.052,
+        "duration": 0.35000000000000003
+      },
+      {
+        "text": "녹기",
+        "start": 0.402,
+        "duration": 0.29999999999999993
+      },
+      {
+        "text": "시작함.",
+        "start": 0.702,
+        "duration": 0.5509999999999999
+      },
+      {
+        "text": "달에",
+        "start": 1.752,
+        "duration": 0.40000000000000013
+      },
+      {
+        "text": "선풍기를",
+        "start": 2.152,
+        "duration": 0.75
+      },
+      {
+        "text": "붙임.",
+        "start": 2.902,
+        "duration": 0.75
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 4.702025,
+    "engine": "Typecast",
+    "source": "달 선풍기가 지구를 밀어냄. 지구에 브레이크를 달음.",
+    "words": [
+      {
+        "text": "달",
+        "start": 0.05,
+        "duration": 0.3
+      },
+      {
+        "text": "선풍기가",
+        "start": 0.35,
+        "duration": 0.9500000000000001
+      },
+      {
+        "text": "지구를",
+        "start": 1.3,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "밀어냄.",
+        "start": 1.75,
+        "duration": 0.637
+      },
+      {
+        "text": "지구에",
+        "start": 2.7,
+        "duration": 0.5499999999999998
+      },
+      {
+        "text": "브레이크를",
+        "start": 3.25,
+        "duration": 0.7999999999999998
+      },
+      {
+        "text": "달음.",
+        "start": 4.05,
+        "duration": 0.6000000000000005
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.7355,
+    "engine": "Typecast",
+    "source": "드디어 라면이 식음. 근데 면이 다 불음.",
+    "words": [
+      {
+        "text": "드디어",
+        "start": 0.042,
+        "duration": 0.35000000000000003
+      },
+      {
+        "text": "라면이",
+        "start": 0.392,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "식음.",
+        "start": 0.842,
+        "duration": 0.3330000000000001
+      },
+      {
+        "text": "근데",
+        "start": 1.592,
+        "duration": 0.2999999999999998
+      },
+      {
+        "text": "면이",
+        "start": 1.892,
+        "duration": 0.5620000000000003
+      },
+      {
+        "text": "다",
+        "start": 2.642,
+        "duration": 0.3250000000000002
+      },
+      {
+        "text": "불음.",
+        "start": 3.055,
+        "duration": 0.637
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  },
+  {
+    "duration": 3.291425,
+    "engine": "Typecast",
+    "source": "전자레인지에 넣음. 이번에는 얼마나 키워야 됨?",
+    "words": [
+      {
+        "text": "전자레인지에",
+        "start": 0.1,
+        "duration": 0.8
+      },
+      {
+        "text": "넣음.",
+        "start": 0.9,
+        "duration": 0.3729999999999999
+      },
+      {
+        "text": "이번에는",
+        "start": 1.65,
+        "duration": 0.4500000000000002
+      },
+      {
+        "text": "얼마나",
+        "start": 2.1,
+        "duration": 0.3999999999999999
+      },
+      {
+        "text": "키워야",
+        "start": 2.5,
+        "duration": 0.3500000000000001
+      },
+      {
+        "text": "됨?",
+        "start": 2.85,
+        "duration": 0.3999999999999999
+      }
+    ],
+    "voice": "tc_6b10f20be4467966f0f4780e"
+  }
+]

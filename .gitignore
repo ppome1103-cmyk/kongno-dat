@@ -1,0 +1,8 @@
+.env
+.env.*
+.deps/
+.fontcache/
+__pycache__/
+scratch_audio/
+scratch_render/
+*.log

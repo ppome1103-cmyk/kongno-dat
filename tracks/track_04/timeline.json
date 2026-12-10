@@ -1,0 +1,380 @@
+[
+  {
+    "scene": 1,
+    "start": 0,
+    "end": 3.7,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "윗집이",
+        "start": 0.11,
+        "duration": 0.4
+      },
+      {
+        "text": "없는",
+        "start": 0.51,
+        "duration": 0.3
+      },
+      {
+        "text": "집에서,",
+        "start": 0.81,
+        "duration": 0.457
+      },
+      {
+        "text": "매일",
+        "start": 1.71,
+        "duration": 0.35
+      },
+      {
+        "text": "발소리가",
+        "start": 2.06,
+        "duration": 0.6
+      },
+      {
+        "text": "났다.",
+        "start": 2.66,
+        "duration": 0.47
+      }
+    ]
+  },
+  {
+    "scene": 2,
+    "start": 3.7,
+    "end": 7.5,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "천장은",
+        "start": 3.794,
+        "duration": 0.55
+      },
+      {
+        "text": "낮았고,",
+        "start": 4.344,
+        "duration": 0.635
+      },
+      {
+        "text": "창문은",
+        "start": 5.394,
+        "duration": 0.45
+      },
+      {
+        "text": "열리지",
+        "start": 5.844,
+        "duration": 0.4
+      },
+      {
+        "text": "않았다.",
+        "start": 6.244,
+        "duration": 0.666
+      }
+    ]
+  },
+  {
+    "scene": 3,
+    "start": 7.5,
+    "end": 10.3333,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "집주인은",
+        "start": 7.604,
+        "duration": 0.85
+      },
+      {
+        "text": "바람",
+        "start": 8.454,
+        "duration": 0.45
+      },
+      {
+        "text": "소리라",
+        "start": 8.904,
+        "duration": 0.463
+      },
+      {
+        "text": "했다.",
+        "start": 9.504,
+        "duration": 0.256
+      }
+    ]
+  },
+  {
+    "scene": 4,
+    "start": 10.3333,
+    "end": 13.5667,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "그날",
+        "start": 10.3763,
+        "duration": 0.4
+      },
+      {
+        "text": "밤,",
+        "start": 10.7763,
+        "duration": 0.231
+      },
+      {
+        "text": "식탁",
+        "start": 11.5263,
+        "duration": 0.2
+      },
+      {
+        "text": "위",
+        "start": 11.7263,
+        "duration": 0.15
+      },
+      {
+        "text": "물이",
+        "start": 11.8763,
+        "duration": 0.3
+      },
+      {
+        "text": "흔들렸다.",
+        "start": 12.1763,
+        "duration": 0.827
+      }
+    ]
+  },
+  {
+    "scene": 5,
+    "start": 13.5667,
+    "end": 16.2333,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "그리고",
+        "start": 13.6237,
+        "duration": 0.55
+      },
+      {
+        "text": "발소리가",
+        "start": 14.1737,
+        "duration": 0.7
+      },
+      {
+        "text": "멈췄다.",
+        "start": 14.8737,
+        "duration": 0.783
+      }
+    ]
+  },
+  {
+    "scene": 6,
+    "start": 16.2333,
+    "end": 18.8,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "누군가",
+        "start": 16.3483,
+        "duration": 0.5
+      },
+      {
+        "text": "지붕을",
+        "start": 16.8483,
+        "duration": 0.45
+      },
+      {
+        "text": "긁고",
+        "start": 17.2983,
+        "duration": 0.35
+      },
+      {
+        "text": "있었다.",
+        "start": 17.6483,
+        "duration": 0.585
+      }
+    ]
+  },
+  {
+    "scene": 7,
+    "start": 18.8,
+    "end": 21.8,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "나는",
+        "start": 18.843,
+        "duration": 0.437
+      },
+      {
+        "text": "처음으로",
+        "start": 19.28,
+        "duration": 0.7
+      },
+      {
+        "text": "현관문을",
+        "start": 19.98,
+        "duration": 0.6
+      },
+      {
+        "text": "열었다.",
+        "start": 20.58,
+        "duration": 0.63
+      }
+    ]
+  },
+  {
+    "scene": 8,
+    "start": 21.8,
+    "end": 25.2,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "문밖에는",
+        "start": 21.9,
+        "duration": 0.75
+      },
+      {
+        "text": "골목도,",
+        "start": 22.65,
+        "duration": 0.759
+      },
+      {
+        "text": "계단도",
+        "start": 23.5,
+        "duration": 0.4
+      },
+      {
+        "text": "없었다.",
+        "start": 23.9,
+        "duration": 0.72
+      }
+    ]
+  },
+  {
+    "scene": 9,
+    "start": 25.2,
+    "end": 28.4,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "끝이",
+        "start": 25.273,
+        "duration": 0.4
+      },
+      {
+        "text": "보이지",
+        "start": 25.673,
+        "duration": 0.4
+      },
+      {
+        "text": "않는",
+        "start": 26.073,
+        "duration": 0.4
+      },
+      {
+        "text": "나무",
+        "start": 26.473,
+        "duration": 0.3
+      },
+      {
+        "text": "바닥뿐이었다.",
+        "start": 26.773,
+        "duration": 1.047
+      }
+    ]
+  },
+  {
+    "scene": 10,
+    "start": 28.4,
+    "end": 31.2667,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "그때",
+        "start": 28.671,
+        "duration": 0.287
+      },
+      {
+        "text": "천장이",
+        "start": 28.958,
+        "duration": 0.5
+      },
+      {
+        "text": "통째로",
+        "start": 29.458,
+        "duration": 0.55
+      },
+      {
+        "text": "들렸다.",
+        "start": 30.008,
+        "duration": 0.672
+      }
+    ]
+  },
+  {
+    "scene": 11,
+    "start": 31.2667,
+    "end": 35.1,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "발소리의",
+        "start": 31.3257,
+        "duration": 0.75
+      },
+      {
+        "text": "주인이,",
+        "start": 32.0757,
+        "duration": 0.484
+      },
+      {
+        "text": "나를",
+        "start": 33.0757,
+        "duration": 0.45
+      },
+      {
+        "text": "내려다봤다.",
+        "start": 33.5257,
+        "duration": 1.001
+      }
+    ]
+  },
+  {
+    "scene": 12,
+    "start": 35.1,
+    "end": 39.2,
+    "engine": "Typecast",
+    "timing_source": "native word offsets",
+    "words": [
+      {
+        "text": "여기는",
+        "start": 35.147,
+        "duration": 0.65
+      },
+      {
+        "text": "집이",
+        "start": 35.797,
+        "duration": 0.35
+      },
+      {
+        "text": "아니라,",
+        "start": 36.147,
+        "duration": 0.246
+      },
+      {
+        "text": "고양이",
+        "start": 37.097,
+        "duration": 0.45
+      },
+      {
+        "text": "장난감이었다.",
+        "start": 37.547,
+        "duration": 1.073
+      }
+    ]
+  }
+]

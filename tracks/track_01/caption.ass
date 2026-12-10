@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK KR,72,&H00FFFFFF,&H000000FF,&H00131313,&H88000000,-1,0,0,0,100,100,-2,0,1,6,2,2,130,195,428,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:03.51,Default,,0,0,0,,옆 사람이 기관차다
+Dialogue: 0,0:00:03.58,0:00:06.08,Default,,0,0,0,,작전명: 혼자 꿀잠
+Dialogue: 0,0:00:06.21,0:00:09.36,Default,,0,0,0,,① 베개 방음벽
+Dialogue: 0,0:00:09.45,0:00:12.42,Default,,0,0,0,,소음이 월담했다
+Dialogue: 0,0:00:12.52,0:00:15.12,Default,,0,0,0,,② 수건 커튼
+Dialogue: 0,0:00:15.23,0:00:18.41,Default,,0,0,0,,③ 슬리퍼 위장
+Dialogue: 0,0:00:18.50,0:00:20.86,Default,,0,0,0,,④ 대타 취침 인형
+Dialogue: 0,0:00:20.95,0:00:23.75,Default,,0,0,0,,완벽한 꿀잠 각
+Dialogue: 0,0:00:23.81,0:00:26.55,Default,,0,0,0,,내 배가 배신했다
+Dialogue: 0,0:00:26.69,0:00:30.13,Default,,0,0,0,,비상식량 등장
+Dialogue: 0,0:00:30.19,0:00:31.80,Default,,0,0,0,,달걀 냄새는 못
+Dialogue: 0,0:00:31.80,0:00:32.99,Default,,0,0,0,,막았다
+Dialogue: 0,0:00:33.05,0:00:35.63,Default,,0,0,0,,위장이 역효과였다
+Dialogue: 0,0:00:35.70,0:00:37.36,Default,,0,0,0,,방음벽 → 회식
+Dialogue: 0,0:00:37.36,0:00:38.50,Default,,0,0,0,,자리
+Dialogue: 0,0:00:38.57,0:00:41.39,Default,,0,0,0,,최종 보스 입장
+Dialogue: 0,0:00:41.51,0:00:42.97,Default,,0,0,0,,축하합니다. 회식장
+Dialogue: 0,0:00:42.97,0:00:44.33,Default,,0,0,0,,완성!

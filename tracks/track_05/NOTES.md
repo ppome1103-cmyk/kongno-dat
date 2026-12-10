@@ -1,0 +1,4 @@
+# Track 05 · 지구의 줄
+Source: scene.html contains Canvas scene renderer. Reproduce with `node render.cjs` using @napi-rs/canvas (Skia), NotoSansCJK-Bold. Browser binary unavailable so Canvas exported through node, same drawing source.
+13 portrait 1080×1920 stills, designed for rapid cuts and root's subtle movement. Main artwork ends y=1310. Assumptions appear only on setup and calculation cards (indices 00 and 09), baseline y=1300. Caption band y=1390–1530 is empty in all stills.
+Fact check: for ideal circular rope, L=2πR, L+1=2π(R+h), subtract to obtain h=1/(2π)=0.159154943m. Radius-independent, no claim about real Earth geography. Cat passability explicitly depends on size/posture and is illustrative; paper/ants also fit but intended largest option. Consider title question '가장 큰 것은?' for absolute clarity.

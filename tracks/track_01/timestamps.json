@@ -1,0 +1,597 @@
+[
+  {
+    "duration": 3.55265,
+    "engine": "Typecast",
+    "source": "찜질방에서 조용히 자고 싶다고요? 옆 사람이 기관차입니다.",
+    "words": [
+      {
+        "text": "찜질방에서",
+        "start": 0.073,
+        "duration": 0.55
+      },
+      {
+        "text": "조용히",
+        "start": 0.623,
+        "duration": 0.35
+      },
+      {
+        "text": "자고",
+        "start": 0.973,
+        "duration": 0.2500000000000001
+      },
+      {
+        "text": "싶다고요?",
+        "start": 1.323,
+        "duration": 0.41100000000000003
+      },
+      {
+        "text": "옆",
+        "start": 2.023,
+        "duration": 0.19999999999999973
+      },
+      {
+        "text": "사람이",
+        "start": 2.223,
+        "duration": 0.30000000000000027
+      },
+      {
+        "text": "기관차입니다.",
+        "start": 2.523,
+        "duration": 1.0
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 2.63835,
+    "engine": "Typecast",
+    "source": "그래서 구석에 일 인용 수면 기지를 만듭니다.",
+    "words": [
+      {
+        "text": "그래서",
+        "start": 0.05,
+        "duration": 0.4
+      },
+      {
+        "text": "구석에",
+        "start": 0.45,
+        "duration": 0.39999999999999997
+      },
+      {
+        "text": "일",
+        "start": 0.85,
+        "duration": 0.09999999999999998
+      },
+      {
+        "text": "인용",
+        "start": 0.95,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "수면",
+        "start": 1.25,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "기지를",
+        "start": 1.55,
+        "duration": 0.25
+      },
+      {
+        "text": "만듭니다.",
+        "start": 1.8,
+        "duration": 0.8
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 3.291425,
+    "engine": "Typecast",
+    "source": "일단 베개로 벽을 쌓죠. 아주 포근한 방음벽입니다.",
+    "words": [
+      {
+        "text": "일단",
+        "start": 0.112,
+        "duration": 0.3
+      },
+      {
+        "text": "베개로",
+        "start": 0.412,
+        "duration": 0.4000000000000001
+      },
+      {
+        "text": "벽을",
+        "start": 0.812,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "쌓죠.",
+        "start": 1.112,
+        "duration": 0.33199999999999985
+      },
+      {
+        "text": "아주",
+        "start": 1.724,
+        "duration": 0.28800000000000003
+      },
+      {
+        "text": "포근한",
+        "start": 2.012,
+        "duration": 0.3500000000000001
+      },
+      {
+        "text": "방음벽입니다.",
+        "start": 2.362,
+        "duration": 0.8999999999999999
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 3.08245,
+    "engine": "Typecast",
+    "source": "그런데 코골이가 벽을 넘어옵니다. 월담도 잘하네요.",
+    "words": [
+      {
+        "text": "그런데",
+        "start": 0.084,
+        "duration": 0.3
+      },
+      {
+        "text": "코골이가",
+        "start": 0.384,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "벽을",
+        "start": 0.834,
+        "duration": 0.2500000000000001
+      },
+      {
+        "text": "넘어옵니다.",
+        "start": 1.084,
+        "duration": 0.44799999999999995
+      },
+      {
+        "text": "월담도",
+        "start": 1.884,
+        "duration": 0.4500000000000002
+      },
+      {
+        "text": "잘하네요.",
+        "start": 2.334,
+        "duration": 0.6999999999999997
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 2.716725,
+    "engine": "Typecast",
+    "source": "이번엔 수건을 커튼처럼 겹겹이 내립니다.",
+    "words": [
+      {
+        "text": "이번엔",
+        "start": 0.086,
+        "duration": 0.4
+      },
+      {
+        "text": "수건을",
+        "start": 0.486,
+        "duration": 0.35
+      },
+      {
+        "text": "커튼처럼",
+        "start": 0.836,
+        "duration": 0.6
+      },
+      {
+        "text": "겹겹이",
+        "start": 1.436,
+        "duration": 0.5
+      },
+      {
+        "text": "내립니다.",
+        "start": 1.936,
+        "duration": 0.75
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 3.343675,
+    "engine": "Typecast",
+    "source": "입구에는 슬리퍼를 반대로 놓죠. 이미 나간 척입니다.",
+    "words": [
+      {
+        "text": "입구에는",
+        "start": 0.101,
+        "duration": 0.5
+      },
+      {
+        "text": "슬리퍼를",
+        "start": 0.601,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "반대로",
+        "start": 1.051,
+        "duration": 0.40000000000000013
+      },
+      {
+        "text": "놓죠.",
+        "start": 1.451,
+        "duration": 0.33399999999999985
+      },
+      {
+        "text": "이미",
+        "start": 2.001,
+        "duration": 0.25
+      },
+      {
+        "text": "나간",
+        "start": 2.251,
+        "duration": 0.30000000000000027
+      },
+      {
+        "text": "척입니다.",
+        "start": 2.551,
+        "duration": 0.75
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 2.4555,
+    "engine": "Typecast",
+    "source": "누가 깨울까 봐 자는 인형도 앞에 배치합니다.",
+    "words": [
+      {
+        "text": "누가",
+        "start": 0.068,
+        "duration": 0.3
+      },
+      {
+        "text": "깨울까",
+        "start": 0.368,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "봐",
+        "start": 0.668,
+        "duration": 0.09999999999999998
+      },
+      {
+        "text": "자는",
+        "start": 0.768,
+        "duration": 0.25
+      },
+      {
+        "text": "인형도",
+        "start": 1.018,
+        "duration": 0.3500000000000001
+      },
+      {
+        "text": "앞에",
+        "start": 1.368,
+        "duration": 0.25
+      },
+      {
+        "text": "배치합니다.",
+        "start": 1.618,
+        "duration": 0.8
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 2.9257,
+    "engine": "Typecast",
+    "source": "드디어 조용합니다. 이제 눈만 감으면 되는데.",
+    "words": [
+      {
+        "text": "드디어",
+        "start": 0.084,
+        "duration": 0.35
+      },
+      {
+        "text": "조용합니다.",
+        "start": 0.434,
+        "duration": 0.38499999999999995
+      },
+      {
+        "text": "이제",
+        "start": 1.334,
+        "duration": 0.25
+      },
+      {
+        "text": "눈만",
+        "start": 1.584,
+        "duration": 0.2999999999999998
+      },
+      {
+        "text": "감으면",
+        "start": 1.884,
+        "duration": 0.25
+      },
+      {
+        "text": "되는데.",
+        "start": 2.134,
+        "duration": 0.75
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 2.768975,
+    "engine": "Typecast",
+    "source": "꼬르륵. 이번엔 배가 기관차가 됐습니다.",
+    "words": [
+      {
+        "text": "꼬르륵.",
+        "start": 0.042,
+        "duration": 0.462
+      },
+      {
+        "text": "이번엔",
+        "start": 0.742,
+        "duration": 0.3999999999999999
+      },
+      {
+        "text": "배가",
+        "start": 1.142,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "기관차가",
+        "start": 1.442,
+        "duration": 0.55
+      },
+      {
+        "text": "됐습니다.",
+        "start": 1.992,
+        "duration": 0.75
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 3.657125,
+    "engine": "Typecast",
+    "source": "숨겨 둔 삶은 달걀을 꺼냅니다. 기지엔 식량도 있죠.",
+    "words": [
+      {
+        "text": "숨겨",
+        "start": 0.124,
+        "duration": 0.35
+      },
+      {
+        "text": "둔",
+        "start": 0.474,
+        "duration": 0.09999999999999998
+      },
+      {
+        "text": "삶은",
+        "start": 0.574,
+        "duration": 0.3500000000000001
+      },
+      {
+        "text": "달걀을",
+        "start": 0.924,
+        "duration": 0.45000000000000007
+      },
+      {
+        "text": "꺼냅니다.",
+        "start": 1.374,
+        "duration": 0.34799999999999986
+      },
+      {
+        "text": "기지엔",
+        "start": 2.224,
+        "duration": 0.34999999999999964
+      },
+      {
+        "text": "식량도",
+        "start": 2.574,
+        "duration": 0.40000000000000036
+      },
+      {
+        "text": "있죠.",
+        "start": 2.974,
+        "duration": 0.6499999999999999
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 2.899575,
+    "engine": "Typecast",
+    "source": "그런데 냄새를 맡은 사람들이 하나둘 모입니다.",
+    "words": [
+      {
+        "text": "그런데",
+        "start": 0.057,
+        "duration": 0.438
+      },
+      {
+        "text": "냄새를",
+        "start": 0.657,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "맡은",
+        "start": 1.107,
+        "duration": 0.25
+      },
+      {
+        "text": "사람들이",
+        "start": 1.357,
+        "duration": 0.3500000000000001
+      },
+      {
+        "text": "하나둘",
+        "start": 1.707,
+        "duration": 0.40000000000000013
+      },
+      {
+        "text": "모입니다.",
+        "start": 2.107,
+        "duration": 0.75
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 2.6906,
+    "engine": "Typecast",
+    "source": "반대로 놓은 슬리퍼를 보고 빈자리인 줄 압니다.",
+    "words": [
+      {
+        "text": "반대로",
+        "start": 0.05,
+        "duration": 0.4
+      },
+      {
+        "text": "놓은",
+        "start": 0.45,
+        "duration": 0.2
+      },
+      {
+        "text": "슬리퍼를",
+        "start": 0.65,
+        "duration": 0.4999999999999999
+      },
+      {
+        "text": "보고",
+        "start": 1.15,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "빈자리인",
+        "start": 1.45,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "줄",
+        "start": 1.9,
+        "duration": 0.1499999999999999
+      },
+      {
+        "text": "압니다.",
+        "start": 2.05,
+        "duration": 0.6000000000000001
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 2.951825,
+    "engine": "Typecast",
+    "source": "베개는 의자가 되고 수건은 식탁보가 됩니다.",
+    "words": [
+      {
+        "text": "베개는",
+        "start": 0.064,
+        "duration": 0.35
+      },
+      {
+        "text": "의자가",
+        "start": 0.414,
+        "duration": 0.35000000000000003
+      },
+      {
+        "text": "되고",
+        "start": 0.764,
+        "duration": 0.375
+      },
+      {
+        "text": "수건은",
+        "start": 1.414,
+        "duration": 0.3500000000000001
+      },
+      {
+        "text": "식탁보가",
+        "start": 1.764,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "됩니다.",
+        "start": 2.214,
+        "duration": 0.7000000000000002
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 3.056325,
+    "engine": "Typecast",
+    "source": "기관차 아저씨까지 들어왔습니다. 달걀 좀 달래요.",
+    "words": [
+      {
+        "text": "기관차",
+        "start": 0.068,
+        "duration": 0.4
+      },
+      {
+        "text": "아저씨까지",
+        "start": 0.468,
+        "duration": 0.49999999999999994
+      },
+      {
+        "text": "들어왔습니다.",
+        "start": 0.968,
+        "duration": 0.3920000000000001
+      },
+      {
+        "text": "달걀",
+        "start": 1.768,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "좀",
+        "start": 2.068,
+        "duration": 0.1499999999999999
+      },
+      {
+        "text": "달래요.",
+        "start": 2.218,
+        "duration": 0.7999999999999998
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  },
+  {
+    "duration": 2.951825,
+    "engine": "Typecast",
+    "source": "축하합니다. 찜질방 달걀 회식장을 만들었습니다.",
+    "words": [
+      {
+        "text": "축하합니다.",
+        "start": 0.109,
+        "duration": 0.378
+      },
+      {
+        "text": "찜질방",
+        "start": 0.859,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "달걀",
+        "start": 1.309,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "회식장을",
+        "start": 1.609,
+        "duration": 0.3999999999999999
+      },
+      {
+        "text": "만들었습니다.",
+        "start": 2.009,
+        "duration": 0.8999999999999999
+      }
+    ],
+    "voice": "tc_6b10f1fc5fcb7ce4de3c04f1"
+  }
+]

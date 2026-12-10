@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK KR,72,&H00FFFFFF,&H000000FF,&H00131313,&H88000000,-1,0,0,0,100,100,-2,0,1,6,2,2,130,195,428,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.11,0:00:01.71,Default,,0,0,0,,윗집이 없는 집에서,
+Dialogue: 0,0:00:01.71,0:00:03.35,Default,,0,0,0,,매일 발소리가 났다.
+Dialogue: 0,0:00:03.79,0:00:05.84,Default,,0,0,0,,천장은 낮았고, 창문은
+Dialogue: 0,0:00:05.84,0:00:07.13,Default,,0,0,0,,열리지 않았다.
+Dialogue: 0,0:00:07.60,0:00:09.50,Default,,0,0,0,,집주인은 바람 소리라
+Dialogue: 0,0:00:09.50,0:00:09.98,Default,,0,0,0,,했다.
+Dialogue: 0,0:00:10.38,0:00:11.53,Default,,0,0,0,,그날 밤,
+Dialogue: 0,0:00:11.53,0:00:12.18,Default,,0,0,0,,식탁 위 물이
+Dialogue: 0,0:00:12.18,0:00:13.22,Default,,0,0,0,,흔들렸다.
+Dialogue: 0,0:00:13.62,0:00:15.88,Default,,0,0,0,,그리고 발소리가 멈췄다.
+Dialogue: 0,0:00:16.35,0:00:17.65,Default,,0,0,0,,누군가 지붕을 긁고
+Dialogue: 0,0:00:17.65,0:00:18.45,Default,,0,0,0,,있었다.
+Dialogue: 0,0:00:18.84,0:00:20.58,Default,,0,0,0,,나는 처음으로 현관문을
+Dialogue: 0,0:00:20.58,0:00:21.43,Default,,0,0,0,,열었다.
+Dialogue: 0,0:00:21.90,0:00:23.90,Default,,0,0,0,,문밖에는 골목도, 계단도
+Dialogue: 0,0:00:23.90,0:00:24.84,Default,,0,0,0,,없었다.
+Dialogue: 0,0:00:25.27,0:00:26.47,Default,,0,0,0,,끝이 보이지 않는
+Dialogue: 0,0:00:26.47,0:00:28.04,Default,,0,0,0,,나무 바닥뿐이었다.
+Dialogue: 0,0:00:28.67,0:00:30.01,Default,,0,0,0,,그때 천장이 통째로
+Dialogue: 0,0:00:30.01,0:00:30.90,Default,,0,0,0,,들렸다.
+Dialogue: 0,0:00:31.33,0:00:33.53,Default,,0,0,0,,발소리의 주인이, 나를
+Dialogue: 0,0:00:33.53,0:00:34.75,Default,,0,0,0,,내려다봤다.
+Dialogue: 0,0:00:35.15,0:00:37.10,Default,,0,0,0,,여기는 집이 아니라,
+Dialogue: 0,0:00:37.10,0:00:38.84,Default,,0,0,0,,고양이 장난감이었다.

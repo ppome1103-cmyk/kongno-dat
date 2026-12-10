@@ -1,0 +1,368 @@
+[
+  {
+    "duration": 3.291425,
+    "engine": "Typecast",
+    "source": "윗집이 없는 집에서, 매일 발소리가 났다.",
+    "words": [
+      {
+        "text": "윗집이",
+        "start": 0.11,
+        "duration": 0.4
+      },
+      {
+        "text": "없는",
+        "start": 0.51,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "집에서,",
+        "start": 0.81,
+        "duration": 0.45699999999999985
+      },
+      {
+        "text": "매일",
+        "start": 1.71,
+        "duration": 0.3500000000000001
+      },
+      {
+        "text": "발소리가",
+        "start": 2.06,
+        "duration": 0.6000000000000001
+      },
+      {
+        "text": "났다.",
+        "start": 2.66,
+        "duration": 0.5999999999999996
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 3.3959,
+    "engine": "Typecast",
+    "source": "천장은 낮았고, 창문은 열리지 않았다.",
+    "words": [
+      {
+        "text": "천장은",
+        "start": 0.094,
+        "duration": 0.55
+      },
+      {
+        "text": "낮았고,",
+        "start": 0.644,
+        "duration": 0.6349999999999999
+      },
+      {
+        "text": "창문은",
+        "start": 1.694,
+        "duration": 0.4500000000000002
+      },
+      {
+        "text": "열리지",
+        "start": 2.144,
+        "duration": 0.3999999999999999
+      },
+      {
+        "text": "않았다.",
+        "start": 2.544,
+        "duration": 0.7999999999999998
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 2.4555,
+    "engine": "Typecast",
+    "source": "집주인은 바람 소리라 했다.",
+    "words": [
+      {
+        "text": "집주인은",
+        "start": 0.104,
+        "duration": 0.85
+      },
+      {
+        "text": "바람",
+        "start": 0.954,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "소리라",
+        "start": 1.404,
+        "duration": 0.4630000000000001
+      },
+      {
+        "text": "했다.",
+        "start": 2.004,
+        "duration": 0.3999999999999999
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 2.821225,
+    "engine": "Typecast",
+    "source": "그날 밤, 식탁 위 물이 흔들렸다.",
+    "words": [
+      {
+        "text": "그날",
+        "start": 0.043,
+        "duration": 0.4
+      },
+      {
+        "text": "밤,",
+        "start": 0.443,
+        "duration": 0.23100000000000004
+      },
+      {
+        "text": "식탁",
+        "start": 1.193,
+        "duration": 0.19999999999999996
+      },
+      {
+        "text": "위",
+        "start": 1.393,
+        "duration": 0.1499999999999999
+      },
+      {
+        "text": "물이",
+        "start": 1.543,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "흔들렸다.",
+        "start": 1.843,
+        "duration": 0.9500000000000002
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 2.246525,
+    "engine": "Typecast",
+    "source": "그리고 발소리가 멈췄다.",
+    "words": [
+      {
+        "text": "그리고",
+        "start": 0.057,
+        "duration": 0.5499999999999999
+      },
+      {
+        "text": "발소리가",
+        "start": 0.607,
+        "duration": 0.7
+      },
+      {
+        "text": "멈췄다.",
+        "start": 1.307,
+        "duration": 0.8999999999999999
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 2.194275,
+    "engine": "Typecast",
+    "source": "누군가 지붕을 긁고 있었다.",
+    "words": [
+      {
+        "text": "누군가",
+        "start": 0.115,
+        "duration": 0.5
+      },
+      {
+        "text": "지붕을",
+        "start": 0.615,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "긁고",
+        "start": 1.065,
+        "duration": 0.3500000000000001
+      },
+      {
+        "text": "있었다.",
+        "start": 1.415,
+        "duration": 0.75
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 2.612225,
+    "engine": "Typecast",
+    "source": "나는 처음으로 현관문을 열었다.",
+    "words": [
+      {
+        "text": "나는",
+        "start": 0.043,
+        "duration": 0.437
+      },
+      {
+        "text": "처음으로",
+        "start": 0.48,
+        "duration": 0.7
+      },
+      {
+        "text": "현관문을",
+        "start": 1.18,
+        "duration": 0.6000000000000001
+      },
+      {
+        "text": "열었다.",
+        "start": 1.78,
+        "duration": 0.8
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 2.97795,
+    "engine": "Typecast",
+    "source": "문밖에는 골목도, 계단도 없었다.",
+    "words": [
+      {
+        "text": "문밖에는",
+        "start": 0.1,
+        "duration": 0.75
+      },
+      {
+        "text": "골목도,",
+        "start": 0.85,
+        "duration": 0.759
+      },
+      {
+        "text": "계단도",
+        "start": 1.7,
+        "duration": 0.40000000000000013
+      },
+      {
+        "text": "없었다.",
+        "start": 2.1,
+        "duration": 0.8500000000000001
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 2.821225,
+    "engine": "Typecast",
+    "source": "끝이 보이지 않는 나무 바닥뿐이었다.",
+    "words": [
+      {
+        "text": "끝이",
+        "start": 0.073,
+        "duration": 0.39999999999999997
+      },
+      {
+        "text": "보이지",
+        "start": 0.473,
+        "duration": 0.4
+      },
+      {
+        "text": "않는",
+        "start": 0.873,
+        "duration": 0.3999999999999999
+      },
+      {
+        "text": "나무",
+        "start": 1.273,
+        "duration": 0.30000000000000004
+      },
+      {
+        "text": "바닥뿐이었다.",
+        "start": 1.573,
+        "duration": 1.2000000000000002
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 2.4555,
+    "engine": "Typecast",
+    "source": "그때 천장이 통째로 들렸다.",
+    "words": [
+      {
+        "text": "그때",
+        "start": 0.271,
+        "duration": 0.28700000000000003
+      },
+      {
+        "text": "천장이",
+        "start": 0.558,
+        "duration": 0.5
+      },
+      {
+        "text": "통째로",
+        "start": 1.058,
+        "duration": 0.55
+      },
+      {
+        "text": "들렸다.",
+        "start": 1.608,
+        "duration": 0.7999999999999998
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 3.44815,
+    "engine": "Typecast",
+    "source": "발소리의 주인이, 나를 내려다봤다.",
+    "words": [
+      {
+        "text": "발소리의",
+        "start": 0.059,
+        "duration": 0.75
+      },
+      {
+        "text": "주인이,",
+        "start": 0.809,
+        "duration": 0.4839999999999999
+      },
+      {
+        "text": "나를",
+        "start": 1.809,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "내려다봤다.",
+        "start": 2.259,
+        "duration": 1.15
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  },
+  {
+    "duration": 3.7355,
+    "engine": "Typecast",
+    "source": "여기는 집이 아니라, 고양이 장난감이었다.",
+    "words": [
+      {
+        "text": "여기는",
+        "start": 0.047,
+        "duration": 0.6499999999999999
+      },
+      {
+        "text": "집이",
+        "start": 0.697,
+        "duration": 0.35
+      },
+      {
+        "text": "아니라,",
+        "start": 1.047,
+        "duration": 0.246
+      },
+      {
+        "text": "고양이",
+        "start": 1.997,
+        "duration": 0.44999999999999996
+      },
+      {
+        "text": "장난감이었다.",
+        "start": 2.447,
+        "duration": 1.25
+      }
+    ],
+    "voice": "tc_6afe5f98176d7a1ba4cde0d0"
+  }
+]

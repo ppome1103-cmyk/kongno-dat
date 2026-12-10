@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK KR,72,&H00FFFFFF,&H000000FF,&H00131313,&H88000000,-1,0,0,0,100,100,-2,0,1,6,2,2,130,195,428,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:02.88,Default,,0,0,0,,라면이 뜨거움
+Dialogue: 0,0:00:02.93,0:00:05.50,Default,,0,0,0,,선풍기를 키움
+Dialogue: 0,0:00:05.59,0:00:08.31,Default,,0,0,0,,사람이 먼저 식음
+Dialogue: 0,0:00:08.41,0:00:11.14,Default,,0,0,0,,① 바람 재활용
+Dialogue: 0,0:00:11.25,0:00:14.13,Default,,0,0,0,,라면이 더 뜨거워짐
+Dialogue: 0,0:00:14.20,0:00:17.36,Default,,0,0,0,,② 구름 냉각기
+Dialogue: 0,0:00:17.45,0:00:20.60,Default,,0,0,0,,물 조절 실패
+Dialogue: 0,0:00:20.64,0:00:23.69,Default,,0,0,0,,③ 국물 보호 댐
+Dialogue: 0,0:00:23.75,0:00:27.19,Default,,0,0,0,,전기가 또 남음
+Dialogue: 0,0:00:27.25,0:00:30.80,Default,,0,0,0,,④ 도시 냉장고
+Dialogue: 0,0:00:30.89,0:00:33.15,Default,,0,0,0,,뒤쪽이 문제였음
+Dialogue: 0,0:00:33.23,0:00:35.48,Default,,0,0,0,,⑤ 우주 배기 굴뚝
+Dialogue: 0,0:00:35.55,0:00:38.72,Default,,0,0,0,,달까지 더워짐
+Dialogue: 0,0:00:38.78,0:00:42.93,Default,,0,0,0,,⑥ 지구 브레이크
+Dialogue: 0,0:00:42.97,0:00:46.23,Default,,0,0,0,,완벽하게 식었음
+Dialogue: 0,0:00:46.32,0:00:49.30,Default,,0,0,0,,이번에는 데워야 됨

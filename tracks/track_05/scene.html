@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#101521}canvas{display:block}</style><canvas id="c" width="1080" height="1920"></canvas><script>
+let x=c.getContext('2d'), W=1080,H=1920;const lime='#D8FF61',cream='#F2F1E8',orange='#FF865E',blue='#6079FF';
+function txt(t,xx,yy,s=64,col=cream,align='center'){x.fillStyle=col;x.font=`900 ${s}px "Noto Sans CJK KR", "Noto Sans CJK JP",sans-serif`;x.textAlign=align;x.fillText(t,xx,yy)}
+function line(a,b,c,d,col=cream,w=5){x.beginPath();x.moveTo(a,b);x.lineTo(c,d);x.strokeStyle=col;x.lineWidth=w;x.stroke()}
+function circ(xx,yy,r,col,fill=true,w=5){x.beginPath();x.arc(xx,yy,r,0,Math.PI*2);x[fill?'fillStyle':'strokeStyle']=col;x.lineWidth=w;x[fill?'fill':'stroke']()}
+function earth(xx,yy,r){circ(xx,yy,r,blue);x.save();x.beginPath();x.arc(xx,yy,r,0,Math.PI*2);x.clip();x.fillStyle='#9CCCAF';x.beginPath();x.moveTo(xx-r*.8,yy-r*.65);x.lineTo(xx-r*.2,yy-r*.9);x.lineTo(xx+r*.2,yy-r*.3);x.lineTo(xx-r*.15,yy+r*.1);x.lineTo(xx-r*.2,yy+r*.7);x.lineTo(xx-r*.55,yy+r*.3);x.fill();x.beginPath();x.ellipse(xx+r*.7,yy+r*.3,r*.45,r*.3,-.6,0,7);x.fill();x.strokeStyle='#ffffff25';x.lineWidth=2;for(let k=-2;k<=2;k++){x.beginPath();x.ellipse(xx,yy+k*r*.29,r, r*.19,0,0,7);x.stroke()}x.restore();}
+function cat(xx,yy,s){x.save();x.translate(xx,yy);x.scale(s,s);x.fillStyle=cream;x.beginPath();x.ellipse(0,0,125,48,0,0,7);x.fill();circ(130,-30,47,cream);x.beginPath();x.moveTo(100,-58);x.lineTo(105,-105);x.lineTo(135,-65);x.lineTo(160,-95);x.lineTo(169,-42);x.fill();x.lineCap='round';line(-80,20,-120,65,cream,23);line(65,20,95,65,cream,23);x.beginPath();x.moveTo(-105,-10);x.quadraticCurveTo(-230,-115,-210,-10);x.strokeStyle=cream;x.lineWidth=18;x.stroke();circ(148,-34,5,'#101521');x.restore()}
+function card(y,n,label){x.fillStyle='#20293A';x.beginPath();x.roundRect(95,y,890,155,30);x.fill();txt(n,170,y+101,70,lime);txt(label,310,y+98,59,cream,'left')}
+window.draw=function(i){x.fillStyle='#101521';x.fillRect(0,0,W,H);for(let j=0;j<18;j++){circ((j*173+47)%1080,160+(j*197)%1100,2,'#ffffff25')}txt('생각보다 이상한 수학',75,100,28,lime,'left');txt(String(i+1).padStart(2,'0')+' / 13',1000,100,28,'#8892A4','right');line(75,130,1005,130,'#354052',2);
+if(i===0){txt('지구 한 바퀴',540,280,88);earth(540,760,285);circ(540,760,302,lime,false,12);txt('딱 맞게 감은 줄',540,1190,54,lime)}
+if(i===1){txt('줄을 딱',540,285,64);txt('+1m',540,475,180,lime);earth(540,880,210);circ(540,880,280,lime,false,10);line(750,880,820,880,orange,8);txt('모든 곳을 같은 높이로',540,1260,44)}
+if(i===2){txt('이 틈에',540,300,106);txt('가장 큰 것은?',540,435,82,lime);x.fillStyle=blue;x.fillRect(100,1000,880,230);line(100,790,980,790,lime,18);txt('?',540,965,170,orange);txt('줄',900,730,38,lime);txt('지표면',840,1160,42)}
+if(i===3){txt('가장 큰 걸 골라봐',540,305,68);card(440,'①','종이 한 장');card(645,'②','개미');card(850,'③','작은 고양이');txt('지구가 크니까…?',540,1215,48,orange)}
+if(i>=4&&i<=6){let n=7-i;circ(540,740,320,'#20293A');circ(540,740,320,lime,false,9);txt(String(n),540,930,500,lime);txt('최종 선택!',540,315,70);txt('① 종이    ② 개미    ③ 고양이',540,1240,43)}
+if(i===7){txt('정답은',540,330,75);txt('15.9',540,700,240,lime);txt('cm',540,845,122,lime);txt('생각보다 넓다!',540,1100,66,orange)}
+if(i===8){txt('③ 작은 고양이',540,320,82,lime);line(90,610,990,610,lime,14);line(90,1070,990,1070,blue,18);cat(510,934,1.45);line(160,640,160,1040,orange,6);line(130,640,190,640,orange,6);line(130,1040,190,1040,orange,6);txt('15.9cm',540,1200,70,orange);txt('크기·자세에 따라 달라요',540,1290,30,'#9AA7BA')}
+if(i===9){txt('늘어난 둘레',540,310,78);txt('÷ 2π',540,510,130,lime);txt('= 높이 증가',540,690,80);line(170,790,910,790,'#354052',4);txt('1m ÷ 6.283…',540,955,77,orange);txt('≈ 0.159m',540,1120,91,lime)}
+if(i===10){txt('지구 크기는?',540,300,84);txt('2π(R + h) − 2πR',540,580,63);txt('= 2πh',540,780,120,lime);txt('R이 사라진다',540,1050,78,orange);txt('R = 원래 반지름 · h = 높이 증가',540,1240,36)}
+if(i===11){txt('테니스공도',540,300,85);txt('똑같은 결과!',540,415,79,lime);earth(300,820,170);circ(300,820,215,lime,false,8);circ(800,820,65,lime);circ(800,820,110,cream,false,8);txt('지구',300,1120,51);txt('테니스공',800,1120,51);txt('+1m → 약 15.9cm',540,1260,58,orange)}
+if(i===12){txt('처음에',540,360,100);txt('몇 번 골랐어?',540,500,96,lime);card(670,'①','종이');card(875,'②','개미');card(1080,'③','고양이')}
+if(i===0||i===9){txt('가정: 완전한 구 · 팽팽한 원형 줄 · 일정한 높이',540,1300,32,'#AFB8CA');}txt('ROPE / RADIUS / REVEAL',540,1810,24,'#465267');};window.draw(0);
+</script>

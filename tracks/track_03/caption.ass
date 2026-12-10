@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK KR,72,&H00FFFFFF,&H000000FF,&H00131313,&H88000000,-1,0,0,0,100,100,-2,0,1,6,2,2,130,195,428,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:01.82,Default,,0,0,0,,목욕탕 대신 태평양
+Dialogue: 0,0:00:01.82,0:00:03.66,Default,,0,0,0,,입장
+Dialogue: 0,0:00:03.76,0:00:07.65,Default,,0,0,0,,1992년 · 북태평양
+Dialogue: 0,0:00:07.75,0:00:10.16,Default,,0,0,0,,컨테이너 안의 뜻밖의
+Dialogue: 0,0:00:10.16,0:00:11.73,Default,,0,0,0,,화물
+Dialogue: 0,0:00:11.77,0:00:14.13,Default,,0,0,0,,약 29,000개가
+Dialogue: 0,0:00:14.13,0:00:15.93,Default,,0,0,0,,바다로
+Dialogue: 0,0:00:16.00,0:00:17.51,Default,,0,0,0,,엔진 없음 ·
+Dialogue: 0,0:00:17.51,0:00:18.67,Default,,0,0,0,,목적지 없음
+Dialogue: 0,0:00:18.78,0:00:22.23,Default,,0,0,0,,그런데 해변에 나타났다
+Dialogue: 0,0:00:22.31,0:00:23.11,Default,,0,0,0,,그런데 말이죠.
+Dialogue: 0,0:00:23.11,0:00:24.58,Default,,0,0,0,,과학자들에겐
+Dialogue: 0,0:00:24.58,0:00:26.13,Default,,0,0,0,,연구 단서였다
+Dialogue: 0,0:00:26.17,0:00:28.86,Default,,0,0,0,,발견 위치가 바닷길의
+Dialogue: 0,0:00:28.86,0:00:30.69,Default,,0,0,0,,단서
+Dialogue: 0,0:00:30.80,0:00:34.27,Default,,0,0,0,,운전자는 해류와 바람
+Dialogue: 0,0:00:34.37,0:00:35.88,Default,,0,0,0,,멈춰 있는 물이
+Dialogue: 0,0:00:35.88,0:00:37.30,Default,,0,0,0,,아니다
+Dialogue: 0,0:00:37.39,0:00:40.51,Default,,0,0,0,,빙글빙글 도는 거대한
+Dialogue: 0,0:00:40.51,0:00:41.56,Default,,0,0,0,,흐름
+Dialogue: 0,0:00:41.65,0:00:44.58,Default,,0,0,0,,분실물이 연구 자료가
+Dialogue: 0,0:00:44.58,0:00:45.83,Default,,0,0,0,,되다
+Dialogue: 0,0:00:45.91,0:00:47.80,Default,,0,0,0,,실제 사고 ·
+Dialogue: 0,0:00:47.80,0:00:49.66,Default,,0,0,0,,바다 투기 금지
+Dialogue: 0,0:00:49.73,0:00:51.95,Default,,0,0,0,,목욕탕 대신 바닷길을
+Dialogue: 0,0:00:51.95,0:00:54.17,Default,,0,0,0,,보여준 오리
