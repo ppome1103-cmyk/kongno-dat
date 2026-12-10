@@ -1,0 +1,29 @@
+name: Assemble verified v4 video masters
+on:
+  push:
+    branches: [v4-flagship]
+    paths: ['v4/.verified_pack/ready']
+permissions:
+  contents: write
+concurrency:
+  group: v4-master-delivery
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.ref == 'refs/heads/v4-flagship'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 1
+      - name: Reassemble only the approved masters by SHA-256
+        run: bash v4/delivery/assemble_verified.sh
+      - name: Save verified masters only on v4-flagship
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add outputs_v4/v4_track1_dialogue_twist.mp4 outputs_v4/v4_track2_character_toon.mp4 v4/visual/APPROVED_IMAGE_SOURCES.zip
+          git rm -r v4/.verified_pack
+          git commit -m "Store exact SHA-256 verified v4 video masters"
+          git push origin HEAD:refs/heads/v4-flagship
