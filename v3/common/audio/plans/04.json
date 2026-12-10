@@ -1,0 +1,1576 @@
+{
+ "title": "23명의 생일 / 보라색 칠판 위 캐논",
+ "duration": 28,
+ "music_gain": 0.74,
+ "palette": {
+  "wood": {
+   "key": "marimba",
+   "lp": 5700,
+   "decay": 0.245,
+   "echo": 0.16,
+   "echo_gain": 0.12
+  },
+  "glass": {
+   "key": "k/metalPot1",
+   "hp": 475,
+   "lp": 5150,
+   "decay": 0.13,
+   "echo": 0.219,
+   "echo_gain": 0.15
+  }
+ },
+ "notes": [
+  {
+   "s": 0.1,
+   "instrument": "wood",
+   "semi": -5,
+   "gain": 0.35,
+   "length": 0.7,
+   "pan": -0.45
+  },
+  {
+   "s": 0.538,
+   "instrument": "wood",
+   "semi": 2,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.32
+  },
+  {
+   "s": 0.976,
+   "instrument": "wood",
+   "semi": 9,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.19
+  },
+  {
+   "s": 1.414,
+   "instrument": "wood",
+   "semi": -1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.06
+  },
+  {
+   "s": 1.852,
+   "instrument": "wood",
+   "semi": 6,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.07
+  },
+  {
+   "s": 2.29,
+   "instrument": "wood",
+   "semi": -3,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.2
+  },
+  {
+   "s": 2.728,
+   "instrument": "wood",
+   "semi": 4,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.33
+  },
+  {
+   "s": 3.166,
+   "instrument": "wood",
+   "semi": -5,
+   "gain": 0.35,
+   "length": 0.7,
+   "pan": -0.45
+  },
+  {
+   "s": 3.604,
+   "instrument": "wood",
+   "semi": 2,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.32
+  },
+  {
+   "s": 4.042,
+   "instrument": "wood",
+   "semi": 9,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.19
+  },
+  {
+   "s": 4.48,
+   "instrument": "wood",
+   "semi": -1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.06
+  },
+  {
+   "s": 4.918,
+   "instrument": "wood",
+   "semi": 6,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.07
+  },
+  {
+   "s": 5.356,
+   "instrument": "wood",
+   "semi": -3,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.2
+  },
+  {
+   "s": 5.794,
+   "instrument": "wood",
+   "semi": 4,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.33
+  },
+  {
+   "s": 6.232,
+   "instrument": "wood",
+   "semi": -7,
+   "gain": 0.35,
+   "length": 0.7,
+   "pan": -0.45
+  },
+  {
+   "s": 6.67,
+   "instrument": "wood",
+   "semi": 0,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.32
+  },
+  {
+   "s": 7.546,
+   "instrument": "wood",
+   "semi": -3,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.06
+  },
+  {
+   "s": 7.984,
+   "instrument": "wood",
+   "semi": 4,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.07
+  },
+  {
+   "s": 8.422,
+   "instrument": "wood",
+   "semi": -5,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.2
+  },
+  {
+   "s": 8.86,
+   "instrument": "wood",
+   "semi": 2,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.33
+  },
+  {
+   "s": 9.298,
+   "instrument": "wood",
+   "semi": -7,
+   "gain": 0.35,
+   "length": 0.7,
+   "pan": -0.45
+  },
+  {
+   "s": 9.736,
+   "instrument": "wood",
+   "semi": 0,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.32
+  },
+  {
+   "s": 10.174,
+   "instrument": "wood",
+   "semi": 7,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.19
+  },
+  {
+   "s": 10.612,
+   "instrument": "wood",
+   "semi": -3,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.06
+  },
+  {
+   "s": 10.759,
+   "instrument": "glass",
+   "semi": 9,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.06999999999999995
+  },
+  {
+   "s": 11.05,
+   "instrument": "wood",
+   "semi": 4,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.07
+  },
+  {
+   "s": 11.488,
+   "instrument": "wood",
+   "semi": -5,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.2
+  },
+  {
+   "s": 11.635,
+   "instrument": "glass",
+   "semi": 7,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.27999999999999997
+  },
+  {
+   "s": 11.926,
+   "instrument": "wood",
+   "semi": 2,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.33
+  },
+  {
+   "s": 12.364,
+   "instrument": "wood",
+   "semi": -8,
+   "gain": 0.35,
+   "length": 0.7,
+   "pan": -0.45
+  },
+  {
+   "s": 12.511,
+   "instrument": "glass",
+   "semi": 4,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.13999999999999996
+  },
+  {
+   "s": 12.802,
+   "instrument": "wood",
+   "semi": -1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.32
+  },
+  {
+   "s": 13.24,
+   "instrument": "wood",
+   "semi": 6,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.19
+  },
+  {
+   "s": 13.387,
+   "instrument": "glass",
+   "semi": 18,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.35
+  },
+  {
+   "s": 13.678,
+   "instrument": "wood",
+   "semi": -4,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.06
+  },
+  {
+   "s": 14.116,
+   "instrument": "wood",
+   "semi": 3,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.07
+  },
+  {
+   "s": 14.263,
+   "instrument": "glass",
+   "semi": 15,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.20999999999999996
+  },
+  {
+   "s": 14.992,
+   "instrument": "wood",
+   "semi": 1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.33
+  },
+  {
+   "s": 15.139,
+   "instrument": "glass",
+   "semi": 13,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.06999999999999995
+  },
+  {
+   "s": 15.43,
+   "instrument": "wood",
+   "semi": -8,
+   "gain": 0.35,
+   "length": 0.7,
+   "pan": -0.45
+  },
+  {
+   "s": 15.868,
+   "instrument": "wood",
+   "semi": -1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.32
+  },
+  {
+   "s": 16.015,
+   "instrument": "glass",
+   "semi": 11,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.27999999999999997
+  },
+  {
+   "s": 16.306,
+   "instrument": "wood",
+   "semi": 6,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.19
+  },
+  {
+   "s": 16.744,
+   "instrument": "wood",
+   "semi": -4,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.06
+  },
+  {
+   "s": 16.891,
+   "instrument": "glass",
+   "semi": 8,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.13999999999999996
+  },
+  {
+   "s": 17.182,
+   "instrument": "wood",
+   "semi": 3,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.07
+  },
+  {
+   "s": 17.62,
+   "instrument": "wood",
+   "semi": -6,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.2
+  },
+  {
+   "s": 17.767,
+   "instrument": "glass",
+   "semi": 6,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.35
+  },
+  {
+   "s": 18.058,
+   "instrument": "wood",
+   "semi": 1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.33
+  },
+  {
+   "s": 18.496,
+   "instrument": "wood",
+   "semi": -3,
+   "gain": 0.35,
+   "length": 0.7,
+   "pan": -0.45
+  },
+  {
+   "s": 18.643,
+   "instrument": "glass",
+   "semi": 9,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.20999999999999996
+  },
+  {
+   "s": 18.934,
+   "instrument": "wood",
+   "semi": 4,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.32
+  },
+  {
+   "s": 19.372,
+   "instrument": "wood",
+   "semi": 11,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.19
+  },
+  {
+   "s": 19.519,
+   "instrument": "glass",
+   "semi": 23,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.06999999999999995
+  },
+  {
+   "s": 19.81,
+   "instrument": "wood",
+   "semi": 1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.06
+  },
+  {
+   "s": 20.248,
+   "instrument": "wood",
+   "semi": 8,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.07
+  },
+  {
+   "s": 20.395,
+   "instrument": "glass",
+   "semi": 20,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.27999999999999997
+  },
+  {
+   "s": 20.686,
+   "instrument": "wood",
+   "semi": -1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.2
+  },
+  {
+   "s": 21.124,
+   "instrument": "wood",
+   "semi": 6,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.33
+  },
+  {
+   "s": 21.271,
+   "instrument": "glass",
+   "semi": 18,
+   "gain": 0.16,
+   "length": 0.37,
+   "pan": 0.13999999999999996
+  },
+  {
+   "s": 21.562,
+   "instrument": "wood",
+   "semi": -3,
+   "gain": 0.35,
+   "length": 0.7,
+   "pan": -0.45
+  },
+  {
+   "s": 22.438,
+   "instrument": "wood",
+   "semi": 11,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.19
+  },
+  {
+   "s": 22.876,
+   "instrument": "wood",
+   "semi": 1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.06
+  },
+  {
+   "s": 23.752,
+   "instrument": "wood",
+   "semi": -1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.2
+  },
+  {
+   "s": 24.19,
+   "instrument": "wood",
+   "semi": 6,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.33
+  },
+  {
+   "s": 24.628,
+   "instrument": "wood",
+   "semi": -5,
+   "gain": 0.35,
+   "length": 0.7,
+   "pan": -0.45
+  },
+  {
+   "s": 25.066,
+   "instrument": "wood",
+   "semi": 2,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.32
+  },
+  {
+   "s": 25.504,
+   "instrument": "wood",
+   "semi": 9,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.19
+  },
+  {
+   "s": 25.942,
+   "instrument": "wood",
+   "semi": -1,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": -0.06
+  },
+  {
+   "s": 26.38,
+   "instrument": "wood",
+   "semi": 6,
+   "gain": 0.18,
+   "length": 0.43,
+   "pan": 0.07
+  },
+  {
+   "s": 8.0,
+   "instrument": "glass",
+   "semi": -8,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 9.267,
+   "instrument": "glass",
+   "semi": -5,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 10.534,
+   "instrument": "glass",
+   "semi": -1,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 11.801,
+   "instrument": "glass",
+   "semi": 2,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 13.068,
+   "instrument": "glass",
+   "semi": -6,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 14.335,
+   "instrument": "glass",
+   "semi": -8,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 15.602,
+   "instrument": "glass",
+   "semi": -5,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 16.869,
+   "instrument": "glass",
+   "semi": -1,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 18.136,
+   "instrument": "glass",
+   "semi": 2,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 19.403,
+   "instrument": "glass",
+   "semi": -6,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 20.67,
+   "instrument": "glass",
+   "semi": -8,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 21.937,
+   "instrument": "glass",
+   "semi": -5,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 24.471,
+   "instrument": "glass",
+   "semi": 2,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 25.738,
+   "instrument": "glass",
+   "semi": -6,
+   "gain": 0.18,
+   "length": 0.62,
+   "pan": 0.2
+  },
+  {
+   "s": 24.0,
+   "instrument": "glass",
+   "semi": 3,
+   "gain": 0.23,
+   "length": 0.5,
+   "pan": 0.23
+  },
+  {
+   "s": 24.33,
+   "instrument": "glass",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.5,
+   "pan": 0.23
+  },
+  {
+   "s": 24.74,
+   "instrument": "glass",
+   "semi": 10,
+   "gain": 0.23,
+   "length": 0.5,
+   "pan": 0.23
+  },
+  {
+   "s": 26.6,
+   "instrument": "glass",
+   "semi": 0,
+   "gain": 0.23,
+   "length": 0.5,
+   "pan": 0.23
+  },
+  {
+   "s": 26.85,
+   "instrument": "glass",
+   "semi": 4,
+   "gain": 0.23,
+   "length": 0.5,
+   "pan": 0.23
+  },
+  {
+   "s": 27.13,
+   "instrument": "glass",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.5,
+   "pan": 0.23
+  },
+  {
+   "s": 27.52,
+   "instrument": "glass",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.5,
+   "pan": 0.23
+  }
+ ],
+ "cues": [
+  {
+   "s": 0,
+   "name": "질문",
+   "layers": [
+    {
+     "key": "marimba",
+     "gain": 0.53,
+     "semi": 2,
+     "length": 0.26
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.21,
+     "semi": 8,
+     "length": 0.2,
+     "hp": 850,
+     "decay": 0.1,
+     "delay": 0.035
+    }
+   ],
+   "gain": 0.57,
+   "pan": 0
+  },
+  {
+   "s": 1.2,
+   "name": "분필 시작",
+   "layers": [
+    {
+     "key": "k/cloth4",
+     "gain": 0.67,
+     "semi": 0,
+     "length": 0.19,
+     "hp": 1800,
+     "lp": 6600
+    },
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.23,
+     "semi": 8,
+     "length": 0.085,
+     "delay": 0.064
+    }
+   ],
+   "gain": 0.52,
+   "pan": -0.12
+  },
+  {
+   "s": 2.5,
+   "name": "23명 점무리",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 2.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 3.2,
+     "length": 0.075,
+     "delay": 0.052,
+     "hp": 550,
+     "pan": -0.115
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.5227860000000001,
+     "semi": 4.4,
+     "length": 0.075,
+     "delay": 0.104,
+     "hp": 550,
+     "pan": -0.03
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.46527954000000005,
+     "semi": 5.6,
+     "length": 0.075,
+     "delay": 0.156,
+     "hp": 550,
+     "pan": 0.05499999999999999
+    },
+    {
+     "key": "claves",
+     "gain": 0.4140987906,
+     "semi": 6.8,
+     "length": 0.075,
+     "delay": 0.208,
+     "hp": 550,
+     "pan": 0.14
+    }
+   ],
+   "gain": 0.54,
+   "pan": 0
+  },
+  {
+   "s": 3.7,
+   "name": "나 선택",
+   "layers": [
+    {
+     "key": "marimba",
+     "gain": 0.53,
+     "semi": 5,
+     "length": 0.26
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.21,
+     "semi": 11,
+     "length": 0.2,
+     "hp": 850,
+     "decay": 0.1,
+     "delay": 0.035
+    },
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 1.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    }
+   ],
+   "gain": 0.54,
+   "pan": -0.27
+  },
+  {
+   "s": 4.9,
+   "name": "한쌍씩 연결",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 3.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 4.2,
+     "length": 0.075,
+     "delay": 0.072,
+     "hp": 550,
+     "pan": -0.115
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.5227860000000001,
+     "semi": 5.4,
+     "length": 0.075,
+     "delay": 0.144,
+     "hp": 550,
+     "pan": -0.03
+    }
+   ],
+   "gain": 0.52,
+   "pan": -0.2
+  },
+  {
+   "s": 6,
+   "name": "22쌍",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 4.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 5.2,
+     "length": 0.075,
+     "delay": 0.072,
+     "hp": 550,
+     "pan": -0.115
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.5227860000000001,
+     "semi": 6.4,
+     "length": 0.075,
+     "delay": 0.144,
+     "hp": 550,
+     "pan": -0.03
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.46527954000000005,
+     "semi": 7.6,
+     "length": 0.075,
+     "delay": 0.21599999999999997,
+     "hp": 550,
+     "pan": 0.05499999999999999
+    }
+   ],
+   "gain": 0.55,
+   "pan": -0.13
+  },
+  {
+   "s": 7.2,
+   "name": "5.86퍼센트",
+   "layers": [
+    {
+     "key": "marimba",
+     "gain": 0.53,
+     "semi": 0,
+     "length": 0.26
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.21,
+     "semi": 6,
+     "length": 0.2,
+     "hp": 850,
+     "decay": 0.1,
+     "delay": 0.035
+    },
+    {
+     "key": "k/cloth4",
+     "gain": 0.67,
+     "semi": -2,
+     "length": 0.19,
+     "hp": 1800,
+     "lp": 6600
+    },
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.23,
+     "semi": 6,
+     "length": 0.085,
+     "delay": 0.064
+    }
+   ],
+   "gain": 0.59,
+   "pan": -0.18
+  },
+  {
+   "s": 8.5,
+   "name": "시점 교체",
+   "layers": [
+    {
+     "key": "k/cloth2",
+     "gain": 0.58,
+     "semi": -3,
+     "length": 0.25,
+     "reverse": true,
+     "hp": 990
+    },
+    {
+     "key": "k/bookFlip2",
+     "gain": 0.36,
+     "semi": 1,
+     "length": 0.16,
+     "delay": 0.055
+    }
+   ],
+   "gain": 0.53,
+   "pan": 0
+  },
+  {
+   "s": 9.8,
+   "name": "아무 두 명",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 8.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 9.2,
+     "length": 0.075,
+     "delay": 0.072,
+     "hp": 550,
+     "pan": -0.115
+    }
+   ],
+   "gain": 0.54,
+   "pan": 0.19
+  },
+  {
+   "s": 11,
+   "name": "두번째 줄",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 4.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 5.2,
+     "length": 0.075,
+     "delay": 0.072,
+     "hp": 550,
+     "pan": -0.115
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.5227860000000001,
+     "semi": 6.4,
+     "length": 0.075,
+     "delay": 0.144,
+     "hp": 550,
+     "pan": -0.03
+    }
+   ],
+   "gain": 0.54,
+   "pan": -0.23
+  },
+  {
+   "s": 12.2,
+   "name": "세번째 줄",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 6.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 7.2,
+     "length": 0.075,
+     "delay": 0.072,
+     "hp": 550,
+     "pan": -0.115
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.5227860000000001,
+     "semi": 8.4,
+     "length": 0.075,
+     "delay": 0.144,
+     "hp": 550,
+     "pan": -0.03
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.46527954000000005,
+     "semi": 9.6,
+     "length": 0.075,
+     "delay": 0.21599999999999997,
+     "hp": 550,
+     "pan": 0.05499999999999999
+    }
+   ],
+   "gain": 0.53,
+   "pan": 0.23
+  },
+  {
+   "s": 13.4,
+   "name": "그물 형성",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 2.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 3.2,
+     "length": 0.075,
+     "delay": 0.052,
+     "hp": 550,
+     "pan": -0.115
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.5227860000000001,
+     "semi": 4.4,
+     "length": 0.075,
+     "delay": 0.104,
+     "hp": 550,
+     "pan": -0.03
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.46527954000000005,
+     "semi": 5.6,
+     "length": 0.075,
+     "delay": 0.156,
+     "hp": 550,
+     "pan": 0.05499999999999999
+    },
+    {
+     "key": "claves",
+     "gain": 0.4140987906,
+     "semi": 6.8,
+     "length": 0.075,
+     "delay": 0.208,
+     "hp": 550,
+     "pan": 0.14
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.3685479236340001,
+     "semi": 8.0,
+     "length": 0.075,
+     "delay": 0.26,
+     "hp": 550,
+     "pan": 0.22500000000000003
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.32800765203426,
+     "semi": 9.2,
+     "length": 0.075,
+     "delay": 0.312,
+     "hp": 550,
+     "pan": 0.31
+    },
+    {
+     "key": "k/cloth1",
+     "gain": 0.31,
+     "semi": -4,
+     "length": 0.35,
+     "reverse": true
+    }
+   ],
+   "gain": 0.54,
+   "pan": 0
+  },
+  {
+   "s": 14.7,
+   "name": "253쌍",
+   "layers": [
+    {
+     "key": "marimba",
+     "gain": 0.53,
+     "semi": 9,
+     "length": 0.26
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.21,
+     "semi": 15,
+     "length": 0.2,
+     "hp": 850,
+     "decay": 0.1,
+     "delay": 0.035
+    },
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.52,
+     "semi": -3,
+     "length": 0.15
+    }
+   ],
+   "gain": 0.59,
+   "pan": 0
+  },
+  {
+   "s": 16,
+   "name": "여집합 전환",
+   "layers": [
+    {
+     "key": "k/cloth2",
+     "gain": 0.58,
+     "semi": 1,
+     "length": 0.25,
+     "reverse": true,
+     "hp": 990
+    },
+    {
+     "key": "k/bookFlip2",
+     "gain": 0.36,
+     "semi": 5,
+     "length": 0.16,
+     "delay": 0.055
+    }
+   ],
+   "gain": 0.57,
+   "pan": 0
+  },
+  {
+   "s": 17.2,
+   "name": "모두 다름",
+   "layers": [
+    {
+     "key": "k/cloth4",
+     "gain": 0.67,
+     "semi": 2,
+     "length": 0.19,
+     "hp": 1800,
+     "lp": 6600
+    },
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.23,
+     "semi": 10,
+     "length": 0.085,
+     "delay": 0.064
+    },
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 6.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    }
+   ],
+   "gain": 0.5,
+   "pan": 0
+  },
+  {
+   "s": 18.4,
+   "name": "364 나누기 365",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 4.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 5.2,
+     "length": 0.075,
+     "delay": 0.072,
+     "hp": 550,
+     "pan": -0.115
+    }
+   ],
+   "gain": 0.48,
+   "pan": -0.2
+  },
+  {
+   "s": 19.6,
+   "name": "363 나누기 365",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 6.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 7.2,
+     "length": 0.075,
+     "delay": 0.072,
+     "hp": 550,
+     "pan": -0.115
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.5227860000000001,
+     "semi": 8.4,
+     "length": 0.075,
+     "delay": 0.144,
+     "hp": 550,
+     "pan": -0.03
+    }
+   ],
+   "gain": 0.5,
+   "pan": 0.2
+  },
+  {
+   "s": 20.8,
+   "name": "곱 이어짐",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 3.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 4.2,
+     "length": 0.075,
+     "delay": 0.052,
+     "hp": 550,
+     "pan": -0.115
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.5227860000000001,
+     "semi": 5.4,
+     "length": 0.075,
+     "delay": 0.104,
+     "hp": 550,
+     "pan": -0.03
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.46527954000000005,
+     "semi": 6.6,
+     "length": 0.075,
+     "delay": 0.156,
+     "hp": 550,
+     "pan": 0.05499999999999999
+    },
+    {
+     "key": "claves",
+     "gain": 0.4140987906,
+     "semi": 7.8,
+     "length": 0.075,
+     "delay": 0.208,
+     "hp": 550,
+     "pan": 0.14
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.3685479236340001,
+     "semi": 9.0,
+     "length": 0.075,
+     "delay": 0.26,
+     "hp": 550,
+     "pan": 0.22500000000000003
+    }
+   ],
+   "gain": 0.54,
+   "pan": 0
+  },
+  {
+   "s": 22,
+   "name": "49.27퍼센트",
+   "layers": [
+    {
+     "key": "marimba",
+     "gain": 0.53,
+     "semi": 5,
+     "length": 0.26
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.21,
+     "semi": 11,
+     "length": 0.2,
+     "hp": 850,
+     "decay": 0.1,
+     "delay": 0.035
+    },
+    {
+     "key": "k/cloth4",
+     "gain": 0.67,
+     "semi": -2,
+     "length": 0.19,
+     "hp": 1800,
+     "lp": 6600
+    },
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.23,
+     "semi": 6,
+     "length": 0.085,
+     "delay": 0.064
+    }
+   ],
+   "gain": 0.59,
+   "pan": -0.18
+  },
+  {
+   "s": 23.4,
+   "name": "여사건 50.73퍼센트",
+   "layers": [
+    {
+     "key": "marimba",
+     "gain": 0.53,
+     "semi": 12,
+     "length": 0.26
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.21,
+     "semi": 18,
+     "length": 0.2,
+     "hp": 850,
+     "decay": 0.1,
+     "delay": 0.035
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.37,
+     "semi": -7,
+     "length": 0.21
+    },
+    {
+     "key": "k/metalPot3",
+     "gain": 0.22,
+     "semi": 9,
+     "length": 0.37,
+     "decay": 0.13,
+     "delay": 0.1
+    }
+   ],
+   "gain": 0.66,
+   "pan": 0.15
+  },
+  {
+   "s": 24.8,
+   "name": "두 조건 비교",
+   "layers": [
+    {
+     "key": "claves",
+     "gain": 0.66,
+     "semi": 5.0,
+     "length": 0.075,
+     "delay": 0.0,
+     "hp": 550,
+     "pan": -0.2
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.5874,
+     "semi": 6.2,
+     "length": 0.075,
+     "delay": 0.072,
+     "hp": 550,
+     "pan": -0.115
+    },
+    {
+     "key": "marimba",
+     "gain": 0.3,
+     "semi": 12,
+     "length": 0.25,
+     "delay": 0.16
+    }
+   ],
+   "gain": 0.53,
+   "pan": 0
+  },
+  {
+   "s": 26,
+   "name": "기본 가정",
+   "layers": [
+    {
+     "key": "k/cloth4",
+     "gain": 0.67,
+     "semi": -1,
+     "length": 0.19,
+     "hp": 1800,
+     "lp": 6600
+    },
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.23,
+     "semi": 7,
+     "length": 0.085,
+     "delay": 0.064
+    }
+   ],
+   "gain": 0.52,
+   "pan": 0
+  },
+  {
+   "s": 27.3,
+   "name": "판서 종료",
+   "layers": [
+    {
+     "key": "k/cloth2",
+     "gain": 0.58,
+     "semi": -2,
+     "length": 0.25,
+     "reverse": true,
+     "hp": 990
+    },
+    {
+     "key": "k/bookFlip2",
+     "gain": 0.36,
+     "semi": 2,
+     "length": 0.16,
+     "delay": 0.055
+    },
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.41,
+     "semi": 4,
+     "length": 0.13,
+     "delay": 0.13
+    }
+   ],
+   "gain": 0.53,
+   "pan": 0
+  }
+ ]
+}

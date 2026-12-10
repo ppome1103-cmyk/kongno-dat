@@ -1,0 +1,10 @@
+{
+  "model": "365 uniform iid days; no leap day",
+  "people": 23,
+  "fixed_person_comparisons": 22,
+  "all_unordered_pairs": 253,
+  "fixed_person_has_match_percent": "5.85713252643433458470990293331",
+  "any_pair_matches_percent": "50.7297234323985407225417228338",
+  "fraction_checks": "exact; total possible outcomes 365^23",
+  "joint_independence_of_253_pair_events": false
+}

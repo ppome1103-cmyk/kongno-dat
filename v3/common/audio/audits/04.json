@@ -1,0 +1,279 @@
+{
+  "title": "23명의 생일 / 보라색 칠판 위 캐논",
+  "duration_s": 28,
+  "cue_count": 23,
+  "independent_cues": [
+    {
+      "name": "질문",
+      "second": 0.0,
+      "frame_30": 0,
+      "sources": [
+        "marimba",
+        "k/metalPot2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "분필 시작",
+      "second": 1.2,
+      "frame_30": 36,
+      "sources": [
+        "k/cloth4",
+        "k/bookPlace2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "23명 점무리",
+      "second": 2.5,
+      "frame_30": 75,
+      "sources": [
+        "claves",
+        "k/beltHandle1",
+        "k/bookPlace1",
+        "k/metalClick",
+        "claves"
+      ],
+      "layer_count": 5
+    },
+    {
+      "name": "나 선택",
+      "second": 3.7,
+      "frame_30": 111,
+      "sources": [
+        "marimba",
+        "k/metalPot2",
+        "claves"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "한쌍씩 연결",
+      "second": 4.9,
+      "frame_30": 147,
+      "sources": [
+        "claves",
+        "k/beltHandle1",
+        "k/bookPlace1"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "22쌍",
+      "second": 6.0,
+      "frame_30": 180,
+      "sources": [
+        "claves",
+        "k/beltHandle1",
+        "k/bookPlace1",
+        "k/metalClick"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "5.86퍼센트",
+      "second": 7.2,
+      "frame_30": 216,
+      "sources": [
+        "marimba",
+        "k/metalPot2",
+        "k/cloth4",
+        "k/bookPlace2"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "시점 교체",
+      "second": 8.5,
+      "frame_30": 255,
+      "sources": [
+        "k/cloth2",
+        "k/bookFlip2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "아무 두 명",
+      "second": 9.8,
+      "frame_30": 294,
+      "sources": [
+        "claves",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "두번째 줄",
+      "second": 11.0,
+      "frame_30": 330,
+      "sources": [
+        "claves",
+        "k/beltHandle1",
+        "k/bookPlace1"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "세번째 줄",
+      "second": 12.2,
+      "frame_30": 366,
+      "sources": [
+        "claves",
+        "k/beltHandle1",
+        "k/bookPlace1",
+        "k/metalClick"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "그물 형성",
+      "second": 13.4,
+      "frame_30": 402,
+      "sources": [
+        "claves",
+        "k/beltHandle1",
+        "k/bookPlace1",
+        "k/metalClick",
+        "claves",
+        "k/beltHandle1",
+        "k/bookPlace1",
+        "k/cloth1"
+      ],
+      "layer_count": 8
+    },
+    {
+      "name": "253쌍",
+      "second": 14.7,
+      "frame_30": 441,
+      "sources": [
+        "marimba",
+        "k/metalPot2",
+        "k/bookPlace3"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "여집합 전환",
+      "second": 16.0,
+      "frame_30": 480,
+      "sources": [
+        "k/cloth2",
+        "k/bookFlip2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "모두 다름",
+      "second": 17.2,
+      "frame_30": 516,
+      "sources": [
+        "k/cloth4",
+        "k/bookPlace2",
+        "claves"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "364 나누기 365",
+      "second": 18.4,
+      "frame_30": 552,
+      "sources": [
+        "claves",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "363 나누기 365",
+      "second": 19.6,
+      "frame_30": 588,
+      "sources": [
+        "claves",
+        "k/beltHandle1",
+        "k/bookPlace1"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "곱 이어짐",
+      "second": 20.8,
+      "frame_30": 624,
+      "sources": [
+        "claves",
+        "k/beltHandle1",
+        "k/bookPlace1",
+        "k/metalClick",
+        "claves",
+        "k/beltHandle1"
+      ],
+      "layer_count": 6
+    },
+    {
+      "name": "49.27퍼센트",
+      "second": 22.0,
+      "frame_30": 660,
+      "sources": [
+        "marimba",
+        "k/metalPot2",
+        "k/cloth4",
+        "k/bookPlace2"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "여사건 50.73퍼센트",
+      "second": 23.4,
+      "frame_30": 702,
+      "sources": [
+        "marimba",
+        "k/metalPot2",
+        "k/bookPlace1",
+        "k/metalPot3"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "두 조건 비교",
+      "second": 24.8,
+      "frame_30": 744,
+      "sources": [
+        "claves",
+        "k/beltHandle1",
+        "marimba"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "기본 가정",
+      "second": 26.0,
+      "frame_30": 780,
+      "sources": [
+        "k/cloth4",
+        "k/bookPlace2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "판서 종료",
+      "second": 27.3,
+      "frame_30": 819,
+      "sources": [
+        "k/cloth2",
+        "k/bookFlip2",
+        "k/bookPlace2"
+      ],
+      "layer_count": 3
+    }
+  ],
+  "music_hits": 91,
+  "instruments": {
+    "marimba": 57,
+    "k/metalPot1": 34
+  },
+  "aac_lufs_i": -15.62,
+  "aac_true_peak_dbtp": -0.79,
+  "aac_lra_lu": 2.1,
+  "master_pass": true,
+  "m4a_sha256": "88085bdc82f15563459002d5b6b499c916826bbab1d846254f01d12a9b41209f",
+  "s24_wav_sha256": "4aa9da2250510887faab85f12529d3fc951989c35060614aae2f56d22ab64a62"
+}
