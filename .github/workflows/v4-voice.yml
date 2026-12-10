@@ -1,0 +1,49 @@
+name: v4 approved Typecast film audio
+on:
+  push:
+    branches: [v4-flagship]
+    paths: ['.github/workflows/v4-voice.yml','v4/audio/jobs.json']
+permissions:
+  contents: read
+concurrency:
+  group: v4-voice-single
+  cancel-in-progress: false
+jobs:
+  voice:
+    if: github.ref == 'refs/heads/v4-flagship' && github.repository == 'ppome1103-cmyk/kongno-dat'
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Confirm available Korean acting voices
+        env:
+          TYPECAST_API_KEY: ${{ secrets.TYPECAST_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json,os,urllib.request
+          req=urllib.request.Request("https://api.typecast.ai/v3/voices?model=ssfm-v31",headers={"X-API-KEY":os.environ["TYPECAST_API_KEY"]})
+          with urllib.request.urlopen(req,timeout=20) as resp: obj=json.load(resp)
+          arr=obj if isinstance(obj,list) else next((obj[k] for k in ("voices","items","data","results") if isinstance(obj.get(k),list)),[])
+          print("CATALOGUE_COUNT",len(arr))
+          if arr: print("FIELDS",sorted(arr[0]))
+          korean=[v for v in arr if "kor" in str(v.get("language",v.get("languages",""))).lower() or any("가"<=c<="힣" for c in str(v.get("voice_name","")))]
+          if not korean: korean=arr
+          keys=("voice_id","voice_name","name","gender","age","age_group","use_cases","usecases","language","models")
+          for v in korean[:110]: print("ACTOR "+json.dumps({k:v[k] for k in keys if k in v},ensure_ascii=False))
+          if not arr: raise RuntimeError("Empty actor data")
+          PY
+      - name: Produce encrypted approved dialogue
+        if: hashFiles('v4/audio/jobs.json') != ''
+        env:
+          TYPECAST_API_KEY: ${{ secrets.TYPECAST_API_KEY }}
+        run: |
+          command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python3 v4/audio/synthesize.py v4/audio/jobs.json /tmp/v4-dialogue.p7m
+      - uses: actions/upload-artifact@v4
+        if: hashFiles('v4/audio/jobs.json') != ''
+        with:
+          name: v4-dialogue-cipher
+          path: /tmp/v4-dialogue.p7m
+          retention-days: 1
