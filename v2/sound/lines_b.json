@@ -1,0 +1,138 @@
+{
+  "duration": 31.2,
+  "voice_id": "tc_6b10f20be4467966f0f4780e",
+  "lines": [
+    {
+      "text": "테이프 끝 보여? 난 안 보여.",
+      "start": 0,
+      "end": 2.6,
+      "tempo": 1,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "안 보여",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "컵 하나 보내려다 손톱만 갈렸어.",
+      "start": 2.6,
+      "end": 5.2,
+      "tempo": 1.02,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "손톱만",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "그래서 끝을 접어 주는 롤러를 달았지.",
+      "start": 5.2,
+      "end": 7.8,
+      "tempo": 1.07,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "롤러",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "컵까지는 싸도 돼. 그거 파는 거니까.",
+      "start": 7.8,
+      "end": 10.4,
+      "tempo": 1.04,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "컵까지는",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "근데 저 양말은 아직 안 말랐거든?",
+      "start": 10.4,
+      "end": 13,
+      "tempo": 1.12,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "양말",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "아, 문고리! 그거 누르지 마.",
+      "start": 13,
+      "end": 15.6,
+      "tempo": 1.07,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "문고리",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "내 방은 안 돼. 전세야.",
+      "start": 15.6,
+      "end": 18.2,
+      "tempo": 0.99,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "전세야",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "저기요, 옆집은 이사 안 가는데요.",
+      "start": 18.2,
+      "end": 20.8,
+      "tempo": 1.06,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "옆집",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "택배 맡길 편의점도 안에 들어갔어.",
+      "start": 20.8,
+      "end": 23.4,
+      "tempo": 1.06,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "편의점",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "컵값은 삼천 원. 배송비는 모르겠다.",
+      "start": 23.4,
+      "end": 26,
+      "tempo": 1.06,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "배송비",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "다 감고 나서, 딱 일 센티 접더라.",
+      "start": 26,
+      "end": 28.6,
+      "tempo": 1.04,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "일 센티",
+      "pre": 0.025,
+      "post": 0.055
+    },
+    {
+      "text": "아. 이건 한 번에 잡히네.",
+      "start": 28.6,
+      "end": 31.2,
+      "tempo": 0.94,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "narrator",
+      "keyword": "한 번에",
+      "pre": 0.08,
+      "post": 0.18
+    }
+  ]
+}
