@@ -1,0 +1,1457 @@
+{
+  "method": "Independent audio-only faster-whisper Korean decoder; no prompt, no transcript supplied. Global character match; only exact segmented word matches with p>=0.65 retained. Its word boundaries are estimates, not ground truth. Inspect >250ms disagreements by ear.",
+  "model": "kng-asr-model",
+  "source_n": 134,
+  "decoded_n": 126,
+  "exact_anchors": 93,
+  "median_abs_delta_s": 0.047,
+  "anchors_above_250ms": [
+    {
+      "text": "안",
+      "native": 7.583,
+      "independent": 7.28,
+      "delta_s": -0.303,
+      "probability": 0.7422
+    },
+    {
+      "text": "노란",
+      "native": 8.26,
+      "independent": 7.96,
+      "delta_s": -0.3,
+      "probability": 0.9201
+    },
+    {
+      "text": "선배가",
+      "native": 14.076,
+      "independent": 13.74,
+      "delta_s": -0.336,
+      "probability": 0.7121
+    },
+    {
+      "text": "왜",
+      "native": 23.482,
+      "independent": 23.2,
+      "delta_s": -0.282,
+      "probability": 0.8891
+    },
+    {
+      "text": "장갑을",
+      "native": 38.798,
+      "independent": 38.46,
+      "delta_s": -0.338,
+      "probability": 0.9912
+    }
+  ],
+  "coverage": 0.694,
+  "anchors": [
+    {
+      "text": "실종",
+      "native": 0.68,
+      "independent": 0.46,
+      "delta_s": -0.22,
+      "probability": 0.978
+    },
+    {
+      "text": "방송을",
+      "native": 0.894,
+      "independent": 0.88,
+      "delta_s": -0.014,
+      "probability": 0.9463
+    },
+    {
+      "text": "껐어.",
+      "native": 1.199,
+      "independent": 1.18,
+      "delta_s": -0.019,
+      "probability": 0.6571
+    },
+    {
+      "text": "내",
+      "native": 1.503,
+      "independent": 1.54,
+      "delta_s": 0.037,
+      "probability": 0.9138
+    },
+    {
+      "text": "첫",
+      "native": 1.675,
+      "independent": 1.62,
+      "delta_s": -0.055,
+      "probability": 0.9972
+    },
+    {
+      "text": "야간",
+      "native": 1.818,
+      "independent": 1.76,
+      "delta_s": -0.058,
+      "probability": 0.9075
+    },
+    {
+      "text": "근무였어.",
+      "native": 2.076,
+      "independent": 2.04,
+      "delta_s": -0.036,
+      "probability": 0.9018
+    },
+    {
+      "text": "막차도",
+      "native": 2.592,
+      "independent": 2.6,
+      "delta_s": 0.008,
+      "probability": 0.8822
+    },
+    {
+      "text": "끊겼지.",
+      "native": 2.879,
+      "independent": 2.88,
+      "delta_s": 0.001,
+      "probability": 0.9862
+    },
+    {
+      "text": "할머니가",
+      "native": 3.302,
+      "independent": 3.32,
+      "delta_s": 0.018,
+      "probability": 0.9954
+    },
+    {
+      "text": "유실물실",
+      "native": 3.78,
+      "independent": 3.68,
+      "delta_s": -0.1,
+      "probability": 0.8491
+    },
+    {
+      "text": "유리를",
+      "native": 4.257,
+      "independent": 4.2,
+      "delta_s": -0.057,
+      "probability": 0.9756
+    },
+    {
+      "text": "두드렸어.",
+      "native": 4.765,
+      "independent": 4.72,
+      "delta_s": -0.045,
+      "probability": 0.9876
+    },
+    {
+      "text": "틈으로",
+      "native": 5.452,
+      "independent": 5.44,
+      "delta_s": -0.012,
+      "probability": 0.8873
+    },
+    {
+      "text": "접힌",
+      "native": 5.786,
+      "independent": 5.7,
+      "delta_s": -0.086,
+      "probability": 0.988
+    },
+    {
+      "text": "사진",
+      "native": 6.03,
+      "independent": 6.0,
+      "delta_s": -0.03,
+      "probability": 0.9831
+    },
+    {
+      "text": "한",
+      "native": 6.212,
+      "independent": 6.14,
+      "delta_s": -0.072,
+      "probability": 0.9174
+    },
+    {
+      "text": "장.",
+      "native": 6.334,
+      "independent": 6.34,
+      "delta_s": 0.006,
+      "probability": 0.8782
+    },
+    {
+      "text": "아들이",
+      "native": 7.07,
+      "independent": 7.06,
+      "delta_s": -0.01,
+      "probability": 0.9856
+    },
+    {
+      "text": "안",
+      "native": 7.583,
+      "independent": 7.28,
+      "delta_s": -0.303,
+      "probability": 0.7422
+    },
+    {
+      "text": "노란",
+      "native": 8.26,
+      "independent": 7.96,
+      "delta_s": -0.3,
+      "probability": 0.9201
+    },
+    {
+      "text": "고래",
+      "native": 8.535,
+      "independent": 8.48,
+      "delta_s": -0.055,
+      "probability": 0.9102
+    },
+    {
+      "text": "가방에,",
+      "native": 8.719,
+      "independent": 8.66,
+      "delta_s": -0.059,
+      "probability": 0.9622
+    },
+    {
+      "text": "자꾸",
+      "native": 9.634,
+      "independent": 9.6,
+      "delta_s": -0.034,
+      "probability": 0.6908
+    },
+    {
+      "text": "풀리는",
+      "native": 9.878,
+      "independent": 9.8,
+      "delta_s": -0.078,
+      "probability": 0.9759
+    },
+    {
+      "text": "운동화.",
+      "native": 10.123,
+      "independent": 10.12,
+      "delta_s": -0.003,
+      "probability": 0.9937
+    },
+    {
+      "text": "왼손에",
+      "native": 10.565,
+      "independent": 10.58,
+      "delta_s": 0.015,
+      "probability": 0.886
+    },
+    {
+      "text": "하얀",
+      "native": 10.94,
+      "independent": 10.92,
+      "delta_s": -0.02,
+      "probability": 0.9525
+    },
+    {
+      "text": "줄이",
+      "native": 11.179,
+      "independent": 11.12,
+      "delta_s": -0.059,
+      "probability": 0.9449
+    },
+    {
+      "text": "있어요.",
+      "native": 11.281,
+      "independent": 11.3,
+      "delta_s": 0.019,
+      "probability": 0.969
+    },
+    {
+      "text": "넘어져서.",
+      "native": 12.099,
+      "independent": 12.04,
+      "delta_s": -0.059,
+      "probability": 0.9669
+    },
+    {
+      "text": "내가",
+      "native": 12.649,
+      "independent": 12.58,
+      "delta_s": -0.069,
+      "probability": 0.7096
+    },
+    {
+      "text": "마이크를",
+      "native": 12.835,
+      "independent": 12.76,
+      "delta_s": -0.075,
+      "probability": 0.9917
+    },
+    {
+      "text": "다시",
+      "native": 13.207,
+      "independent": 13.16,
+      "delta_s": -0.047,
+      "probability": 0.9909
+    },
+    {
+      "text": "켜려니까",
+      "native": 13.425,
+      "independent": 13.36,
+      "delta_s": -0.065,
+      "probability": 0.8944
+    },
+    {
+      "text": "선배가",
+      "native": 14.076,
+      "independent": 13.74,
+      "delta_s": -0.336,
+      "probability": 0.7121
+    },
+    {
+      "text": "고개를",
+      "native": 14.387,
+      "independent": 14.36,
+      "delta_s": -0.027,
+      "probability": 0.9926
+    },
+    {
+      "text": "저었어.",
+      "native": 14.666,
+      "independent": 14.6,
+      "delta_s": -0.066,
+      "probability": 0.8327
+    },
+    {
+      "text": "의자부터",
+      "native": 16.069,
+      "independent": 16.1,
+      "delta_s": 0.031,
+      "probability": 0.9801
+    },
+    {
+      "text": "꺼내.",
+      "native": 16.473,
+      "independent": 16.38,
+      "delta_s": -0.093,
+      "probability": 0.9803
+    },
+    {
+      "text": "할머니는",
+      "native": 16.791,
+      "independent": 16.8,
+      "delta_s": 0.009,
+      "probability": 0.9945
+    },
+    {
+      "text": "거기",
+      "native": 17.243,
+      "independent": 17.2,
+      "delta_s": -0.043,
+      "probability": 0.9773
+    },
+    {
+      "text": "앉아서",
+      "native": 17.454,
+      "independent": 17.38,
+      "delta_s": -0.075,
+      "probability": 0.924
+    },
+    {
+      "text": "텅",
+      "native": 18.003,
+      "independent": 17.8,
+      "delta_s": -0.203,
+      "probability": 0.8671
+    },
+    {
+      "text": "봤어.",
+      "native": 18.667,
+      "independent": 18.64,
+      "delta_s": -0.027,
+      "probability": 0.9792
+    },
+    {
+      "text": "선배는",
+      "native": 19.087,
+      "independent": 19.04,
+      "delta_s": -0.047,
+      "probability": 0.9697
+    },
+    {
+      "text": "따뜻한",
+      "native": 19.376,
+      "independent": 19.34,
+      "delta_s": -0.036,
+      "probability": 0.9844
+    },
+    {
+      "text": "물을",
+      "native": 19.698,
+      "independent": 19.68,
+      "delta_s": -0.018,
+      "probability": 0.8425
+    },
+    {
+      "text": "한",
+      "native": 19.858,
+      "independent": 19.88,
+      "delta_s": 0.022,
+      "probability": 0.9835
+    },
+    {
+      "text": "종이컵이",
+      "native": 20.667,
+      "independent": 20.66,
+      "delta_s": -0.007,
+      "probability": 0.9317
+    },
+    {
+      "text": "자꾸",
+      "native": 21.09,
+      "independent": 21.06,
+      "delta_s": -0.03,
+      "probability": 0.8848
+    },
+    {
+      "text": "사진에",
+      "native": 21.351,
+      "independent": 21.22,
+      "delta_s": -0.131,
+      "probability": 0.9797
+    },
+    {
+      "text": "부딪혔어.",
+      "native": 21.644,
+      "independent": 21.6,
+      "delta_s": -0.044,
+      "probability": 0.9642
+    },
+    {
+      "text": "남았는데",
+      "native": 22.949,
+      "independent": 22.86,
+      "delta_s": -0.089,
+      "probability": 0.9835
+    },
+    {
+      "text": "왜",
+      "native": 23.482,
+      "independent": 23.2,
+      "delta_s": -0.282,
+      "probability": 0.8891
+    },
+    {
+      "text": "가만있지?",
+      "native": 23.83,
+      "independent": 23.62,
+      "delta_s": -0.21,
+      "probability": 0.8576
+    },
+    {
+      "text": "나는",
+      "native": 24.266,
+      "independent": 24.28,
+      "delta_s": 0.014,
+      "probability": 0.9683
+    },
+    {
+      "text": "야간",
+      "native": 24.503,
+      "independent": 24.42,
+      "delta_s": -0.083,
+      "probability": 0.9941
+    },
+    {
+      "text": "근무",
+      "native": 24.779,
+      "independent": 24.7,
+      "delta_s": -0.079,
+      "probability": 0.9814
+    },
+    {
+      "text": "일지를",
+      "native": 24.963,
+      "independent": 24.9,
+      "delta_s": -0.063,
+      "probability": 0.9407
+    },
+    {
+      "text": "슬쩍",
+      "native": 25.331,
+      "independent": 25.2,
+      "delta_s": -0.131,
+      "probability": 0.8677
+    },
+    {
+      "text": "어제도,",
+      "native": 26.09,
+      "independent": 26.1,
+      "delta_s": 0.01,
+      "probability": 0.9768
+    },
+    {
+      "text": "똑같은",
+      "native": 27.012,
+      "independent": 26.84,
+      "delta_s": -0.172,
+      "probability": 0.9912
+    },
+    {
+      "text": "칸에",
+      "native": 27.312,
+      "independent": 27.3,
+      "delta_s": -0.012,
+      "probability": 0.8931
+    },
+    {
+      "text": "도장이",
+      "native": 27.703,
+      "independent": 27.58,
+      "delta_s": -0.123,
+      "probability": 0.9723
+    },
+    {
+      "text": "찍혀",
+      "native": 27.914,
+      "independent": 27.86,
+      "delta_s": -0.054,
+      "probability": 0.9963
+    },
+    {
+      "text": "있었어.",
+      "native": 28.064,
+      "independent": 28.08,
+      "delta_s": 0.016,
+      "probability": 0.9046
+    },
+    {
+      "text": "막차",
+      "native": 28.379,
+      "independent": 28.4,
+      "delta_s": 0.021,
+      "probability": 0.8401
+    },
+    {
+      "text": "뒤",
+      "native": 28.699,
+      "independent": 28.64,
+      "delta_s": -0.059,
+      "probability": 0.8587
+    },
+    {
+      "text": "애도",
+      "native": 30.586,
+      "independent": 30.5,
+      "delta_s": -0.086,
+      "probability": 0.8567
+    },
+    {
+      "text": "없이",
+      "native": 30.757,
+      "independent": 30.72,
+      "delta_s": -0.037,
+      "probability": 0.8611
+    },
+    {
+      "text": "누구를",
+      "native": 30.961,
+      "independent": 30.92,
+      "delta_s": -0.041,
+      "probability": 0.9648
+    },
+    {
+      "text": "데려갔다는",
+      "native": 31.234,
+      "independent": 31.2,
+      "delta_s": -0.034,
+      "probability": 0.9495
+    },
+    {
+      "text": "거야?",
+      "native": 31.643,
+      "independent": 31.56,
+      "delta_s": -0.083,
+      "probability": 0.8076
+    },
+    {
+      "text": "나",
+      "native": 33.434,
+      "independent": 33.44,
+      "delta_s": 0.005,
+      "probability": 0.9858
+    },
+    {
+      "text": "있었어.",
+      "native": 33.537,
+      "independent": 33.54,
+      "delta_s": 0.003,
+      "probability": 0.8636
+    },
+    {
+      "text": "선배가",
+      "native": 34.708,
+      "independent": 34.58,
+      "delta_s": -0.128,
+      "probability": 0.9095
+    },
+    {
+      "text": "풀었어.",
+      "native": 35.347,
+      "independent": 35.3,
+      "delta_s": -0.047,
+      "probability": 0.987
+    },
+    {
+      "text": "창구를",
+      "native": 35.759,
+      "independent": 35.72,
+      "delta_s": -0.039,
+      "probability": 0.8153
+    },
+    {
+      "text": "돌아",
+      "native": 36.09,
+      "independent": 36.08,
+      "delta_s": -0.01,
+      "probability": 0.7433
+    },
+    {
+      "text": "할머니",
+      "native": 36.616,
+      "independent": 36.42,
+      "delta_s": -0.196,
+      "probability": 0.9665
+    },
+    {
+      "text": "앞에",
+      "native": 36.906,
+      "independent": 36.86,
+      "delta_s": -0.046,
+      "probability": 0.9421
+    },
+    {
+      "text": "한쪽",
+      "native": 37.203,
+      "independent": 37.08,
+      "delta_s": -0.123,
+      "probability": 0.8934
+    },
+    {
+      "text": "무릎을",
+      "native": 37.434,
+      "independent": 37.4,
+      "delta_s": -0.034,
+      "probability": 0.9804
+    },
+    {
+      "text": "꿇었어.",
+      "native": 37.831,
+      "independent": 37.76,
+      "delta_s": -0.071,
+      "probability": 0.7615
+    },
+    {
+      "text": "그리고",
+      "native": 38.239,
+      "independent": 38.28,
+      "delta_s": 0.041,
+      "probability": 0.9851
+    },
+    {
+      "text": "장갑을",
+      "native": 38.798,
+      "independent": 38.46,
+      "delta_s": -0.338,
+      "probability": 0.9912
+    },
+    {
+      "text": "벗고",
+      "native": 39.288,
+      "independent": 39.14,
+      "delta_s": -0.148,
+      "probability": 0.9878
+    },
+    {
+      "text": "왼손을",
+      "native": 39.393,
+      "independent": 39.38,
+      "delta_s": -0.013,
+      "probability": 0.9887
+    },
+    {
+      "text": "내밀었어.",
+      "native": 39.742,
+      "independent": 39.72,
+      "delta_s": -0.022,
+      "probability": 0.9699
+    },
+    {
+      "text": "이제",
+      "native": 42.265,
+      "independent": 42.06,
+      "delta_s": -0.205,
+      "probability": 0.6612
+    },
+    {
+      "text": "집에",
+      "native": 42.602,
+      "independent": 42.48,
+      "delta_s": -0.122,
+      "probability": 0.9987
+    },
+    {
+      "text": "가자.",
+      "native": 43.008,
+      "independent": 42.86,
+      "delta_s": -0.148,
+      "probability": 0.9716
+    }
+  ],
+  "decoded_words": [
+    {
+      "text": "선배가",
+      "start": 0.0,
+      "end": 0.46,
+      "probability": 0.6325
+    },
+    {
+      "text": "실종",
+      "start": 0.46,
+      "end": 0.88,
+      "probability": 0.978
+    },
+    {
+      "text": "방송을",
+      "start": 0.88,
+      "end": 1.18,
+      "probability": 0.9463
+    },
+    {
+      "text": "껐어.",
+      "start": 1.18,
+      "end": 1.48,
+      "probability": 0.6571
+    },
+    {
+      "text": "내",
+      "start": 1.54,
+      "end": 1.62,
+      "probability": 0.9138
+    },
+    {
+      "text": "첫",
+      "start": 1.62,
+      "end": 1.76,
+      "probability": 0.9972
+    },
+    {
+      "text": "야간",
+      "start": 1.76,
+      "end": 2.04,
+      "probability": 0.9075
+    },
+    {
+      "text": "근무였어.",
+      "start": 2.04,
+      "end": 2.48,
+      "probability": 0.9018
+    },
+    {
+      "text": "막차도",
+      "start": 2.6,
+      "end": 2.88,
+      "probability": 0.8822
+    },
+    {
+      "text": "끊겼지.",
+      "start": 2.88,
+      "end": 3.24,
+      "probability": 0.9862
+    },
+    {
+      "text": "할머니가",
+      "start": 3.32,
+      "end": 3.68,
+      "probability": 0.9954
+    },
+    {
+      "text": "유실물실",
+      "start": 3.68,
+      "end": 4.2,
+      "probability": 0.8491
+    },
+    {
+      "text": "유리를",
+      "start": 4.2,
+      "end": 4.42,
+      "probability": 0.9756
+    },
+    {
+      "text": "3번",
+      "start": 4.42,
+      "end": 4.72,
+      "probability": 0.8228
+    },
+    {
+      "text": "두드렸어.",
+      "start": 4.72,
+      "end": 5.1,
+      "probability": 0.9876
+    },
+    {
+      "text": "창구",
+      "start": 5.2,
+      "end": 5.44,
+      "probability": 0.6373
+    },
+    {
+      "text": "틈으로",
+      "start": 5.44,
+      "end": 5.7,
+      "probability": 0.8873
+    },
+    {
+      "text": "접힌",
+      "start": 5.7,
+      "end": 6.0,
+      "probability": 0.988
+    },
+    {
+      "text": "사진",
+      "start": 6.0,
+      "end": 6.14,
+      "probability": 0.9831
+    },
+    {
+      "text": "한",
+      "start": 6.14,
+      "end": 6.34,
+      "probability": 0.9174
+    },
+    {
+      "text": "장.",
+      "start": 6.34,
+      "end": 6.44,
+      "probability": 0.8782
+    },
+    {
+      "text": "7살짜리",
+      "start": 6.58,
+      "end": 7.06,
+      "probability": 0.8131
+    },
+    {
+      "text": "아들이",
+      "start": 7.06,
+      "end": 7.28,
+      "probability": 0.9856
+    },
+    {
+      "text": "안",
+      "start": 7.28,
+      "end": 7.7,
+      "probability": 0.7422
+    },
+    {
+      "text": "보인데",
+      "start": 7.7,
+      "end": 7.96,
+      "probability": 0.8395
+    },
+    {
+      "text": "노란",
+      "start": 7.96,
+      "end": 8.48,
+      "probability": 0.9201
+    },
+    {
+      "text": "고래",
+      "start": 8.48,
+      "end": 8.66,
+      "probability": 0.9102
+    },
+    {
+      "text": "가방에",
+      "start": 8.66,
+      "end": 9.08,
+      "probability": 0.9622
+    },
+    {
+      "text": "한",
+      "start": 9.08,
+      "end": 9.28,
+      "probability": 0.9836
+    },
+    {
+      "text": "조금만",
+      "start": 9.28,
+      "end": 9.6,
+      "probability": 0.6468
+    },
+    {
+      "text": "자꾸",
+      "start": 9.6,
+      "end": 9.8,
+      "probability": 0.6908
+    },
+    {
+      "text": "풀리는",
+      "start": 9.8,
+      "end": 10.12,
+      "probability": 0.9759
+    },
+    {
+      "text": "운동화.",
+      "start": 10.12,
+      "end": 10.46,
+      "probability": 0.9937
+    },
+    {
+      "text": "왼손에",
+      "start": 10.58,
+      "end": 10.92,
+      "probability": 0.886
+    },
+    {
+      "text": "하얀",
+      "start": 10.92,
+      "end": 11.12,
+      "probability": 0.9525
+    },
+    {
+      "text": "줄이",
+      "start": 11.12,
+      "end": 11.3,
+      "probability": 0.9449
+    },
+    {
+      "text": "있어요.",
+      "start": 11.3,
+      "end": 11.54,
+      "probability": 0.969
+    },
+    {
+      "text": "소품날",
+      "start": 11.76,
+      "end": 12.04,
+      "probability": 0.8826
+    },
+    {
+      "text": "넘어져서",
+      "start": 12.04,
+      "end": 12.58,
+      "probability": 0.9669
+    },
+    {
+      "text": "내가",
+      "start": 12.58,
+      "end": 12.76,
+      "probability": 0.7096
+    },
+    {
+      "text": "마이크를",
+      "start": 12.76,
+      "end": 13.16,
+      "probability": 0.9917
+    },
+    {
+      "text": "다시",
+      "start": 13.16,
+      "end": 13.36,
+      "probability": 0.9909
+    },
+    {
+      "text": "켜려니까",
+      "start": 13.36,
+      "end": 13.74,
+      "probability": 0.8944
+    },
+    {
+      "text": "선배가",
+      "start": 13.74,
+      "end": 14.36,
+      "probability": 0.7121
+    },
+    {
+      "text": "고개를",
+      "start": 14.36,
+      "end": 14.6,
+      "probability": 0.9926
+    },
+    {
+      "text": "저었어.",
+      "start": 14.6,
+      "end": 14.96,
+      "probability": 0.8327
+    },
+    {
+      "text": "뛰어나가기는",
+      "start": 15.12,
+      "end": 15.64,
+      "probability": 0.93
+    },
+    {
+      "text": "커녕.",
+      "start": 15.64,
+      "end": 15.88,
+      "probability": 0.6112
+    },
+    {
+      "text": "의자부터",
+      "start": 16.1,
+      "end": 16.38,
+      "probability": 0.9801
+    },
+    {
+      "text": "꺼내.",
+      "start": 16.38,
+      "end": 16.68,
+      "probability": 0.9803
+    },
+    {
+      "text": "할머니는",
+      "start": 16.8,
+      "end": 17.2,
+      "probability": 0.9945
+    },
+    {
+      "text": "거기",
+      "start": 17.2,
+      "end": 17.38,
+      "probability": 0.9773
+    },
+    {
+      "text": "앉아서",
+      "start": 17.38,
+      "end": 17.8,
+      "probability": 0.924
+    },
+    {
+      "text": "텅",
+      "start": 17.8,
+      "end": 18.12,
+      "probability": 0.8671
+    },
+    {
+      "text": "빙",
+      "start": 18.12,
+      "end": 18.22,
+      "probability": 0.5258
+    },
+    {
+      "text": "계찰구만",
+      "start": 18.22,
+      "end": 18.64,
+      "probability": 0.7799
+    },
+    {
+      "text": "봤어.",
+      "start": 18.64,
+      "end": 18.94,
+      "probability": 0.9792
+    },
+    {
+      "text": "선배는",
+      "start": 19.04,
+      "end": 19.34,
+      "probability": 0.9697
+    },
+    {
+      "text": "따뜻한",
+      "start": 19.34,
+      "end": 19.68,
+      "probability": 0.9844
+    },
+    {
+      "text": "물을",
+      "start": 19.68,
+      "end": 19.88,
+      "probability": 0.8425
+    },
+    {
+      "text": "한",
+      "start": 19.88,
+      "end": 19.98,
+      "probability": 0.9835
+    },
+    {
+      "text": "컴",
+      "start": 19.98,
+      "end": 20.08,
+      "probability": 0.6214
+    },
+    {
+      "text": "밀어줬어.",
+      "start": 20.08,
+      "end": 20.58,
+      "probability": 0.9682
+    },
+    {
+      "text": "종이컵이",
+      "start": 20.66,
+      "end": 21.06,
+      "probability": 0.9317
+    },
+    {
+      "text": "자꾸",
+      "start": 21.06,
+      "end": 21.22,
+      "probability": 0.8848
+    },
+    {
+      "text": "사진에",
+      "start": 21.22,
+      "end": 21.6,
+      "probability": 0.9797
+    },
+    {
+      "text": "부딪혔어.",
+      "start": 21.6,
+      "end": 22.1,
+      "probability": 0.9642
+    },
+    {
+      "text": "차차까지",
+      "start": 22.16,
+      "end": 22.54,
+      "probability": 0.7175
+    },
+    {
+      "text": "4시간이",
+      "start": 22.54,
+      "end": 22.86,
+      "probability": 0.772
+    },
+    {
+      "text": "남았는데",
+      "start": 22.86,
+      "end": 23.2,
+      "probability": 0.9835
+    },
+    {
+      "text": "왜",
+      "start": 23.2,
+      "end": 23.62,
+      "probability": 0.8891
+    },
+    {
+      "text": "가만있지?",
+      "start": 23.62,
+      "end": 24.2,
+      "probability": 0.8576
+    },
+    {
+      "text": "나는",
+      "start": 24.28,
+      "end": 24.42,
+      "probability": 0.9683
+    },
+    {
+      "text": "야간",
+      "start": 24.42,
+      "end": 24.7,
+      "probability": 0.9941
+    },
+    {
+      "text": "근무",
+      "start": 24.7,
+      "end": 24.9,
+      "probability": 0.9814
+    },
+    {
+      "text": "일지를",
+      "start": 24.9,
+      "end": 25.2,
+      "probability": 0.9407
+    },
+    {
+      "text": "슬쩍",
+      "start": 25.2,
+      "end": 25.54,
+      "probability": 0.8677
+    },
+    {
+      "text": "돌려봤어.",
+      "start": 25.54,
+      "end": 26.02,
+      "probability": 0.9297
+    },
+    {
+      "text": "어제도",
+      "start": 26.1,
+      "end": 26.42,
+      "probability": 0.9768
+    },
+    {
+      "text": "그",
+      "start": 26.42,
+      "end": 26.6,
+      "probability": 0.9389
+    },
+    {
+      "text": "제도",
+      "start": 26.6,
+      "end": 26.84,
+      "probability": 0.6563
+    },
+    {
+      "text": "똑같은",
+      "start": 26.84,
+      "end": 27.3,
+      "probability": 0.9912
+    },
+    {
+      "text": "칸에",
+      "start": 27.3,
+      "end": 27.58,
+      "probability": 0.8931
+    },
+    {
+      "text": "도장이",
+      "start": 27.58,
+      "end": 27.86,
+      "probability": 0.9723
+    },
+    {
+      "text": "찍혀",
+      "start": 27.86,
+      "end": 28.08,
+      "probability": 0.9963
+    },
+    {
+      "text": "있었어.",
+      "start": 28.08,
+      "end": 28.34,
+      "probability": 0.9046
+    },
+    {
+      "text": "막차",
+      "start": 28.4,
+      "end": 28.64,
+      "probability": 0.8401
+    },
+    {
+      "text": "뒤",
+      "start": 28.64,
+      "end": 28.8,
+      "probability": 0.8587
+    },
+    {
+      "text": "12시",
+      "start": 28.8,
+      "end": 29.2,
+      "probability": 0.9839
+    },
+    {
+      "text": "10분",
+      "start": 29.2,
+      "end": 29.5,
+      "probability": 0.9851
+    },
+    {
+      "text": "보호자인게",
+      "start": 29.5,
+      "end": 30.18,
+      "probability": 0.7893
+    },
+    {
+      "text": "그런데",
+      "start": 30.18,
+      "end": 30.5,
+      "probability": 0.5399
+    },
+    {
+      "text": "애도",
+      "start": 30.5,
+      "end": 30.72,
+      "probability": 0.8567
+    },
+    {
+      "text": "없이",
+      "start": 30.72,
+      "end": 30.92,
+      "probability": 0.8611
+    },
+    {
+      "text": "누구를",
+      "start": 30.92,
+      "end": 31.2,
+      "probability": 0.9648
+    },
+    {
+      "text": "데려갔다는",
+      "start": 31.2,
+      "end": 31.56,
+      "probability": 0.9495
+    },
+    {
+      "text": "거야.",
+      "start": 31.56,
+      "end": 31.76,
+      "probability": 0.8076
+    },
+    {
+      "text": "사진에는",
+      "start": 31.96,
+      "end": 32.46,
+      "probability": 0.7293
+    },
+    {
+      "text": "손톱",
+      "start": 32.46,
+      "end": 32.8,
+      "probability": 0.9921
+    },
+    {
+      "text": "자국이",
+      "start": 32.8,
+      "end": 33.08,
+      "probability": 0.8593
+    },
+    {
+      "text": "촘촘이",
+      "start": 33.08,
+      "end": 33.44,
+      "probability": 0.9052
+    },
+    {
+      "text": "나",
+      "start": 33.44,
+      "end": 33.54,
+      "probability": 0.9858
+    },
+    {
+      "text": "있었어.",
+      "start": 33.54,
+      "end": 33.88,
+      "probability": 0.8636
+    },
+    {
+      "text": "12시",
+      "start": 33.94,
+      "end": 34.26,
+      "probability": 0.96
+    },
+    {
+      "text": "10분",
+      "start": 34.26,
+      "end": 34.58,
+      "probability": 0.9915
+    },
+    {
+      "text": "선배가",
+      "start": 34.58,
+      "end": 34.98,
+      "probability": 0.9095
+    },
+    {
+      "text": "명차를",
+      "start": 34.98,
+      "end": 35.3,
+      "probability": 0.8562
+    },
+    {
+      "text": "풀었어.",
+      "start": 35.3,
+      "end": 35.62,
+      "probability": 0.987
+    },
+    {
+      "text": "창구를",
+      "start": 35.72,
+      "end": 36.08,
+      "probability": 0.8153
+    },
+    {
+      "text": "돌아",
+      "start": 36.08,
+      "end": 36.18,
+      "probability": 0.7433
+    },
+    {
+      "text": "나가",
+      "start": 36.18,
+      "end": 36.42,
+      "probability": 0.5908
+    },
+    {
+      "text": "할머니",
+      "start": 36.42,
+      "end": 36.86,
+      "probability": 0.9665
+    },
+    {
+      "text": "앞에",
+      "start": 36.86,
+      "end": 37.08,
+      "probability": 0.9421
+    },
+    {
+      "text": "한쪽",
+      "start": 37.08,
+      "end": 37.4,
+      "probability": 0.8934
+    },
+    {
+      "text": "무릎을",
+      "start": 37.4,
+      "end": 37.76,
+      "probability": 0.9804
+    },
+    {
+      "text": "꿇었어.",
+      "start": 37.76,
+      "end": 38.14,
+      "probability": 0.7615
+    },
+    {
+      "text": "그리고",
+      "start": 38.28,
+      "end": 38.46,
+      "probability": 0.9851
+    },
+    {
+      "text": "장갑을",
+      "start": 38.46,
+      "end": 39.14,
+      "probability": 0.9912
+    },
+    {
+      "text": "벗고",
+      "start": 39.14,
+      "end": 39.38,
+      "probability": 0.9878
+    },
+    {
+      "text": "왼손을",
+      "start": 39.38,
+      "end": 39.72,
+      "probability": 0.9887
+    },
+    {
+      "text": "내밀었어.",
+      "start": 39.72,
+      "end": 40.12,
+      "probability": 0.9699
+    },
+    {
+      "text": "엄마",
+      "start": 40.54,
+      "end": 40.96,
+      "probability": 0.5963
+    },
+    {
+      "text": "나왔어",
+      "start": 40.96,
+      "end": 42.06,
+      "probability": 0.7824
+    },
+    {
+      "text": "이제",
+      "start": 42.06,
+      "end": 42.48,
+      "probability": 0.6612
+    },
+    {
+      "text": "집에",
+      "start": 42.48,
+      "end": 42.86,
+      "probability": 0.9987
+    },
+    {
+      "text": "가자",
+      "start": 42.86,
+      "end": 43.26,
+      "probability": 0.9716
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+work_a/
+work_b/
+*.p7m
+*.key
+*.pem
+__pycache__/

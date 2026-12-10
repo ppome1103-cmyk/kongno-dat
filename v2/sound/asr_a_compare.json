@@ -1,0 +1,119 @@
+{
+  "method": "faster-whisper-base (Systran), SHA256 d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9. Korean, beam=5, no prompt, no VAD, CPU INT8. Actual pre-AAC mixes decoded at 16 kHz mono independently. Reference and transcripts normalized for punctuation, whitespace and a fixed list of alternative Korean numeral renderings. Adjacent acoustic words such as 나왔어 vs 나 왔어 indistinguishable after this normalization. This is a machine regression check, not a listening panel or an intelligibility guarantee.",
+  "normalizations": {
+    "7살": "일곱살",
+    "7세": "일곱살",
+    "12시": "열두시",
+    "10분": "십분",
+    "4시간": "네시간",
+    "3번": "세번",
+    "1장": "한장",
+    "1쪽": "한쪽",
+    "1컵": "한컵"
+  },
+  "master_round0": {
+    "ref_chars": 336,
+    "decoded_chars": 336,
+    "dist": 26,
+    "cer": 0.0774,
+    "text": "선배가 실종 방송을 꺼서. 내 첫 야간금 모였어. 막차도 끊겼지. 할머니가 유실몬실 유리를 세 번 두드렸어. 창구팀으로 접힌 사진 한 장. 7살짜리 아들이 안 보인데 노란 고래 가방에 한 조금만 자꾸 풀리는 운동화. 왼손에 하얀 줄이 있어요. 소풍날 넘어져서. 내가 마이크를 다시 켜라니까 선배가 고개를 저었어. 뛰어나가기 는 거뇨. 의자부터 꺼내. 할머니는 거기 앉아서 통 빈 개철구만 봤어. 선배는 따뜻한 물을 한 컴 밀어줬어. 종이 컵이 작고 사진에 부딪혔어. 서차까지 4시간이나 남았는데 왜 가만있지? 나는 야간 근무 일지를 슬쩍 돌려갔어 어제도 그제도 똑같은 칸에 도장이 찍혀있었어 막 차 뒤 12시 10분 보호자인계 그런데에도 없이 누구를 데려갔다는 거야 사진은 손톱자국이 총촘이 나있었어 12시 10분 선배가 명탈을 풀었어 창고를 돌아 나가 할머니 앞에 한쪽 무릎을 끌었어 그리고 장갑을 벗고 왼손을 내밀었어 엄마 나왔어 이제 집에 가자"
+  },
+  "master_round1": {
+    "ref_chars": 336,
+    "decoded_chars": 336,
+    "dist": 21,
+    "cer": 0.0625,
+    "text": "선배가 실종 방송을 껐어. 내 첫 야간금 모였어. 막차도 끊겼지. 할머니가 유실물실 유리를 세 번 두드렸어. 상구팀으로 접힌 사진 한 장. 7살짜리 아들이 안 보인데 노란 고래 가방에 한 조금만 자꾸 풀리는 운동화. 왼손이 하얀 줄이 있어요. 소품날 넘어져서 내가 마이크를 다시 켜라니까 선배가 고개를 저었어. 뛰어 나가기는 거냐, 의자부터 꺼내. 할머니는 거기 앉아서 통빈 개찰구만 봤어. 선배는 따뜻한 물을 한 컴 밀어줬어. 종이 컵이 자꾸 사진에 부딪혔어. 첫 차까지 4시간이나 남았는데 왜 가만있지? 나는 야간 근무 일지를 슬쩍 돌려봤어 어제도 그제도 똑같은 간에 도장이 찍혀있었어 막 차 뒤 12시 10분 보호자인계 그런데에도 없이 누구를 데려갔다는 거야 사진은 손톱 자국이 총총이 나있었어 12시 10분, 선배가 명찰을 풀었어 창구를 돌아 나가 할머니 앞에 한쪽 무릎을 끌었어 그리고 장갑을 벗고 왼손을 내밀었어 엄마 나왔어 이제 집에 가자"
+  },
+  "dialogue_only_round1": {
+    "ref_chars": 336,
+    "decoded_chars": 284,
+    "dist": 70,
+    "cer": 0.2083,
+    "text": "선배가 실종 방송을 껐어. 내 첫 야간금 모였어. 막차도 끊겼지. 할머니가 유실물실 유리를 세 번 두드렸어. 창구툼으로 접힌 사진 한 장. 7살짜리 아들이 안 보인데 노란 고래 가방에 한 조금만 자꾸 풀리는 운동화. 맨손에 하얀 줄이 있어요. 소풍날 넘어져서 내가 마이크를 다시 켜라니까 선배가 고개를 저었어. 뛰어나가기 는 거냐. 의자부터 꺼내. 할머니는 거기 앉아서 통 빈 게철구만 봤어. 선배는 따뜻한 물을 한 컴 밀어줬어. 종이 컵이 자꾸 사진에 부딪혔어. 첫 차까지 4시간이나 남았는데 그런데에도 없이 누구를 데려갔다는 거야. 사진은 손톱자국이 촘촘이 나 있었어. 12시 10분, 선배가 명찰을 풀었어. 창구를 돌아 나가, 할머니 앞에 한쪽 무릎을 끌었어. 그리고 장갑을 벗고 왼손을 내밀었어. 엄마, 나왔어. 이제 집에 가자."
+  },
+  "limitations": [
+    "Whisper is not ground truth. Separate model transcription of dialogue stem omitted contiguous words; stem errors must not be used as evidence of mixing improvement or impairment.",
+    "Isolated phrase onset estimates sometimes began exactly 400 ms before the actual clip (at the edge of digital silence); other discrepancies >250ms have not been adjudicated by a listener. Native Typecast timestamps remain authoritative for mux.",
+    "Observed residual substitutions include 야간 근무 and 창구 틈. No human listening claim."
+  ],
+  "isolated_phrase_spotcheck": [
+    {
+      "line": 4,
+      "target": {
+        "text": "안",
+        "start": 7.5835,
+        "end": 7.7036,
+        "line": 4
+      },
+      "actual_clip_starts": 6.54505,
+      "delta": -0.2785
+    },
+    {
+      "line": 5,
+      "target": {
+        "text": "노란",
+        "start": 8.26,
+        "end": 8.5353,
+        "line": 5
+      },
+      "actual_clip_starts": 8.22746,
+      "delta": -0.4325
+    },
+    {
+      "line": 7,
+      "target": {
+        "text": "선배가",
+        "start": 14.0763,
+        "end": 14.3866,
+        "line": 7
+      },
+      "actual_clip_starts": 12.61958,
+      "delta": -0.3167
+    },
+    {
+      "line": 12,
+      "target": {
+        "text": "왜",
+        "start": 23.4824,
+        "end": 23.8298,
+        "line": 12
+      },
+      "actual_clip_starts": 22.14393,
+      "delta": -0.2585
+    },
+    {
+      "line": 16,
+      "target": {
+        "text": "그런데",
+        "start": 30.2797,
+        "end": 30.5864,
+        "line": 16
+      },
+      "actual_clip_starts": 30.25765,
+      "delta": -0.422
+    },
+    {
+      "line": 20,
+      "target": {
+        "text": "장갑을",
+        "start": 38.7985,
+        "end": 39.2262,
+        "line": 20
+      },
+      "actual_clip_starts": 38.22597,
+      "delta": -0.2525
+    },
+    {
+      "line": 21,
+      "target": {
+        "text": "엄마,",
+        "start": 40.6176,
+        "end": 41.0685,
+        "line": 21
+      },
+      "actual_clip_starts": 40.6,
+      "delta": -0.4176
+    }
+  ]
+}

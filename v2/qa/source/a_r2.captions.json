@@ -1,0 +1,1744 @@
+[
+  {
+    "text": "선배가",
+    "source_start": 0.038,
+    "source_end": 0.4731,
+    "actual_start": 0.0667,
+    "actual_end": 0.5333,
+    "max_bbox": [
+      427,
+      1202,
+      594,
+      1267
+    ]
+  },
+  {
+    "text": "실종",
+    "source_start": 0.6797,
+    "source_end": 0.8936,
+    "actual_start": 0.7,
+    "actual_end": 0.9,
+    "max_bbox": [
+      295,
+      1202,
+      723,
+      1267
+    ]
+  },
+  {
+    "text": "방송을",
+    "source_start": 0.8936,
+    "source_end": 1.1992,
+    "actual_start": 0.9,
+    "actual_end": 1.2,
+    "max_bbox": [
+      297,
+      1202,
+      725,
+      1267
+    ]
+  },
+  {
+    "text": "껐어.",
+    "source_start": 1.1992,
+    "source_end": 1.4534,
+    "actual_start": 1.2,
+    "actual_end": 1.5,
+    "max_bbox": [
+      294,
+      1202,
+      723,
+      1267
+    ]
+  },
+  {
+    "text": "내",
+    "source_start": 1.5027,
+    "source_end": 1.6747,
+    "actual_start": 1.5,
+    "actual_end": 1.7,
+    "max_bbox": [
+      284,
+      1304,
+      738,
+      1364
+    ]
+  },
+  {
+    "text": "첫",
+    "source_start": 1.6747,
+    "source_end": 1.8181,
+    "actual_start": 1.7,
+    "actual_end": 1.8333,
+    "max_bbox": [
+      285,
+      1304,
+      737,
+      1364
+    ]
+  },
+  {
+    "text": "야간",
+    "source_start": 1.8181,
+    "source_end": 2.0761,
+    "actual_start": 1.8333,
+    "actual_end": 2.1,
+    "max_bbox": [
+      284,
+      1304,
+      738,
+      1364
+    ]
+  },
+  {
+    "text": "근무였어.",
+    "source_start": 2.0761,
+    "source_end": 2.474,
+    "actual_start": 2.1,
+    "actual_end": 2.5333,
+    "max_bbox": [
+      285,
+      1304,
+      737,
+      1364
+    ]
+  },
+  {
+    "text": "막차도",
+    "source_start": 2.5921,
+    "source_end": 2.8788,
+    "actual_start": 2.6,
+    "actual_end": 2.9,
+    "max_bbox": [
+      347,
+      1304,
+      674,
+      1364
+    ]
+  },
+  {
+    "text": "끊겼지.",
+    "source_start": 2.8788,
+    "source_end": 3.256,
+    "actual_start": 2.9,
+    "actual_end": 3.3,
+    "max_bbox": [
+      347,
+      1304,
+      674,
+      1364
+    ]
+  },
+  {
+    "text": "할머니가",
+    "source_start": 3.3019,
+    "source_end": 3.7797,
+    "actual_start": 3.3,
+    "actual_end": 3.8,
+    "max_bbox": [
+      305,
+      1304,
+      714,
+      1364
+    ]
+  },
+  {
+    "text": "유실물실",
+    "source_start": 3.7797,
+    "source_end": 4.2574,
+    "actual_start": 3.8,
+    "actual_end": 4.2667,
+    "max_bbox": [
+      306,
+      1304,
+      713,
+      1364
+    ]
+  },
+  {
+    "text": "유리를",
+    "source_start": 4.2574,
+    "source_end": 4.5261,
+    "actual_start": 4.2667,
+    "actual_end": 4.5333,
+    "max_bbox": [
+      258,
+      1304,
+      763,
+      1365
+    ]
+  },
+  {
+    "text": "세",
+    "source_start": 4.5261,
+    "source_end": 4.6455,
+    "actual_start": 4.5333,
+    "actual_end": 4.6667,
+    "max_bbox": [
+      258,
+      1304,
+      763,
+      1365
+    ]
+  },
+  {
+    "text": "번",
+    "source_start": 4.6455,
+    "source_end": 4.7649,
+    "actual_start": 4.6667,
+    "actual_end": 4.7667,
+    "max_bbox": [
+      258,
+      1304,
+      762,
+      1364
+    ]
+  },
+  {
+    "text": "두드렸어.",
+    "source_start": 4.7649,
+    "source_end": 5.1381,
+    "actual_start": 4.7667,
+    "actual_end": 5.2,
+    "max_bbox": [
+      258,
+      1304,
+      763,
+      1365
+    ]
+  },
+  {
+    "text": "창구",
+    "source_start": 5.2087,
+    "source_end": 5.4519,
+    "actual_start": 5.2333,
+    "actual_end": 5.4667,
+    "max_bbox": [
+      267,
+      1304,
+      752,
+      1364
+    ]
+  },
+  {
+    "text": "틈으로",
+    "source_start": 5.4519,
+    "source_end": 5.7863,
+    "actual_start": 5.4667,
+    "actual_end": 5.8,
+    "max_bbox": [
+      267,
+      1304,
+      753,
+      1364
+    ]
+  },
+  {
+    "text": "접힌",
+    "source_start": 5.7863,
+    "source_end": 6.0296,
+    "actual_start": 5.8,
+    "actual_end": 6.0333,
+    "max_bbox": [
+      266,
+      1304,
+      753,
+      1364
+    ]
+  },
+  {
+    "text": "사진",
+    "source_start": 6.0296,
+    "source_end": 6.212,
+    "actual_start": 6.0333,
+    "actual_end": 6.2333,
+    "max_bbox": [
+      266,
+      1304,
+      753,
+      1364
+    ]
+  },
+  {
+    "text": "한",
+    "source_start": 6.212,
+    "source_end": 6.3336,
+    "actual_start": 6.2333,
+    "actual_end": 6.3333,
+    "max_bbox": [
+      443,
+      1304,
+      577,
+      1364
+    ]
+  },
+  {
+    "text": "장.",
+    "source_start": 6.3336,
+    "source_end": 6.5191,
+    "actual_start": 6.3333,
+    "actual_end": 6.5667,
+    "max_bbox": [
+      443,
+      1304,
+      577,
+      1364
+    ]
+  },
+  {
+    "text": "일곱",
+    "source_start": 6.5597,
+    "source_end": 6.7999,
+    "actual_start": 6.5667,
+    "actual_end": 6.8,
+    "max_bbox": [
+      267,
+      1304,
+      756,
+      1364
+    ]
+  },
+  {
+    "text": "살짜리",
+    "source_start": 6.7999,
+    "source_end": 7.0701,
+    "actual_start": 6.8,
+    "actual_end": 7.1,
+    "max_bbox": [
+      267,
+      1304,
+      756,
+      1364
+    ]
+  },
+  {
+    "text": "아들이",
+    "source_start": 7.0701,
+    "source_end": 7.5277,
+    "actual_start": 7.1,
+    "actual_end": 7.5667,
+    "max_bbox": [
+      268,
+      1304,
+      755,
+      1364
+    ]
+  },
+  {
+    "text": "안",
+    "source_start": 7.5835,
+    "source_end": 7.7036,
+    "actual_start": 7.6,
+    "actual_end": 7.7,
+    "max_bbox": [
+      268,
+      1304,
+      755,
+      1364
+    ]
+  },
+  {
+    "text": "보인대.",
+    "source_start": 7.7036,
+    "source_end": 8.2015,
+    "actual_start": 7.7,
+    "actual_end": 8.2667,
+    "max_bbox": [
+      426,
+      1304,
+      594,
+      1364
+    ]
+  },
+  {
+    "text": "노란",
+    "source_start": 8.26,
+    "source_end": 8.5353,
+    "actual_start": 8.2667,
+    "actual_end": 8.5667,
+    "max_bbox": [
+      258,
+      1304,
+      764,
+      1371
+    ]
+  },
+  {
+    "text": "고래",
+    "source_start": 8.5353,
+    "source_end": 8.7189,
+    "actual_start": 8.5667,
+    "actual_end": 8.7333,
+    "max_bbox": [
+      259,
+      1304,
+      763,
+      1371
+    ]
+  },
+  {
+    "text": "가방에,",
+    "source_start": 8.7189,
+    "source_end": 9.0835,
+    "actual_start": 8.7333,
+    "actual_end": 9.1333,
+    "max_bbox": [
+      258,
+      1304,
+      764,
+      1371
+    ]
+  },
+  {
+    "text": "한쪽",
+    "source_start": 9.1521,
+    "source_end": 9.3509,
+    "actual_start": 9.1667,
+    "actual_end": 9.4,
+    "max_bbox": [
+      258,
+      1304,
+      764,
+      1371
+    ]
+  },
+  {
+    "text": "끈만",
+    "source_start": 9.4195,
+    "source_end": 9.6336,
+    "actual_start": 9.4333,
+    "actual_end": 9.6333,
+    "max_bbox": [
+      323,
+      1304,
+      699,
+      1364
+    ]
+  },
+  {
+    "text": "자꾸",
+    "source_start": 9.6336,
+    "source_end": 9.8783,
+    "actual_start": 9.6333,
+    "actual_end": 9.9,
+    "max_bbox": [
+      322,
+      1304,
+      700,
+      1364
+    ]
+  },
+  {
+    "text": "풀리는",
+    "source_start": 9.8783,
+    "source_end": 10.1231,
+    "actual_start": 9.9,
+    "actual_end": 10.1333,
+    "max_bbox": [
+      323,
+      1304,
+      699,
+      1364
+    ]
+  },
+  {
+    "text": "운동화.",
+    "source_start": 10.1231,
+    "source_end": 10.4932,
+    "actual_start": 10.1333,
+    "actual_end": 10.5333,
+    "max_bbox": [
+      426,
+      1304,
+      594,
+      1364
+    ]
+  },
+  {
+    "text": "왼손에",
+    "source_start": 10.5652,
+    "source_end": 10.9402,
+    "actual_start": 10.6,
+    "actual_end": 10.9667,
+    "max_bbox": [
+      242,
+      1350,
+      778,
+      1408
+    ]
+  },
+  {
+    "text": "하얀",
+    "source_start": 10.9402,
+    "source_end": 11.1788,
+    "actual_start": 10.9667,
+    "actual_end": 11.2,
+    "max_bbox": [
+      242,
+      1350,
+      778,
+      1408
+    ]
+  },
+  {
+    "text": "줄이",
+    "source_start": 11.1788,
+    "source_end": 11.2811,
+    "actual_start": 11.2,
+    "actual_end": 11.3,
+    "max_bbox": [
+      242,
+      1350,
+      779,
+      1408
+    ]
+  },
+  {
+    "text": "있어요.",
+    "source_start": 11.2811,
+    "source_end": 11.4495,
+    "actual_start": 11.3,
+    "actual_end": 11.5,
+    "max_bbox": [
+      242,
+      1350,
+      779,
+      1408
+    ]
+  },
+  {
+    "text": "소풍날",
+    "source_start": 11.7243,
+    "source_end": 12.0993,
+    "actual_start": 11.7333,
+    "actual_end": 12.1,
+    "max_bbox": [
+      304,
+      1347,
+      716,
+      1412
+    ]
+  },
+  {
+    "text": "넘어져서.",
+    "source_start": 12.0993,
+    "source_end": 12.5936,
+    "actual_start": 12.1,
+    "actual_end": 12.6333,
+    "max_bbox": [
+      304,
+      1347,
+      716,
+      1412
+    ]
+  },
+  {
+    "text": "내가",
+    "source_start": 12.6488,
+    "source_end": 12.835,
+    "actual_start": 12.6667,
+    "actual_end": 12.8667,
+    "max_bbox": [
+      342,
+      1347,
+      681,
+      1412
+    ]
+  },
+  {
+    "text": "마이크를",
+    "source_start": 12.835,
+    "source_end": 13.2074,
+    "actual_start": 12.8667,
+    "actual_end": 13.2333,
+    "max_bbox": [
+      343,
+      1347,
+      681,
+      1412
+    ]
+  },
+  {
+    "text": "다시",
+    "source_start": 13.2074,
+    "source_end": 13.4246,
+    "actual_start": 13.2333,
+    "actual_end": 13.4333,
+    "max_bbox": [
+      356,
+      1304,
+      668,
+      1364
+    ]
+  },
+  {
+    "text": "켜려니까",
+    "source_start": 13.4246,
+    "source_end": 13.8665,
+    "actual_start": 13.4333,
+    "actual_end": 13.9,
+    "max_bbox": [
+      356,
+      1304,
+      668,
+      1364
+    ]
+  },
+  {
+    "text": "선배가",
+    "source_start": 14.0763,
+    "source_end": 14.3866,
+    "actual_start": 14.1,
+    "actual_end": 14.4,
+    "max_bbox": [
+      266,
+      1304,
+      754,
+      1364
+    ]
+  },
+  {
+    "text": "고개를",
+    "source_start": 14.3866,
+    "source_end": 14.6659,
+    "actual_start": 14.4,
+    "actual_end": 14.7,
+    "max_bbox": [
+      265,
+      1304,
+      755,
+      1364
+    ]
+  },
+  {
+    "text": "저었어.",
+    "source_start": 14.6659,
+    "source_end": 15.0793,
+    "actual_start": 14.7,
+    "actual_end": 15.1333,
+    "max_bbox": [
+      266,
+      1304,
+      754,
+      1364
+    ]
+  },
+  {
+    "text": "뛰어나가기는커녕",
+    "source_start": 15.1171,
+    "source_end": 16.0115,
+    "actual_start": 15.1333,
+    "actual_end": 16.0667,
+    "max_bbox": [
+      313,
+      1304,
+      705,
+      1364
+    ]
+  },
+  {
+    "text": "의자부터",
+    "source_start": 16.0687,
+    "source_end": 16.4729,
+    "actual_start": 16.1,
+    "actual_end": 16.5,
+    "max_bbox": [
+      347,
+      1304,
+      674,
+      1364
+    ]
+  },
+  {
+    "text": "꺼내.",
+    "source_start": 16.4729,
+    "source_end": 16.7491,
+    "actual_start": 16.5,
+    "actual_end": 16.8,
+    "max_bbox": [
+      347,
+      1304,
+      674,
+      1364
+    ]
+  },
+  {
+    "text": "할머니는",
+    "source_start": 16.7909,
+    "source_end": 17.2434,
+    "actual_start": 16.8,
+    "actual_end": 17.2667,
+    "max_bbox": [
+      242,
+      1304,
+      776,
+      1364
+    ]
+  },
+  {
+    "text": "거기",
+    "source_start": 17.2434,
+    "source_end": 17.4545,
+    "actual_start": 17.2667,
+    "actual_end": 17.4667,
+    "max_bbox": [
+      243,
+      1304,
+      776,
+      1364
+    ]
+  },
+  {
+    "text": "앉아서",
+    "source_start": 17.4545,
+    "source_end": 18.0035,
+    "actual_start": 17.4667,
+    "actual_end": 18.0,
+    "max_bbox": [
+      243,
+      1304,
+      776,
+      1364
+    ]
+  },
+  {
+    "text": "텅",
+    "source_start": 18.0035,
+    "source_end": 18.1543,
+    "actual_start": 18.0,
+    "actual_end": 18.1667,
+    "max_bbox": [
+      242,
+      1304,
+      777,
+      1364
+    ]
+  },
+  {
+    "text": "빈",
+    "source_start": 18.1543,
+    "source_end": 18.275,
+    "actual_start": 18.1667,
+    "actual_end": 18.3,
+    "max_bbox": [
+      317,
+      1304,
+      706,
+      1364
+    ]
+  },
+  {
+    "text": "개찰구만",
+    "source_start": 18.275,
+    "source_end": 18.6671,
+    "actual_start": 18.3,
+    "actual_end": 18.7,
+    "max_bbox": [
+      317,
+      1304,
+      705,
+      1364
+    ]
+  },
+  {
+    "text": "봤어.",
+    "source_start": 18.6671,
+    "source_end": 19.0152,
+    "actual_start": 18.7,
+    "actual_end": 19.0667,
+    "max_bbox": [
+      317,
+      1304,
+      705,
+      1364
+    ]
+  },
+  {
+    "text": "선배는",
+    "source_start": 19.0867,
+    "source_end": 19.3761,
+    "actual_start": 19.1,
+    "actual_end": 19.4,
+    "max_bbox": [
+      266,
+      1304,
+      756,
+      1364
+    ]
+  },
+  {
+    "text": "따뜻한",
+    "source_start": 19.3761,
+    "source_end": 19.6976,
+    "actual_start": 19.4,
+    "actual_end": 19.7,
+    "max_bbox": [
+      267,
+      1304,
+      756,
+      1364
+    ]
+  },
+  {
+    "text": "물을",
+    "source_start": 19.6976,
+    "source_end": 19.8583,
+    "actual_start": 19.7,
+    "actual_end": 19.8667,
+    "max_bbox": [
+      266,
+      1304,
+      757,
+      1364
+    ]
+  },
+  {
+    "text": "한",
+    "source_start": 19.8583,
+    "source_end": 20.0191,
+    "actual_start": 19.8667,
+    "actual_end": 20.0333,
+    "max_bbox": [
+      266,
+      1304,
+      756,
+      1364
+    ]
+  },
+  {
+    "text": "컵",
+    "source_start": 20.0191,
+    "source_end": 20.1155,
+    "actual_start": 20.0333,
+    "actual_end": 20.1333,
+    "max_bbox": [
+      363,
+      1304,
+      658,
+      1364
+    ]
+  },
+  {
+    "text": "밀어",
+    "source_start": 20.1155,
+    "source_end": 20.3406,
+    "actual_start": 20.1333,
+    "actual_end": 20.3667,
+    "max_bbox": [
+      363,
+      1304,
+      658,
+      1364
+    ]
+  },
+  {
+    "text": "줬어.",
+    "source_start": 20.3406,
+    "source_end": 20.6151,
+    "actual_start": 20.3667,
+    "actual_end": 20.6667,
+    "max_bbox": [
+      364,
+      1304,
+      657,
+      1364
+    ]
+  },
+  {
+    "text": "종이컵이",
+    "source_start": 20.667,
+    "source_end": 21.0903,
+    "actual_start": 20.7,
+    "actual_end": 21.1,
+    "max_bbox": [
+      275,
+      1304,
+      745,
+      1364
+    ]
+  },
+  {
+    "text": "자꾸",
+    "source_start": 21.0903,
+    "source_end": 21.3508,
+    "actual_start": 21.1,
+    "actual_end": 21.3667,
+    "max_bbox": [
+      274,
+      1304,
+      746,
+      1364
+    ]
+  },
+  {
+    "text": "사진에",
+    "source_start": 21.3508,
+    "source_end": 21.6438,
+    "actual_start": 21.3667,
+    "actual_end": 21.6667,
+    "max_bbox": [
+      274,
+      1304,
+      745,
+      1364
+    ]
+  },
+  {
+    "text": "부딪혔어.",
+    "source_start": 21.6438,
+    "source_end": 22.1179,
+    "actual_start": 21.6667,
+    "actual_end": 22.1667,
+    "max_bbox": [
+      402,
+      1304,
+      618,
+      1364
+    ]
+  },
+  {
+    "text": "첫차까지",
+    "source_start": 22.1906,
+    "source_end": 22.5696,
+    "actual_start": 22.2,
+    "actual_end": 22.6,
+    "max_bbox": [
+      274,
+      1344,
+      749,
+      1404
+    ]
+  },
+  {
+    "text": "네",
+    "source_start": 22.5696,
+    "source_end": 22.6644,
+    "actual_start": 22.6,
+    "actual_end": 22.6667,
+    "max_bbox": [
+      275,
+      1344,
+      748,
+      1404
+    ]
+  },
+  {
+    "text": "시간이나",
+    "source_start": 22.6644,
+    "source_end": 22.9486,
+    "actual_start": 22.6667,
+    "actual_end": 22.9667,
+    "max_bbox": [
+      273,
+      1344,
+      749,
+      1404
+    ]
+  },
+  {
+    "text": "남았는데",
+    "source_start": 22.9486,
+    "source_end": 23.4824,
+    "actual_start": 22.9667,
+    "actual_end": 23.5,
+    "max_bbox": [
+      263,
+      1344,
+      761,
+      1404
+    ]
+  },
+  {
+    "text": "왜",
+    "source_start": 23.4824,
+    "source_end": 23.8298,
+    "actual_start": 23.5,
+    "actual_end": 23.8333,
+    "max_bbox": [
+      263,
+      1344,
+      760,
+      1404
+    ]
+  },
+  {
+    "text": "가만있지?",
+    "source_start": 23.8298,
+    "source_end": 24.2113,
+    "actual_start": 23.8333,
+    "actual_end": 24.2667,
+    "max_bbox": [
+      262,
+      1344,
+      761,
+      1404
+    ]
+  },
+  {
+    "text": "나는",
+    "source_start": 24.2656,
+    "source_end": 24.5031,
+    "actual_start": 24.3,
+    "actual_end": 24.5,
+    "max_bbox": [
+      269,
+      1304,
+      754,
+      1364
+    ]
+  },
+  {
+    "text": "야간",
+    "source_start": 24.5031,
+    "source_end": 24.7792,
+    "actual_start": 24.5,
+    "actual_end": 24.8,
+    "max_bbox": [
+      268,
+      1304,
+      756,
+      1364
+    ]
+  },
+  {
+    "text": "근무",
+    "source_start": 24.7792,
+    "source_end": 24.9633,
+    "actual_start": 24.8,
+    "actual_end": 24.9667,
+    "max_bbox": [
+      269,
+      1304,
+      755,
+      1364
+    ]
+  },
+  {
+    "text": "일지를",
+    "source_start": 24.9633,
+    "source_end": 25.3315,
+    "actual_start": 24.9667,
+    "actual_end": 25.3333,
+    "max_bbox": [
+      268,
+      1304,
+      756,
+      1364
+    ]
+  },
+  {
+    "text": "슬쩍",
+    "source_start": 25.3315,
+    "source_end": 25.5463,
+    "actual_start": 25.3333,
+    "actual_end": 25.5667,
+    "max_bbox": [
+      338,
+      1304,
+      682,
+      1364
+    ]
+  },
+  {
+    "text": "돌려",
+    "source_start": 25.5463,
+    "source_end": 25.7917,
+    "actual_start": 25.5667,
+    "actual_end": 25.8,
+    "max_bbox": [
+      338,
+      1304,
+      682,
+      1364
+    ]
+  },
+  {
+    "text": "봤어.",
+    "source_start": 25.7917,
+    "source_end": 26.0587,
+    "actual_start": 25.8,
+    "actual_end": 26.1,
+    "max_bbox": [
+      338,
+      1304,
+      682,
+      1364
+    ]
+  },
+  {
+    "text": "어제도,",
+    "source_start": 26.0897,
+    "source_end": 26.4427,
+    "actual_start": 26.1,
+    "actual_end": 26.5,
+    "max_bbox": [
+      427,
+      1304,
+      595,
+      1371
+    ]
+  },
+  {
+    "text": "그제도",
+    "source_start": 26.5065,
+    "source_end": 26.8902,
+    "actual_start": 26.5333,
+    "actual_end": 26.9333,
+    "max_bbox": [
+      299,
+      1304,
+      721,
+      1364
+    ]
+  },
+  {
+    "text": "똑같은",
+    "source_start": 27.0116,
+    "source_end": 27.3124,
+    "actual_start": 27.0333,
+    "actual_end": 27.3333,
+    "max_bbox": [
+      299,
+      1304,
+      721,
+      1364
+    ]
+  },
+  {
+    "text": "칸에",
+    "source_start": 27.3124,
+    "source_end": 27.7033,
+    "actual_start": 27.3333,
+    "actual_end": 27.7,
+    "max_bbox": [
+      299,
+      1304,
+      721,
+      1364
+    ]
+  },
+  {
+    "text": "도장이",
+    "source_start": 27.7033,
+    "source_end": 27.9138,
+    "actual_start": 27.7,
+    "actual_end": 27.9333,
+    "max_bbox": [
+      289,
+      1304,
+      731,
+      1364
+    ]
+  },
+  {
+    "text": "찍혀",
+    "source_start": 27.9138,
+    "source_end": 28.0641,
+    "actual_start": 27.9333,
+    "actual_end": 28.0667,
+    "max_bbox": [
+      290,
+      1304,
+      730,
+      1364
+    ]
+  },
+  {
+    "text": "있었어.",
+    "source_start": 28.0641,
+    "source_end": 28.348,
+    "actual_start": 28.0667,
+    "actual_end": 28.4,
+    "max_bbox": [
+      289,
+      1304,
+      731,
+      1364
+    ]
+  },
+  {
+    "text": "막차",
+    "source_start": 28.379,
+    "source_end": 28.6986,
+    "actual_start": 28.4,
+    "actual_end": 28.7,
+    "max_bbox": [
+      341,
+      1304,
+      678,
+      1364
+    ]
+  },
+  {
+    "text": "뒤",
+    "source_start": 28.6986,
+    "source_end": 28.864,
+    "actual_start": 28.7,
+    "actual_end": 28.8667,
+    "max_bbox": [
+      341,
+      1304,
+      679,
+      1364
+    ]
+  },
+  {
+    "text": "열두",
+    "source_start": 28.864,
+    "source_end": 29.1287,
+    "actual_start": 28.8667,
+    "actual_end": 29.1333,
+    "max_bbox": [
+      341,
+      1304,
+      679,
+      1364
+    ]
+  },
+  {
+    "text": "시",
+    "source_start": 29.1287,
+    "source_end": 29.2279,
+    "actual_start": 29.1333,
+    "actual_end": 29.2333,
+    "max_bbox": [
+      341,
+      1304,
+      679,
+      1364
+    ]
+  },
+  {
+    "text": "십",
+    "source_start": 29.2279,
+    "source_end": 29.2775,
+    "actual_start": 29.2333,
+    "actual_end": 29.3333,
+    "max_bbox": [
+      443,
+      1304,
+      577,
+      1364
+    ]
+  },
+  {
+    "text": "분.",
+    "source_start": 29.3602,
+    "source_end": 29.4774,
+    "actual_start": 29.3667,
+    "actual_end": 29.5333,
+    "max_bbox": [
+      443,
+      1304,
+      577,
+      1364
+    ]
+  },
+  {
+    "text": "보호자",
+    "source_start": 29.6679,
+    "source_end": 29.9657,
+    "actual_start": 29.7,
+    "actual_end": 30.0,
+    "max_bbox": [
+      371,
+      1304,
+      650,
+      1364
+    ]
+  },
+  {
+    "text": "인계.",
+    "source_start": 29.9657,
+    "source_end": 30.2317,
+    "actual_start": 30.0,
+    "actual_end": 30.3,
+    "max_bbox": [
+      371,
+      1304,
+      650,
+      1364
+    ]
+  },
+  {
+    "text": "그런데",
+    "source_start": 30.2797,
+    "source_end": 30.5864,
+    "actual_start": 30.3,
+    "actual_end": 30.6,
+    "max_bbox": [
+      243,
+      1304,
+      779,
+      1364
+    ]
+  },
+  {
+    "text": "애도",
+    "source_start": 30.5864,
+    "source_end": 30.7568,
+    "actual_start": 30.6,
+    "actual_end": 30.7667,
+    "max_bbox": [
+      242,
+      1304,
+      780,
+      1364
+    ]
+  },
+  {
+    "text": "없이",
+    "source_start": 30.7568,
+    "source_end": 30.9612,
+    "actual_start": 30.7667,
+    "actual_end": 30.9667,
+    "max_bbox": [
+      242,
+      1304,
+      780,
+      1364
+    ]
+  },
+  {
+    "text": "누구를",
+    "source_start": 30.9612,
+    "source_end": 31.2338,
+    "actual_start": 30.9667,
+    "actual_end": 31.2333,
+    "max_bbox": [
+      242,
+      1304,
+      780,
+      1364
+    ]
+  },
+  {
+    "text": "데려갔다는",
+    "source_start": 31.2338,
+    "source_end": 31.6427,
+    "actual_start": 31.2333,
+    "actual_end": 31.6667,
+    "max_bbox": [
+      318,
+      1304,
+      705,
+      1364
+    ]
+  },
+  {
+    "text": "거야?",
+    "source_start": 31.6427,
+    "source_end": 31.9324,
+    "actual_start": 31.6667,
+    "actual_end": 32.0,
+    "max_bbox": [
+      318,
+      1304,
+      704,
+      1364
+    ]
+  },
+  {
+    "text": "사진엔",
+    "source_start": 32.0364,
+    "source_end": 32.5479,
+    "actual_start": 32.0667,
+    "actual_end": 32.5667,
+    "max_bbox": [
+      305,
+      1304,
+      712,
+      1364
+    ]
+  },
+  {
+    "text": "손톱자국이",
+    "source_start": 32.5479,
+    "source_end": 33.1276,
+    "actual_start": 32.5667,
+    "actual_end": 33.1333,
+    "max_bbox": [
+      305,
+      1304,
+      712,
+      1364
+    ]
+  },
+  {
+    "text": "촘촘히",
+    "source_start": 33.1276,
+    "source_end": 33.4345,
+    "actual_start": 33.1333,
+    "actual_end": 33.4333,
+    "max_bbox": [
+      314,
+      1304,
+      707,
+      1364
+    ]
+  },
+  {
+    "text": "나",
+    "source_start": 33.4345,
+    "source_end": 33.5368,
+    "actual_start": 33.4333,
+    "actual_end": 33.5667,
+    "max_bbox": [
+      314,
+      1304,
+      707,
+      1364
+    ]
+  },
+  {
+    "text": "있었어.",
+    "source_start": 33.5368,
+    "source_end": 33.8901,
+    "actual_start": 33.5667,
+    "actual_end": 33.9333,
+    "max_bbox": [
+      315,
+      1304,
+      706,
+      1364
+    ]
+  },
+  {
+    "text": "열두",
+    "source_start": 33.9211,
+    "source_end": 34.2291,
+    "actual_start": 33.9333,
+    "actual_end": 34.2333,
+    "max_bbox": [
+      356,
+      1304,
+      665,
+      1364
+    ]
+  },
+  {
+    "text": "시",
+    "source_start": 34.2291,
+    "source_end": 34.3001,
+    "actual_start": 34.2333,
+    "actual_end": 34.3,
+    "max_bbox": [
+      355,
+      1304,
+      665,
+      1364
+    ]
+  },
+  {
+    "text": "십",
+    "source_start": 34.3001,
+    "source_end": 34.3626,
+    "actual_start": 34.3,
+    "actual_end": 34.4,
+    "max_bbox": [
+      355,
+      1304,
+      665,
+      1364
+    ]
+  },
+  {
+    "text": "분.",
+    "source_start": 34.4421,
+    "source_end": 34.5478,
+    "actual_start": 34.4667,
+    "actual_end": 34.6,
+    "max_bbox": [
+      356,
+      1304,
+      665,
+      1364
+    ]
+  },
+  {
+    "text": "선배가",
+    "source_start": 34.7082,
+    "source_end": 34.9921,
+    "actual_start": 34.7333,
+    "actual_end": 35.0,
+    "max_bbox": [
+      435,
+      1304,
+      588,
+      1364
+    ]
+  },
+  {
+    "text": "명찰을",
+    "source_start": 34.9921,
+    "source_end": 35.347,
+    "actual_start": 35.0,
+    "actual_end": 35.3667,
+    "max_bbox": [
+      348,
+      1304,
+      675,
+      1364
+    ]
+  },
+  {
+    "text": "풀었어.",
+    "source_start": 35.347,
+    "source_end": 35.6848,
+    "actual_start": 35.3667,
+    "actual_end": 35.7333,
+    "max_bbox": [
+      348,
+      1304,
+      674,
+      1364
+    ]
+  },
+  {
+    "text": "창구를",
+    "source_start": 35.7594,
+    "source_end": 36.0897,
+    "actual_start": 35.7667,
+    "actual_end": 36.1,
+    "max_bbox": [
+      242,
+      1304,
+      776,
+      1364
+    ]
+  },
+  {
+    "text": "돌아",
+    "source_start": 36.0897,
+    "source_end": 36.2879,
+    "actual_start": 36.1,
+    "actual_end": 36.3,
+    "max_bbox": [
+      242,
+      1304,
+      776,
+      1364
+    ]
+  },
+  {
+    "text": "나가",
+    "source_start": 36.2879,
+    "source_end": 36.5608,
+    "actual_start": 36.3,
+    "actual_end": 36.6,
+    "max_bbox": [
+      242,
+      1304,
+      776,
+      1364
+    ]
+  },
+  {
+    "text": "할머니",
+    "source_start": 36.6163,
+    "source_end": 36.9057,
+    "actual_start": 36.6333,
+    "actual_end": 36.9333,
+    "max_bbox": [
+      242,
+      1304,
+      776,
+      1364
+    ]
+  },
+  {
+    "text": "앞에",
+    "source_start": 36.9057,
+    "source_end": 37.203,
+    "actual_start": 36.9333,
+    "actual_end": 37.2,
+    "max_bbox": [
+      459,
+      1304,
+      561,
+      1364
+    ]
+  },
+  {
+    "text": "한쪽",
+    "source_start": 37.203,
+    "source_end": 37.4342,
+    "actual_start": 37.2,
+    "actual_end": 37.4333,
+    "max_bbox": [
+      289,
+      1304,
+      731,
+      1364
+    ]
+  },
+  {
+    "text": "무릎을",
+    "source_start": 37.4342,
+    "source_end": 37.8306,
+    "actual_start": 37.4333,
+    "actual_end": 37.8333,
+    "max_bbox": [
+      289,
+      1304,
+      731,
+      1364
+    ]
+  },
+  {
+    "text": "꿇었어.",
+    "source_start": 37.8306,
+    "source_end": 38.2,
+    "actual_start": 37.8333,
+    "actual_end": 38.2333,
+    "max_bbox": [
+      289,
+      1304,
+      731,
+      1364
+    ]
+  },
+  {
+    "text": "그리고",
+    "source_start": 38.2394,
+    "source_end": 38.6238,
+    "actual_start": 38.2667,
+    "actual_end": 38.6667,
+    "max_bbox": [
+      435,
+      1304,
+      587,
+      1364
+    ]
+  },
+  {
+    "text": "장갑을",
+    "source_start": 38.7985,
+    "source_end": 39.2262,
+    "actual_start": 38.8,
+    "actual_end": 39.2667,
+    "max_bbox": [
+      434,
+      1304,
+      587,
+      1364
+    ]
+  },
+  {
+    "text": "벗고",
+    "source_start": 39.2878,
+    "source_end": 39.3926,
+    "actual_start": 39.3,
+    "actual_end": 39.4,
+    "max_bbox": [
+      267,
+      1304,
+      755,
+      1364
+    ]
+  },
+  {
+    "text": "왼손을",
+    "source_start": 39.3926,
+    "source_end": 39.7421,
+    "actual_start": 39.4,
+    "actual_end": 39.7667,
+    "max_bbox": [
+      267,
+      1304,
+      755,
+      1364
+    ]
+  },
+  {
+    "text": "내밀었어.",
+    "source_start": 39.7421,
+    "source_end": 40.174,
+    "actual_start": 39.7667,
+    "actual_end": 40.2333,
+    "max_bbox": [
+      268,
+      1304,
+      754,
+      1364
+    ]
+  },
+  {
+    "text": "엄마,",
+    "source_start": 40.6176,
+    "source_end": 41.0685,
+    "actual_start": 40.6333,
+    "actual_end": 41.1,
+    "max_bbox": [
+      445,
+      1372,
+      575,
+      1444
+    ]
+  },
+  {
+    "text": "나",
+    "source_start": 41.3197,
+    "source_end": 41.5222,
+    "actual_start": 41.3333,
+    "actual_end": 41.5333,
+    "max_bbox": [
+      411,
+      1372,
+      609,
+      1437
+    ]
+  },
+  {
+    "text": "왔어.",
+    "source_start": 41.5222,
+    "source_end": 42.1244,
+    "actual_start": 41.5333,
+    "actual_end": 42.1667,
+    "max_bbox": [
+      413,
+      1372,
+      611,
+      1437
+    ]
+  },
+  {
+    "text": "이제",
+    "source_start": 42.2648,
+    "source_end": 42.6024,
+    "actual_start": 42.2667,
+    "actual_end": 42.6,
+    "max_bbox": [
+      340,
+      1304,
+      682,
+      1364
+    ]
+  },
+  {
+    "text": "집에",
+    "source_start": 42.6024,
+    "source_end": 43.0075,
+    "actual_start": 42.6,
+    "actual_end": 43.0333,
+    "max_bbox": [
+      339,
+      1304,
+      682,
+      1364
+    ]
+  },
+  {
+    "text": "가자.",
+    "source_start": 43.0075,
+    "source_end": 43.53,
+    "actual_start": 43.0333,
+    "actual_end": 43.5667,
+    "max_bbox": [
+      340,
+      1304,
+      681,
+      1364
+    ]
+  }
+]

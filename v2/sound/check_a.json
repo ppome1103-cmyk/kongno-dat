@@ -1,0 +1,23 @@
+{
+  "duration": 43.6,
+  "stereo_audio_rate": 48000,
+  "weighted_lufs": "-15.12",
+  "peak_dbtp": "-1.74",
+  "absolute_silence_threshold_dbfs": -60,
+  "silences_over_threshold_seconds": [
+    [
+      40.2,
+      40.6
+    ]
+  ],
+  "dialogue_only_pauses": [
+    [
+      40.18,
+      40.6
+    ]
+  ],
+  "aligned_word_count": 134,
+  "samples_timed": 74,
+  "placed_cues": 34,
+  "voice_qa_scope": "Process and signal checks; no claim of human listener approval."
+}

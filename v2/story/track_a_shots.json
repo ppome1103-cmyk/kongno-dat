@@ -1,0 +1,372 @@
+{
+  "track": "A",
+  "shotCount": 26,
+  "indexing": "shot one-based; phrase zero-based; slice is fraction of actual voiced phrase. Audio decides final exact frames.",
+  "composition": "No white adult left-hand scar before shot 25 (last 3 seconds). Worker has white cotton gloves beforehand; senior wears navy jacket, light blue shirt, ochre lanyard. Mother: silver short curls, camel coat and desaturated plum scarf. Warm amber service-window practical vs mint station tiles. Narrating rookie is never shown as a face.",
+  "shots": [
+    {
+      "shot": 1,
+      "id": 1,
+      "phrase": 0,
+      "slice": 0,
+      "title": "방송 끔",
+      "action": "마이크 붉은 표시등, 흰 목장갑 너머로 열을 식히듯 작아지는 불빛",
+      "motion": "impact",
+      "focus": [
+        0.48,
+        0.49
+      ],
+      "sfx": "버튼 래치·스피커 릴레이"
+    },
+    {
+      "shot": 2,
+      "id": 2,
+      "phrase": 1,
+      "slice": 0,
+      "title": "막차 뒤",
+      "action": "마지막 열차 테일램프가 청록 타일 반사에서 사라짐",
+      "motion": "dolly",
+      "focus": [
+        0.58,
+        0.45
+      ],
+      "sfx": "레일 마찰·플랫폼 환기"
+    },
+    {
+      "shot": 3,
+      "id": 3,
+      "phrase": 2,
+      "slice": 0,
+      "title": "유리 세 번",
+      "action": "거칠어진 손가락 관절과 유리 반사 사이를 깨우는 노크 세 번",
+      "motion": "handheld",
+      "focus": [
+        0.42,
+        0.45
+      ],
+      "sfx": "유리 마디 3연타"
+    },
+    {
+      "shot": 4,
+      "id": 4,
+      "phrase": 3,
+      "slice": 0,
+      "title": "사진 건넴",
+      "action": "창구 틈으로 밀려오는 두 번 접힌 흰 사진",
+      "motion": "track_right",
+      "focus": [
+        0.48,
+        0.61
+      ],
+      "sfx": "사진 한 장 쓸림"
+    },
+    {
+      "shot": 5,
+      "id": 5,
+      "phrase": 4,
+      "slice": 0,
+      "title": "일곱 살",
+      "action": "종이 인화 속 아이, 창구 스탠드 투영이 천천히 벗겨짐",
+      "motion": "parallax",
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "sfx": "바랜 종이 바스락"
+    },
+    {
+      "shot": 6,
+      "id": 6,
+      "phrase": 5,
+      "slice": 0,
+      "title": "노란 고래",
+      "action": "사진 속 노란 고래 가방 클로즈업, 코팅 인화지의 가는 흠",
+      "motion": "rack",
+      "focus": [
+        0.4,
+        0.54
+      ],
+      "sfx": "짧은 재킷 바스락"
+    },
+    {
+      "shot": 7,
+      "id": 7,
+      "phrase": 5,
+      "slice": 0.5,
+      "title": "운동화 끈",
+      "action": "사진 가장자리로 느슨한 끈이 따라 내려감",
+      "motion": "tilt",
+      "focus": [
+        0.53,
+        0.59
+      ],
+      "sfx": "옷자락 마찰"
+    },
+    {
+      "shot": 8,
+      "id": 8,
+      "phrase": 6,
+      "slice": 0,
+      "title": "아이 손의 흰 줄",
+      "action": "일곱 살 아이 사진 속의 작고 가는 왼손 대각선 흉터",
+      "motion": "rack",
+      "focus": [
+        0.45,
+        0.47
+      ],
+      "sfx": "손끝 종이 두드림"
+    },
+    {
+      "shot": 9,
+      "id": 9,
+      "phrase": 7,
+      "slice": 0,
+      "title": "다시 켜려는 신입",
+      "action": "남색 유니폼의 선배가 흰 장갑으로 마이크를 덮고 고개를 젓는다",
+      "motion": "handheld",
+      "focus": [
+        0.47,
+        0.49
+      ],
+      "sfx": "접점이 닫히지 않는 버튼·소매"
+    },
+    {
+      "shot": 10,
+      "id": 10,
+      "phrase": 8,
+      "slice": 0,
+      "title": "접이식 의자",
+      "action": "희미한 목소리에서 바닥 마찰로, 의자가 가로로 펼림",
+      "motion": "track_left",
+      "focus": [
+        0.4,
+        0.6
+      ],
+      "sfx": "경첩·고무발 마찰"
+    },
+    {
+      "shot": 11,
+      "id": 11,
+      "phrase": 9,
+      "slice": 0,
+      "title": "빈 개찰구",
+      "action": "의자에 앉은 여인의 시선이 돌아가는 개찰구로 이어진다",
+      "motion": "dolly",
+      "focus": [
+        0.5,
+        0.43
+      ],
+      "sfx": "대합실 환기·멀리 잦아드는 레일"
+    },
+    {
+      "shot": 12,
+      "id": 12,
+      "phrase": 10,
+      "slice": 0,
+      "title": "따뜻한 물",
+      "action": "흰 종이컵을 창구 아래로 건넴, 가장자리에서 김이 오른다",
+      "motion": "slide",
+      "focus": [
+        0.44,
+        0.54
+      ],
+      "sfx": "물 출렁임·카라 접힘"
+    },
+    {
+      "shot": 13,
+      "id": 13,
+      "phrase": 11,
+      "slice": 0,
+      "title": "컵과 사진",
+      "action": "컵 밑단이 접힌 사진 모서리에 자꾸 닿는다",
+      "motion": "rack",
+      "focus": [
+        0.45,
+        0.57
+      ],
+      "sfx": "젖은 골판지 가벼운 타격"
+    },
+    {
+      "shot": 14,
+      "id": 14,
+      "phrase": 12,
+      "slice": 0,
+      "title": "첫차까지",
+      "action": "전광판 반사와 어두운 출구 1인칭 상향 시선",
+      "motion": "tilt",
+      "focus": [
+        0.49,
+        0.35
+      ],
+      "sfx": "느린 변전 설비 저음"
+    },
+    {
+      "shot": 15,
+      "id": 15,
+      "phrase": 13,
+      "slice": 0,
+      "title": "야간 일지",
+      "action": "신입 손이 스프링 제본 야간 일지를 자기 쪽으로 돌린다",
+      "motion": "orbit",
+      "focus": [
+        0.46,
+        0.55
+      ],
+      "sfx": "링 제본 마찰"
+    },
+    {
+      "shot": 16,
+      "id": 16,
+      "phrase": 14,
+      "slice": 0,
+      "title": "도장의 반복",
+      "action": "여러 날짜 같은 칸 반복 도장, 종이 각도 변경으로 잉크 광택",
+      "motion": "dolly",
+      "focus": [
+        0.46,
+        0.44
+      ],
+      "sfx": "연속 종잇장 스침"
+    },
+    {
+      "shot": 17,
+      "id": 17,
+      "phrase": 15,
+      "slice": 0,
+      "title": "십 분",
+      "action": "시각 칸만 보여주는 근접 컷, 미세한 손떨림",
+      "motion": "handheld",
+      "focus": [
+        0.4,
+        0.47
+      ],
+      "sfx": "볼펜 종이 긁힘"
+    },
+    {
+      "shot": 18,
+      "id": 18,
+      "phrase": 15,
+      "slice": 0.52,
+      "title": "보호자 인계",
+      "action": "같은 도장의 글자에 초점, 사람 이름은 없음",
+      "motion": "rack",
+      "focus": [
+        0.53,
+        0.48
+      ],
+      "sfx": "고무도장 먹먹한 소리"
+    },
+    {
+      "shot": 19,
+      "id": 19,
+      "phrase": 16,
+      "slice": 0,
+      "title": "누구를",
+      "action": "빈 개찰구에 의자 한쪽 모서리, 역무원과 여인은 프레임 밖",
+      "motion": "dolly",
+      "focus": [
+        0.56,
+        0.45
+      ],
+      "sfx": "셔터 공명"
+    },
+    {
+      "shot": 20,
+      "id": 20,
+      "phrase": 17,
+      "slice": 0,
+      "title": "손톱자국",
+      "action": "사진 모서리 자국이 하나씩 스탠드 빛을 받는다",
+      "motion": "rake",
+      "focus": [
+        0.48,
+        0.48
+      ],
+      "sfx": "종이 반 접힘"
+    },
+    {
+      "shot": 21,
+      "id": 21,
+      "phrase": 18,
+      "slice": 0,
+      "title": "00:10",
+      "action": "초침이 00:10을 향함; 위압적 플래시 없이 현실적인 형광등 한 번 흔들림",
+      "motion": "rack",
+      "focus": [
+        0.55,
+        0.41
+      ],
+      "sfx": "벽시계 플라스틱 틱"
+    },
+    {
+      "shot": 22,
+      "id": 22,
+      "phrase": 18,
+      "slice": 0.52,
+      "title": "명찰",
+      "action": "황토색 끈의 명찰을 벗어 걸고 신분을 내려놓는 선배",
+      "motion": "tilt",
+      "focus": [
+        0.43,
+        0.52
+      ],
+      "sfx": "줄 클립·금속고리"
+    },
+    {
+      "shot": 23,
+      "id": 23,
+      "phrase": 19,
+      "slice": 0,
+      "title": "창구 밖",
+      "action": "선배가 창구 바깥으로 걷는다. 왼손의 흰 장갑은 그대로",
+      "motion": "track_left",
+      "focus": [
+        0.43,
+        0.49
+      ],
+      "sfx": "고무창 한 걸음·바지"
+    },
+    {
+      "shot": 24,
+      "id": 24,
+      "phrase": 20,
+      "slice": 0,
+      "title": "눈높이",
+      "action": "선배가 무릎을 낮춰 여인과 같은 눈높이. 소매 뒤 손은 아직 가림",
+      "motion": "dolly",
+      "focus": [
+        0.52,
+        0.47
+      ],
+      "sfx": "천 마찰·반전 직전 제한된 정적"
+    },
+    {
+      "shot": 25,
+      "id": 25,
+      "phrase": 21,
+      "slice": 0,
+      "title": "같은 손",
+      "action": "엄마 발화와 동시에 벗겨지는 면 장갑·왼손 대각선 흰 줄, 처음 보인 사진 구도와 정확히 매치",
+      "motion": "impact",
+      "focus": [
+        0.46,
+        0.46
+      ],
+      "sfx": "마른 장갑 직물·낮은 잔향"
+    },
+    {
+      "shot": 26,
+      "id": 26,
+      "phrase": 21,
+      "slice": 0.52,
+      "title": "집에 가자",
+      "action": "두 손이 포개지고 둘은 나란히 출구로 향함. 정면 감동 연기·병명·교훈 없음",
+      "motion": "pullback",
+      "focus": [
+        0.5,
+        0.51
+      ],
+      "sfx": "발맞춘 걸음·부드러운 환기 잔향"
+    }
+  ]
+}

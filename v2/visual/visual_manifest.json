@@ -1,0 +1,282 @@
+[
+  {
+    "shot": "A01",
+    "path": "frames/A01.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "84598517c8867aaefaf75aa193f317d0e5c654dac57afaf9e3bb9cd433f723ff",
+    "mask": "masks/A01.png"
+  },
+  {
+    "shot": "A02",
+    "path": "frames/A02.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "f789acba17d557c5187aa03493cec41e90adbc2f6afad9764a03b2c6854e6ceb",
+    "mask": null
+  },
+  {
+    "shot": "A03",
+    "path": "frames/A03.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "199b8d3ed3a355457f9f1c55895b0443ecf6d8b3ffcf213a2181075ba5ca5f2a",
+    "mask": "masks/A03.png"
+  },
+  {
+    "shot": "A04",
+    "path": "frames/A04.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "123f49f26cc61d2926c27329498e9c55894872f4087026ffb4b58d311a7c6419",
+    "mask": "masks/A04.png"
+  },
+  {
+    "shot": "A05",
+    "path": "frames/A05.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "210702de2a831f8f7348f80acacb433012001534a16d47dfc033d6cf5a4164e9",
+    "mask": "masks/A05.png"
+  },
+  {
+    "shot": "A06",
+    "path": "frames/A06.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "22428bfb461df581e17e62282515382ab76a97123e5152eb8cf64f1a698f35bf",
+    "mask": "masks/A06.png"
+  },
+  {
+    "shot": "A07",
+    "path": "frames/A07.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "4cc2dedfb9ae912758995a6361998cdfce1abbf6ac04ec999f04dc3d48fdd782",
+    "mask": "masks/A07.png"
+  },
+  {
+    "shot": "A08",
+    "path": "frames/A08.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "2788ba43850c8576678f3ffb5d2190e76ba21d192162ddcd584e12332d22f1ff",
+    "mask": "masks/A08.png"
+  },
+  {
+    "shot": "A09",
+    "path": "frames/A09.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "93e0d074b1046ed61b71db9477a637b15dedf1a4ee996cb1079d73a35785aa89",
+    "mask": "masks/A09.png"
+  },
+  {
+    "shot": "A10",
+    "path": "frames/A10.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "a29cfbf9d3351d5508fd7da713b8ea30c2a8fa3acfae651ee500fc9f8664f1e6",
+    "mask": "masks/A10.png"
+  },
+  {
+    "shot": "A11",
+    "path": "frames/A11.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "59e2ac5523423a42361c9d0f8373025e588bd9fff9d0fc2fb0897656e2304f3f",
+    "mask": "masks/A11.png"
+  },
+  {
+    "shot": "A12",
+    "path": "frames/A12.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "ed2f92304c2e35a3dc646c06a280b114b0a1674fcf6c7d726eadbbeab186aae1",
+    "mask": "masks/A12.png"
+  },
+  {
+    "shot": "A13",
+    "path": "frames/A13.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "b050ddb17c5c5ea4af274915b137dd64d15f6cfc7abe9c8d6585a88234546529",
+    "mask": "masks/A13.png"
+  },
+  {
+    "shot": "A14",
+    "path": "frames/A14.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "72799b4920739028f6387cdc77d74ae194f0703ff4ecb75ef77b9d6c8d4109a1",
+    "mask": "masks/A14.png"
+  },
+  {
+    "shot": "A15",
+    "path": "frames/A15.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "aeb09f5568762685871a775cda2408d1e3cdc7efbfb5b549166c8c377f3ab641",
+    "mask": "masks/A15.png"
+  },
+  {
+    "shot": "A16",
+    "path": "frames/A16.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "01655dc141f81fd4e7d5ea2467e7af543b36634d20eff5bfa7b988e9c3d8bf27",
+    "mask": "masks/A16.png"
+  },
+  {
+    "shot": "A17",
+    "path": "frames/A17.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "5a4264c89152e07c06a8f5cbec794476e909431f4406f17199b46708d6792d2c",
+    "mask": null
+  },
+  {
+    "shot": "A18",
+    "path": "frames/A18.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "5d9b1eb569a51125ec3c4222f426f613e6891bca7fe0e9bb4830fcd65449838b",
+    "mask": "masks/A18.png"
+  },
+  {
+    "shot": "A19",
+    "path": "frames/A19.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "6393efa8dabfee06a91c844ff37c7ab3a84e327a0e48b1cd8cd82b1c765e8539",
+    "mask": "masks/A19.png"
+  },
+  {
+    "shot": "A20",
+    "path": "frames/A20.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "0a2cf04a8bf0e49e0c6ade2330167bbfe6f8b81f1861b42f8ed0b6466b80afb2",
+    "mask": null
+  },
+  {
+    "shot": "A21",
+    "path": "frames/A21.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "ccca6bedf379205534f076856b51aad86bda44a3fb922c943369e1c89ec8c687",
+    "mask": "masks/A21.png"
+  },
+  {
+    "shot": "A22",
+    "path": "frames/A22.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "c1f16e76163521a9d5579705f95ea1ef06a15e13b7552c61fc91c34004e60bc5",
+    "mask": "masks/A22.png"
+  },
+  {
+    "shot": "A23",
+    "path": "frames/A23.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "332efe4c4fcd9cdaee8eeca06bf18382d7e49dd80dfa2acb9b764ea3ad618682",
+    "mask": "masks/A23.png"
+  },
+  {
+    "shot": "A24",
+    "path": "frames/A24.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "cfc244936720ce3bf19465170a5611b7ef5fd4316799bf241300b9e1d776227c",
+    "mask": "masks/A24.png"
+  },
+  {
+    "shot": "A25",
+    "path": "frames/A25.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "18f14ea8be121dd9b7d58cf2e304f46536ea03095f5c7fe2410a3180ead6eccc",
+    "mask": "masks/A25.png"
+  },
+  {
+    "shot": "A26",
+    "path": "frames/A26.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "06e3e877f2cf658f936adf107a73855771141965a3eaf614d24c8aefc67648b6",
+    "mask": "masks/A26.png"
+  },
+  {
+    "shot": "A27",
+    "path": "frames/A27.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "7d62a1024369044ba86be29a239b9b29074e2784f442aa51f9b815ce1765e6f0",
+    "mask": "masks/A27.png"
+  },
+  {
+    "shot": "A28",
+    "path": "frames/A28.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "sha256": "a9b1429122431945238190ae835f3526e52bc87d43ac727154066cee73c9650c",
+    "mask": "masks/A28.png"
+  }
+]

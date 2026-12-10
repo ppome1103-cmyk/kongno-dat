@@ -1,0 +1,10 @@
+{
+  "library_original_sha256": "85302a3c8ab7063d62de70dc22abaf2e7071ed9e9bf934126e203d64beeec9b1",
+  "github_delivery_sha256": "42895826ccc422e0ede453e19184a58d20b36dad8459b96b731126113e5fb380",
+  "github_delivery_bytes": 11516539,
+  "video_frames_both": 1308,
+  "length_both_seconds": 43.6,
+  "decoded_half_resolution_video_ssim": 0.992266,
+  "aac_packets_sha256": "SHA256=40ab07319292c350c6604fbb9d36fbc50cc9d2aab033100c3894ca340a997301",
+  "description": "GitHub connector request has a 16 MiB transport limit. Re-encode video bitrate only and copy the approved audio bit-for-bit; no edit or timing change."
+}

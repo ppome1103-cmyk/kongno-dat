@@ -1,0 +1,41 @@
+{
+  "1": {
+    "pa_print": true,
+    "subtitle_y": 1230
+  },
+  "8": {
+    "action": "dolly",
+    "practical": "scar_rake",
+    "focus": [
+      0.62,
+      0.48
+    ],
+    "scale_gain": 2.15,
+    "subtitle_y": 1375
+  },
+  "9": {
+    "practical": "mic_status"
+  },
+  "24": {
+    "action": "tilt",
+    "travel": 1.28,
+    "focus": [
+      0.65,
+      0.33
+    ]
+  },
+  "25": {
+    "action": "hit",
+    "scale_gain": 1.27,
+    "subtitle_y": 1400
+  },
+  "26": {
+    "end_walk": true,
+    "action": "dolly",
+    "scale_gain": 1.05,
+    "focus": [
+      0.51,
+      0.32
+    ]
+  }
+}

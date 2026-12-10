@@ -1,0 +1,20 @@
+{
+  "frames": 30,
+  "unique_downsampled_gray_frames": 30,
+  "adjacent_duplicates": [],
+  "body_tile_moving_proxy_fraction": 0.93103,
+  "body_tile_count": 9,
+  "proxy_definition": "Top-60% decoded image; \u22655 of 9 regions move by smoothed mean \u22650.60/255 pixel levels. Composition-level pixel proxy, not camera-specific.",
+  "per_second_active_fraction": [
+    0.931
+  ],
+  "camera_trace": {
+    "samples": 30,
+    "changed_frame_pairs": 29,
+    "fraction": 1.0,
+    "cutoff": 1e-06,
+    "translation_sum_scene_units": 2.467364,
+    "translation_median_scene_units_per_frame": 0.085082,
+    "translation_over_0_001_scene_units_fraction": 1.0
+  }
+}

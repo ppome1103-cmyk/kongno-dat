@@ -1,0 +1,283 @@
+{
+  "track": "a",
+  "duration": 43.6,
+  "silence": [
+    40.2,
+    40.6
+  ],
+  "origin": "Designed before mix from director script; timing 0.1 seconds. Position negative=left.",
+  "cues": [
+    {
+      "at": 0.1,
+      "description": "공용방송 마이크 차단",
+      "sample": "mic_up",
+      "db": -10,
+      "pan": -0.18,
+      "wet": 0.25
+    },
+    {
+      "at": 0.4,
+      "description": "스피커 철망의 짧은 방전",
+      "sample": "pa_crackle",
+      "db": -21,
+      "pan": -0.45,
+      "wet": 1.2
+    },
+    {
+      "at": 1.5,
+      "description": "막차가 먼 터널로 빠지는 바닥의 진동",
+      "sample": "rail_wheels",
+      "db": -14,
+      "pan": -0.62,
+      "wet": 1.35
+    },
+    {
+      "at": 2.6,
+      "description": "통과한 차륜의 먼 잔향",
+      "sample": "station_tail",
+      "db": -18,
+      "pan": 0.59,
+      "wet": 1.45
+    },
+    {
+      "at": 3.5,
+      "description": "유리 첫 두드림과 반사음",
+      "sample": "lobby_knock",
+      "db": -13,
+      "pan": 0.32,
+      "wet": 0.87
+    },
+    {
+      "at": 3.9,
+      "description": "유리 위 마지막 세 번째 손마디",
+      "sample": "wooden_edge",
+      "db": -17,
+      "pan": 0.3,
+      "wet": 0.48
+    },
+    {
+      "at": 5.2,
+      "description": "창구 틈으로 코팅 사진이 미끄러짐",
+      "sample": "photo_slide",
+      "db": -12,
+      "pan": 0.32,
+      "wet": 0.32
+    },
+    {
+      "at": 6.2,
+      "description": "접힌 사진 모서리 탁",
+      "sample": "paper_corner",
+      "db": -17,
+      "pan": 0.05,
+      "wet": 0.25
+    },
+    {
+      "at": 8.3,
+      "description": "낡은 고래 장식 모티프: 플라스틱과 고리",
+      "sample": "whale_charm",
+      "db": -16,
+      "pan": -0.17,
+      "wet": 0.4
+    },
+    {
+      "at": 9.2,
+      "description": "운동화 끈의 마찰",
+      "sample": "sleeve",
+      "db": -21,
+      "pan": 0.21,
+      "wet": 0.25
+    },
+    {
+      "at": 10.7,
+      "description": "소매에서 조용히 번지는 천 소리",
+      "sample": "take_hand",
+      "db": -21,
+      "pan": 0.29,
+      "wet": 0.27
+    },
+    {
+      "at": 12.7,
+      "description": "다시 켜려는 마이크 누름",
+      "sample": "mic_down",
+      "db": -12,
+      "pan": -0.24,
+      "wet": 0.37
+    },
+    {
+      "at": 14.4,
+      "description": "상대가 막아 멈춘 토글",
+      "sample": "button_double",
+      "db": -17,
+      "pan": -0.3,
+      "wet": 0.26
+    },
+    {
+      "at": 15.5,
+      "description": "의자를 꺼내는 작은 바퀴",
+      "sample": "chair_wheel",
+      "db": -14,
+      "pan": -0.57,
+      "wet": 0.7
+    },
+    {
+      "at": 16.8,
+      "description": "개찰구 쪽으로 길게 사라지는 구두 발소리",
+      "sample": "tile_steps",
+      "db": -20,
+      "pan": 0.65,
+      "wet": 1.4
+    },
+    {
+      "at": 19.0,
+      "description": "컵 바닥이 유리 턱에 닿음",
+      "sample": "wooden_edge",
+      "db": -15,
+      "pan": -0.12,
+      "wet": 0.28
+    },
+    {
+      "at": 19.9,
+      "description": "종이컵을 미는 물기와 마찰",
+      "sample": "glass_slide",
+      "db": -19,
+      "pan": -0.02,
+      "wet": 0.33
+    },
+    {
+      "at": 20.7,
+      "description": "떨리는 컵과 사진 모서리 첫 충돌",
+      "sample": "paper_corner",
+      "db": -17,
+      "pan": 0.12,
+      "wet": 0.25
+    },
+    {
+      "at": 21.4,
+      "description": "사진에 다시 닿는 컵",
+      "sample": "pen_tap",
+      "db": -18,
+      "pan": 0.14,
+      "wet": 0.27
+    },
+    {
+      "at": 22.5,
+      "description": "역 대합실 시계 초침",
+      "sample": "clock_tick",
+      "db": -23,
+      "pan": 0.67,
+      "wet": 1.06
+    },
+    {
+      "at": 24.3,
+      "description": "두꺼운 야간 근무 일지를 폄",
+      "sample": "journal_open",
+      "db": -12,
+      "pan": -0.22,
+      "wet": 0.3
+    },
+    {
+      "at": 25.7,
+      "description": "책을 상대에게 돌릴 때의 책상 울림",
+      "sample": "wooden_edge",
+      "db": -17,
+      "pan": 0.22,
+      "wet": 0.25
+    },
+    {
+      "at": 27.3,
+      "description": "사건 기록 도장 복선",
+      "sample": "pen_tap",
+      "db": -13,
+      "pan": -0.17,
+      "wet": 0.35
+    },
+    {
+      "at": 28.4,
+      "description": "벽시계의 긴 반사음",
+      "sample": "clock_tick",
+      "db": -21,
+      "pan": 0.58,
+      "wet": 1.06
+    },
+    {
+      "at": 30.6,
+      "description": "카운터 밑쪽 묵직한 긴장 박동",
+      "sample": "heartbeat",
+      "db": -19,
+      "pan": 0,
+      "wet": 0.2
+    },
+    {
+      "at": 32.1,
+      "description": "손톱이 플라스틱 사진 코팅을 훑음",
+      "sample": "fingerprint",
+      "db": -15,
+      "pan": 0.12,
+      "wet": 0.19
+    },
+    {
+      "at": 34.4,
+      "description": "근무 명찰의 클립 풀림",
+      "sample": "mic_up",
+      "db": -13,
+      "pan": -0.16,
+      "wet": 0.2
+    },
+    {
+      "at": 35.7,
+      "description": "유실물실 칸막이 문이 열림",
+      "sample": "door_runner",
+      "db": -14,
+      "pan": -0.5,
+      "wet": 0.62
+    },
+    {
+      "at": 36.7,
+      "description": "직원 구두가 다가옴",
+      "sample": "tile_steps",
+      "db": -14,
+      "pan": -0.15,
+      "wet": 0.66
+    },
+    {
+      "at": 37.7,
+      "description": "한쪽 무릎을 꿇는 옷의 마찰",
+      "sample": "sleeve",
+      "db": -17,
+      "pan": 0.14,
+      "wet": 0.3
+    },
+    {
+      "at": 38.4,
+      "description": "오래 낀 장갑을 천천히 벗음",
+      "sample": "purse_open",
+      "db": -15,
+      "pan": -0.12,
+      "wet": 0.3
+    },
+    {
+      "at": 39.2,
+      "description": "숨을 들이마시는 듯한 역재생 잔향",
+      "sample": "late_riser",
+      "db": -20,
+      "pan": 0,
+      "wet": 0.55
+    },
+    {
+      "at": 40.6,
+      "description": "손을 잡는 소매와 손바닥의 마찰",
+      "sample": "take_hand",
+      "db": -17,
+      "pan": -0.02,
+      "wet": 0.16
+    },
+    {
+      "at": 42.6,
+      "description": "낡은 고래 고리가 두 번 가볍게 떨림",
+      "sample": "whale_charm",
+      "db": -19,
+      "pan": 0.12,
+      "wet": 0.5
+    }
+  ]
+}

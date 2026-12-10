@@ -1,0 +1,45 @@
+name: Generate Typecast narration
+on:
+  workflow_dispatch:
+    inputs:
+      track:
+        description: Track to render after sequence gate
+        required: true
+        type: choice
+        options: [a, b]
+  push:
+    branches: [v2-new]
+    paths: ['v2/sound/lines_a.json','v2/sound/lines_b.json']
+permissions:
+  contents: read
+concurrency:
+  group: v2-typecast
+  cancel-in-progress: false
+jobs:
+  narrate:
+    if: github.ref == 'refs/heads/v2-new'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select track
+        id: script
+        env:
+          INPUT_TRACK: ${{ inputs.track }}
+        run: |
+          TRACK="${INPUT_TRACK:-a}"
+          if [ "${GITHUB_EVENT_NAME}" = "push" ] && test -f v2/sound/lines_b.json; then TRACK=b; fi
+          case "$TRACK" in a|b) ;; *) exit 1;; esac
+          echo "track=$TRACK" >> "$GITHUB_OUTPUT"
+      - name: Prepare FFmpeg
+        run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Serial Korean speech synthesis
+        env:
+          TYPECAST_API_KEY: ${{ secrets.TYPECAST_API_KEY }}
+          TRACK: ${{ steps.script.outputs.track }}
+        run: python3 v2/sound/typecast_serial.py "v2/sound/lines_${TRACK}.json" "v2/sound/transfer_${TRACK}.p7m"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kongno-v2-voice-${{ steps.script.outputs.track }}
+          path: v2/sound/transfer_${{ steps.script.outputs.track }}.p7m
+          retention-days: 1
