@@ -1,0 +1,979 @@
+{
+  "version": "direction 1.0",
+  "track": 1,
+  "title": "꽃은 갖고 싶어",
+  "duration": 55.97,
+  "timing_note": "대화 리허설용 편집 목표. 실제 단어/자막은 트리밍한 Typecast word timestamps 기준. 턴 사이 0.08~0.20초, 1편 반전 직전만 0.4초. 모든 인물 및 상황은 허구.",
+  "plates": [
+    {
+      "id": "A01",
+      "description": "신부 소연, 눈높이 85mm 클로즈업. 오른쪽 어깨 뒤에 연회장 서비스문. 부케가 프레임 아래에서 올라옴. 눈은 왼쪽 위 중심.",
+      "art_key": "wounded accusation, lowered chin"
+    },
+    {
+      "id": "A02",
+      "description": "진아 역숏. 와인색 재킷, 비대칭 단발, 뒤로 모은 손. 수긍하는 입매, 변명 없는 눈.",
+      "art_key": "calm friend, wine blazer"
+    },
+    {
+      "id": "A03",
+      "description": "바닥 높이. 끝이 납작한 검정 구두 옆으로 살구빛 부케가 이미 떨어져 있음. 와인 리본 한 끝은 구두 가까이. 밝던 예식장의 짧은 기억.",
+      "art_key": "bouquet beside unscuffed plain black flats, no text"
+    },
+    {
+      "id": "A04",
+      "description": "접힌 살구꽃 한 줄기와 두 사람 사이 부케의 손잡이. 리본은 그대로. 부케 꽃 수/색/줄기 래핑 일치.",
+      "art_key": "bent flower stem with wine ribbon"
+    },
+    {
+      "id": "A05",
+      "description": "복도 전신 투숏. 왼쪽에 진아, 오른쪽에 소연. 진아는 반걸음 물러나 있고 소연은 꽃을 지킨다. 황동 문턱, 접은 여벌 의자.",
+      "art_key": "wedding corridor geography, medium two-shot"
+    },
+    {
+      "id": "A06",
+      "description": "소연 관자놀이와 낮은 쪽머리가 보이는 3/4. 비싼 헤어라는 투정이 나올 때 한쪽 입꼬리. 옆에서 베일에 옅은 빛.",
+      "art_key": "bride, half-smile then suspicion"
+    },
+    {
+      "id": "A07",
+      "description": "예식장의 기억. 뒷모습만 보이는 가상의 하객들이 든 세 대의 폰 뒷면이 한쪽(진아)에 몰림. 신부는 흐린 배경. 화면·로고·활자 없음. 얼굴 새로 만들지 않음.",
+      "art_key": "three phone backs, foreground, pointing at woman with wine jacket"
+    },
+    {
+      "id": "A08",
+      "description": "증거 인서트용: 옅고 단순한 화면이 열린 세로 폰 한 대를 정면에서, 어두운 옷 소매·오트 블라우스 소매와 흐린 현장. 화면은 프레임 가운데 평평하게, 글자 없음.",
+      "art_key": "single blank ivory smartphone screen front-on, at mid-frame, margin"
+    },
+    {
+      "id": "A09",
+      "description": "진아가 복도 문에서 시선을 떼어 카메라 왼쪽 소연을 봄. 아래턱에 힘. 폰 내려놓은 후의 맨얼굴, 날선 웃음 없음.",
+      "art_key": "friend in intimate close-up, decisions rather than tears"
+    },
+    {
+      "id": "A10",
+      "description": "신부가 몸을 숙여 진아와 눈높이를 맞추는 역투숏. 배경에 흐릿한 뷔페 받침, 황동 문손잡이. 진아는 화면 왼쪽.",
+      "art_key": "bride and friend at same height, subdued surprise"
+    },
+    {
+      "id": "A11",
+      "description": "신부옆 낮은 프레임. 구긴 부케를 치마 뒤로 감춘 손과 와인 리본 끝, 진아의 신발이 반걸음 가까워짐.",
+      "art_key": "bouquet hidden behind ivory waist, then handed out"
+    },
+    {
+      "id": "A12",
+      "description": "라스트. 서로 마주보고 가슴 아래에서 부케 손잡이를 그냥 건넴. 손은 분리되어 읽히고 재킷·아이보리 소매 구분. 구겨진 꽃 한 송이와 리본은 남아 있다.",
+      "art_key": "passed directly, never airborne; paired smiles in background"
+    }
+  ],
+  "lines": [
+    {
+      "id": "t1_01",
+      "speaker": "소연",
+      "voice_name": "희수",
+      "text": "너, 일부러 안 받았지?",
+      "start": 0.0,
+      "end": 1.61,
+      "gap_after": 0.12,
+      "emotion": "angry",
+      "intensity": 0.56,
+      "tempo": 1.09,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "너, 일부러 안 받았지?"
+      ],
+      "keyword": "일부러",
+      "action": "신부의 눈에서 꽃으로 시선만 살짝 내림"
+    },
+    {
+      "id": "t1_02",
+      "speaker": "진아",
+      "voice_name": "은경",
+      "text": "봤어? 나 손 뒤로 빼는 거.",
+      "start": 1.73,
+      "end": 3.63,
+      "gap_after": 0.12,
+      "emotion": "normal",
+      "intensity": 0.5,
+      "tempo": 1.12,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "봤어?",
+        "나 손 뒤로 빼는 거."
+      ],
+      "keyword": "손 뒤로",
+      "action": "역숏 안쪽 슬라이드, 어깨 바깥으로 모아 뒀던 손"
+    },
+    {
+      "id": "t1_03",
+      "speaker": "소연",
+      "voice_name": "희수",
+      "text": "다 봤지. 꽃이 네 구두에 딱 떨어졌잖아.",
+      "start": 3.75,
+      "end": 6.81,
+      "gap_after": 0.12,
+      "emotion": "toneup",
+      "intensity": 0.65,
+      "tempo": 1.13,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "다 봤지.",
+        "꽃이 네 구두에",
+        "딱 떨어졌잖아."
+      ],
+      "keyword": "구두",
+      "action": "말이 먼저, 구두와 꽃으로 떨어지는 매치컷"
+    },
+    {
+      "id": "t1_04",
+      "speaker": "진아",
+      "voice_name": "은경",
+      "text": "어디 봐. 많이 꺾였어?",
+      "start": 6.93,
+      "end": 8.63,
+      "gap_after": 0.12,
+      "emotion": "tonedown",
+      "intensity": 0.52,
+      "tempo": 1.07,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "어디 봐.",
+        "많이 꺾였어?"
+      ],
+      "keyword": "꺾였어",
+      "action": "꽃대와 리본이 반대 방향으로 흔들림"
+    },
+    {
+      "id": "t1_05",
+      "speaker": "소연",
+      "voice_name": "희수",
+      "text": "그게 궁금해? 너 이 색 좋아해서 꽃집을 두 군데나 갔어.",
+      "start": 8.75,
+      "end": 12.93,
+      "gap_after": 0.12,
+      "emotion": "angry",
+      "intensity": 0.6,
+      "tempo": 1.14,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "그게 궁금해?",
+        "너 이 색 좋아해서",
+        "꽃집을 두 군데나 갔어."
+      ],
+      "keyword": "두 군데",
+      "action": "신부가 고개를 들자 구겨진 같은 꽃으로 눈이 꽂힌다"
+    },
+    {
+      "id": "t1_06",
+      "speaker": "진아",
+      "voice_name": "은경",
+      "text": "알아. 나 그 꽃 진짜 갖고 싶어.",
+      "start": 13.05,
+      "end": 15.55,
+      "gap_after": 0.12,
+      "emotion": "tonedown",
+      "intensity": 0.6,
+      "tempo": 1.07,
+      "pitch": 0,
+      "subtitle_chunks": [
+        "알아. 나 그 꽃",
+        "진짜 갖고 싶어."
+      ],
+      "keyword": "갖고 싶어",
+      "action": "주머니에서 손이 나와도 꽃은 못 받음"
+    },
+    {
+      "id": "t1_07",
+      "speaker": "소연",
+      "voice_name": "희수",
+      "text": "갖고 싶은 애가 왜 이만큼 뒤로 가?",
+      "start": 15.67,
+      "end": 18.37,
+      "gap_after": 0.12,
+      "emotion": "toneup",
+      "intensity": 0.55,
+      "tempo": 1.12,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "갖고 싶은 애가",
+        "왜 이만큼 뒤로 가?"
+      ],
+      "keyword": "뒤로",
+      "action": "신부가 보여주는 반걸음, 구두가 문턱에서 멈춤"
+    },
+    {
+      "id": "t1_08",
+      "speaker": "진아",
+      "voice_name": "은경",
+      "text": "소연아. 꽃 던질 때, 다들 어디 보고 있었어?",
+      "start": 18.49,
+      "end": 21.72,
+      "gap_after": 0.12,
+      "emotion": "normal",
+      "intensity": 0.6,
+      "tempo": 1.1,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "소연아. 꽃 던질 때,",
+        "다들 어디 보고 있었어?"
+      ],
+      "keyword": "어디",
+      "action": "안쪽 문으로 도는 시선과 예식장 하객들의 폰 뒷면"
+    },
+    {
+      "id": "t1_09",
+      "speaker": "소연",
+      "voice_name": "희수",
+      "text": "나 아니야? 나 돈 주고 머리도 했는데?",
+      "start": 21.84,
+      "end": 24.74,
+      "gap_after": 0.12,
+      "emotion": "happy",
+      "intensity": 0.48,
+      "tempo": 1.13,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "나 아니야?",
+        "나 돈 주고",
+        "머리도 했는데?"
+      ],
+      "keyword": "머리",
+      "action": "낮은 쪽머리와 베일이 살짝 기울어지며 웃음이 잠깐 통함"
+    },
+    {
+      "id": "t1_10",
+      "speaker": "진아",
+      "voice_name": "은경",
+      "text": "너한텐 기사님 하나. 나한텐 폰이 쫙 올라오더라.",
+      "start": 24.86,
+      "end": 28.55,
+      "gap_after": 0.12,
+      "emotion": "normal",
+      "intensity": 0.55,
+      "tempo": 1.12,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "너한텐 기사님 하나.",
+        "나한텐 폰이",
+        "쫙 올라오더라."
+      ],
+      "keyword": "나한텐",
+      "action": "세 개 렌즈가 같은 쪽을 겨누고 친구 시선으로 복귀"
+    },
+    {
+      "id": "t1_11",
+      "speaker": "소연",
+      "voice_name": "희수",
+      "text": "받는 거 찍어 주려고 그랬겠지.",
+      "start": 28.67,
+      "end": 31.1,
+      "gap_after": 0.12,
+      "emotion": "normal",
+      "intensity": 0.5,
+      "tempo": 1.1,
+      "pitch": 0,
+      "subtitle_chunks": [
+        "받는 거 찍어 주려고",
+        "그랬겠지."
+      ],
+      "keyword": "찍어",
+      "action": "프레임 양쪽 가장자리의 얼굴과 빈 공간에 붙음"
+    },
+    {
+      "id": "t1_12",
+      "speaker": "진아",
+      "voice_name": "은경",
+      "text": "나도 그랬어. 네 동생이 이거 보여 주기 전까진.",
+      "start": 31.22,
+      "end": 34.79,
+      "gap_after": 0.12,
+      "emotion": "tonedown",
+      "intensity": 0.6,
+      "tempo": 1.08,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "나도 그랬어.",
+        "네 동생이 이거",
+        "보여 주기 전까진."
+      ],
+      "keyword": "이거",
+      "action": "진아가 폰을 내밀고 메시지 한 개만 직접 보여줌"
+    },
+    {
+      "id": "t1_13",
+      "speaker": "소연",
+      "voice_name": "희수",
+      "text": "영상 끄지 마세요? 누가 이걸 보냈어?",
+      "start": 34.91,
+      "end": 37.64,
+      "gap_after": 0.4,
+      "emotion": "toneup",
+      "intensity": 0.55,
+      "tempo": 1.1,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "영상 끄지 마세요?",
+        "누가 이걸 보냈어?"
+      ],
+      "keyword": "영상",
+      "action": "폰이 화면 밖으로 빠짐. 신부 얼굴에서 글을 읽으며 입술이 멈춤"
+    },
+    {
+      "id": "t1_14",
+      "speaker": "진아",
+      "voice_name": "은경",
+      "text": "민수. 내가 부케 받으면 거기서 무릎 꿇으려고.",
+      "start": 38.04,
+      "end": 41.4,
+      "gap_after": 0.12,
+      "emotion": "tonedown",
+      "intensity": 0.65,
+      "tempo": 1.07,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "민수.",
+        "내가 부케 받으면",
+        "거기서 무릎 꿇으려고."
+      ],
+      "keyword": "무릎",
+      "action": "친구는 신부만 보고 담담하게 말함. 가상의 공개 청혼을 재연하지 않는다"
+    },
+    {
+      "id": "t1_15",
+      "speaker": "소연",
+      "voice_name": "희수",
+      "text": "잠깐. 내 결혼식에서? 나한텐 말도 안 했는데?",
+      "start": 41.52,
+      "end": 44.84,
+      "gap_after": 0.12,
+      "emotion": "angry",
+      "intensity": 0.62,
+      "tempo": 1.14,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "잠깐. 내 결혼식에서?",
+        "나한텐 말도 안 했는데?"
+      ],
+      "keyword": "내 결혼식",
+      "action": "베일 옆선의 반 박자 정지 후 신부 눈이 커진다"
+    },
+    {
+      "id": "t1_16",
+      "speaker": "진아",
+      "voice_name": "은경",
+      "text": "나한테도. 싫으면, 거기서 다 듣게 말하라고?",
+      "start": 44.96,
+      "end": 48.14,
+      "gap_after": 0.12,
+      "emotion": "tonedown",
+      "intensity": 0.65,
+      "tempo": 1.1,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "나한테도. 싫으면,",
+        "거기서 다 듣게",
+        "말하라고?"
+      ],
+      "keyword": "다 듣게",
+      "action": "정면의 턱에서 한 발 옆으로; 관객 쪽을 보지 않는다"
+    },
+    {
+      "id": "t1_17",
+      "speaker": "소연",
+      "voice_name": "희수",
+      "text": "꽃 하나 받는데 식을 두 번 할 뻔했네.",
+      "start": 48.26,
+      "end": 50.96,
+      "gap_after": 0.12,
+      "emotion": "happy",
+      "intensity": 0.45,
+      "tempo": 1.11,
+      "pitch": 0,
+      "subtitle_chunks": [
+        "꽃 하나 받는데",
+        "식을 두 번 할 뻔했네."
+      ],
+      "keyword": "두 번",
+      "action": "두 사람이 동시에 연회장 문을 흘끔, 없는 두 번째 주례석"
+    },
+    {
+      "id": "t1_18",
+      "speaker": "진아",
+      "voice_name": "은경",
+      "text": "근데 너. 그건 왜 자꾸 숨겨?",
+      "start": 51.08,
+      "end": 52.9,
+      "gap_after": 0.12,
+      "emotion": "normal",
+      "intensity": 0.55,
+      "tempo": 1.1,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "근데 너.",
+        "그건 왜 자꾸 숨겨?"
+      ],
+      "keyword": "숨겨",
+      "action": "치맛자락 아래 보이는 와인색 리본 쪽으로 시선이 꺾인다"
+    },
+    {
+      "id": "t1_19",
+      "speaker": "소연",
+      "voice_name": "희수",
+      "text": "이거? 다시 던져?",
+      "start": 53.02,
+      "end": 54.29,
+      "gap_after": 0.12,
+      "emotion": "toneup",
+      "intensity": 0.4,
+      "tempo": 1.05,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "이거?",
+        "다시 던져?"
+      ],
+      "keyword": "다시",
+      "action": "신부의 팔이 던질 것처럼 올라왔다가 멈춤"
+    },
+    {
+      "id": "t1_20",
+      "speaker": "진아",
+      "voice_name": "은경",
+      "text": "아니. 손으로 줘.",
+      "start": 54.41,
+      "end": 55.8,
+      "gap_after": 0.17,
+      "emotion": "tonedown",
+      "intensity": 0.45,
+      "tempo": 1.05,
+      "pitch": 0,
+      "subtitle_chunks": [
+        "아니.",
+        "손으로 줘."
+      ],
+      "keyword": "손으로",
+      "action": "둘의 손이 같은 줄기를 번갈아 잡음. 리본만 한 번 더 흔들리고 끝"
+    }
+  ],
+  "shots": [
+    {
+      "id": "T1S01",
+      "line_id": "t1_01",
+      "plate": "A01",
+      "start": 0.0,
+      "end": 1.73,
+      "focus": [
+        0.43,
+        0.36
+      ],
+      "move": "신부의 눈에서 꽃으로 시선만 살짝 내림",
+      "keyword": "일부러"
+    },
+    {
+      "id": "T1S02",
+      "line_id": "t1_02",
+      "plate": "A02",
+      "start": 1.73,
+      "end": 3.75,
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "역숏 안쪽 슬라이드, 어깨 바깥으로 모아 뒀던 손",
+      "keyword": "손 뒤로"
+    },
+    {
+      "id": "T1S03",
+      "line_id": "t1_03",
+      "plate": "A01",
+      "start": 3.75,
+      "end": 5.44,
+      "focus": [
+        0.43,
+        0.36
+      ],
+      "move": "말이 먼저, 구두와 꽃으로 떨어지는 매치컷",
+      "keyword": "구두"
+    },
+    {
+      "id": "T1S04",
+      "line_id": "t1_03",
+      "plate": "A03",
+      "start": 5.44,
+      "end": 6.93,
+      "focus": [
+        0.47,
+        0.52
+      ],
+      "move": "말이 먼저, 구두와 꽃으로 떨어지는 매치컷",
+      "keyword": "구두"
+    },
+    {
+      "id": "T1S05",
+      "line_id": "t1_04",
+      "plate": "A04",
+      "start": 6.93,
+      "end": 8.75,
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "move": "꽃대와 리본이 반대 방향으로 흔들림",
+      "keyword": "꺾였어"
+    },
+    {
+      "id": "T1S06",
+      "line_id": "t1_05",
+      "plate": "A06",
+      "start": 8.75,
+      "end": 11.03,
+      "focus": [
+        0.45,
+        0.37
+      ],
+      "move": "신부가 고개를 들자 구겨진 같은 꽃으로 눈이 꽂힌다",
+      "keyword": "두 군데"
+    },
+    {
+      "id": "T1S07",
+      "line_id": "t1_05",
+      "plate": "A04",
+      "start": 11.03,
+      "end": 13.05,
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "move": "신부가 고개를 들자 구겨진 같은 꽃으로 눈이 꽂힌다",
+      "keyword": "두 군데"
+    },
+    {
+      "id": "T1S08",
+      "line_id": "t1_06",
+      "plate": "A02",
+      "start": 13.05,
+      "end": 15.67,
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "주머니에서 손이 나와도 꽃은 못 받음",
+      "keyword": "갖고 싶어"
+    },
+    {
+      "id": "T1S09",
+      "line_id": "t1_07",
+      "plate": "A05",
+      "start": 15.67,
+      "end": 18.49,
+      "focus": [
+        0.45,
+        0.4
+      ],
+      "move": "신부가 보여주는 반걸음, 구두가 문턱에서 멈춤",
+      "keyword": "뒤로"
+    },
+    {
+      "id": "T1S10",
+      "line_id": "t1_08",
+      "plate": "A09",
+      "start": 18.49,
+      "end": 20.27,
+      "focus": [
+        0.44,
+        0.37
+      ],
+      "move": "안쪽 문으로 도는 시선과 예식장 하객들의 폰 뒷면",
+      "keyword": "어디"
+    },
+    {
+      "id": "T1S11",
+      "line_id": "t1_08",
+      "plate": "A07",
+      "start": 20.27,
+      "end": 21.84,
+      "focus": [
+        0.44,
+        0.41
+      ],
+      "move": "안쪽 문으로 도는 시선과 예식장 하객들의 폰 뒷면",
+      "keyword": "어디"
+    },
+    {
+      "id": "T1S12",
+      "line_id": "t1_09",
+      "plate": "A06",
+      "start": 21.84,
+      "end": 24.86,
+      "focus": [
+        0.45,
+        0.37
+      ],
+      "move": "낮은 쪽머리와 베일이 살짝 기울어지며 웃음이 잠깐 통함",
+      "keyword": "머리"
+    },
+    {
+      "id": "T1S13",
+      "line_id": "t1_10",
+      "plate": "A07",
+      "start": 24.86,
+      "end": 26.88,
+      "focus": [
+        0.44,
+        0.41
+      ],
+      "move": "세 개 렌즈가 같은 쪽을 겨누고 친구 시선으로 복귀",
+      "keyword": "나한텐"
+    },
+    {
+      "id": "T1S14",
+      "line_id": "t1_10",
+      "plate": "A09",
+      "start": 26.88,
+      "end": 28.67,
+      "focus": [
+        0.44,
+        0.37
+      ],
+      "move": "세 개 렌즈가 같은 쪽을 겨누고 친구 시선으로 복귀",
+      "keyword": "나한텐"
+    },
+    {
+      "id": "T1S15",
+      "line_id": "t1_11",
+      "plate": "A10",
+      "start": 28.67,
+      "end": 31.22,
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "프레임 양쪽 가장자리의 얼굴과 빈 공간에 붙음",
+      "keyword": "찍어"
+    },
+    {
+      "id": "T1S16",
+      "line_id": "t1_12",
+      "plate": "A02",
+      "start": 31.22,
+      "end": 33.33,
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "진아가 폰을 내밀고 메시지 한 개만 직접 보여줌",
+      "keyword": "이거"
+    },
+    {
+      "id": "T1S17",
+      "line_id": "t1_12",
+      "plate": "A08",
+      "start": 33.33,
+      "end": 34.91,
+      "focus": [
+        0.46,
+        0.46
+      ],
+      "move": "진아가 폰을 내밀고 메시지 한 개만 직접 보여줌",
+      "keyword": "이거",
+      "insert": {
+        "kind": "fictional_group_message",
+        "text": [
+          "진아가 부케 받으면",
+          "영상 끄지 마세요"
+        ],
+        "sender": null,
+        "note": "화면에 발신자는 나오지 않는다. 무지 폰에만 후반 합성, 스포일러/실제 서비스 로고 없음. 1.58초."
+      }
+    },
+    {
+      "id": "T1S18",
+      "line_id": "t1_13",
+      "plate": "A10",
+      "start": 34.91,
+      "end": 38.04,
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "폰이 화면 밖으로 빠짐. 신부 얼굴에서 글을 읽으며 입술이 멈춤",
+      "keyword": "영상"
+    },
+    {
+      "id": "T1S19",
+      "line_id": "t1_14",
+      "plate": "A09",
+      "start": 38.04,
+      "end": 39.88,
+      "focus": [
+        0.44,
+        0.37
+      ],
+      "move": "친구는 신부만 보고 담담하게 말함. 가상의 공개 청혼을 재연하지 않는다",
+      "keyword": "무릎"
+    },
+    {
+      "id": "T1S20",
+      "line_id": "t1_14",
+      "plate": "A05",
+      "start": 39.88,
+      "end": 41.52,
+      "focus": [
+        0.45,
+        0.4
+      ],
+      "move": "친구는 신부만 보고 담담하게 말함. 가상의 공개 청혼을 재연하지 않는다",
+      "keyword": "무릎"
+    },
+    {
+      "id": "T1S21",
+      "line_id": "t1_15",
+      "plate": "A06",
+      "start": 41.52,
+      "end": 43.34,
+      "focus": [
+        0.45,
+        0.37
+      ],
+      "move": "베일 옆선의 반 박자 정지 후 신부 눈이 커진다",
+      "keyword": "내 결혼식"
+    },
+    {
+      "id": "T1S22",
+      "line_id": "t1_15",
+      "plate": "A10",
+      "start": 43.34,
+      "end": 44.96,
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "베일 옆선의 반 박자 정지 후 신부 눈이 커진다",
+      "keyword": "내 결혼식"
+    },
+    {
+      "id": "T1S23",
+      "line_id": "t1_16",
+      "plate": "A09",
+      "start": 44.96,
+      "end": 46.71,
+      "focus": [
+        0.44,
+        0.37
+      ],
+      "move": "정면의 턱에서 한 발 옆으로; 관객 쪽을 보지 않는다",
+      "keyword": "다 듣게"
+    },
+    {
+      "id": "T1S24",
+      "line_id": "t1_16",
+      "plate": "A02",
+      "start": 46.71,
+      "end": 48.26,
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "정면의 턱에서 한 발 옆으로; 관객 쪽을 보지 않는다",
+      "keyword": "다 듣게"
+    },
+    {
+      "id": "T1S25",
+      "line_id": "t1_17",
+      "plate": "A05",
+      "start": 48.26,
+      "end": 51.08,
+      "focus": [
+        0.45,
+        0.4
+      ],
+      "move": "두 사람이 동시에 연회장 문을 흘끔, 없는 두 번째 주례석",
+      "keyword": "두 번"
+    },
+    {
+      "id": "T1S26",
+      "line_id": "t1_18",
+      "plate": "A11",
+      "start": 51.08,
+      "end": 53.02,
+      "focus": [
+        0.43,
+        0.55
+      ],
+      "move": "치맛자락 아래 보이는 와인색 리본 쪽으로 시선이 꺾인다",
+      "keyword": "숨겨"
+    },
+    {
+      "id": "T1S27",
+      "line_id": "t1_19",
+      "plate": "A01",
+      "start": 53.02,
+      "end": 54.41,
+      "focus": [
+        0.43,
+        0.36
+      ],
+      "move": "신부의 팔이 던질 것처럼 올라왔다가 멈춤",
+      "keyword": "다시"
+    },
+    {
+      "id": "T1S28",
+      "line_id": "t1_20",
+      "plate": "A12",
+      "start": 54.41,
+      "end": 55.97,
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "move": "둘의 손이 같은 줄기를 번갈아 잡음. 리본만 한 번 더 흔들리고 끝",
+      "keyword": "손으로"
+    }
+  ],
+  "sfx": [
+    {
+      "time": 0.21,
+      "line_id": "t1_01",
+      "cue": "부케 포장지 낮은 마찰"
+    },
+    {
+      "time": 1.97,
+      "line_id": "t1_02",
+      "cue": "블레이저 솔기 스침"
+    },
+    {
+      "time": 4.13,
+      "line_id": "t1_03",
+      "cue": "구두 멎음"
+    },
+    {
+      "time": 5.72,
+      "line_id": "t1_03",
+      "cue": "꽃송이 카펫에 툭"
+    },
+    {
+      "time": 7.15,
+      "line_id": "t1_04",
+      "cue": "리본 사이 손가락 스침"
+    },
+    {
+      "time": 9.27,
+      "line_id": "t1_05",
+      "cue": "머리빗핀 달각"
+    },
+    {
+      "time": 11.42,
+      "line_id": "t1_05",
+      "cue": "접힌 종이 사각"
+    },
+    {
+      "time": 13.36,
+      "line_id": "t1_06",
+      "cue": "손바닥 천 스침"
+    },
+    {
+      "time": 16.01,
+      "line_id": "t1_07",
+      "cue": "구두 한 발 뒤로 끌림"
+    },
+    {
+      "time": 18.89,
+      "line_id": "t1_08",
+      "cue": "문고리 덜걱"
+    },
+    {
+      "time": 20.57,
+      "line_id": "t1_08",
+      "cue": "연회장 접시 옅게"
+    },
+    {
+      "time": 22.2,
+      "line_id": "t1_09",
+      "cue": "베일망 어깨 쓸림"
+    },
+    {
+      "time": 25.32,
+      "line_id": "t1_10",
+      "cue": "카메라 셔터"
+    },
+    {
+      "time": 27.22,
+      "line_id": "t1_10",
+      "cue": "폰 케이스 손에 착"
+    },
+    {
+      "time": 28.98,
+      "line_id": "t1_11",
+      "cue": "연회장 손님 먼 웃음"
+    },
+    {
+      "time": 31.66,
+      "line_id": "t1_12",
+      "cue": "옷주머니 바스락"
+    },
+    {
+      "time": 33.51,
+      "line_id": "t1_12",
+      "cue": "폰을 손바닥에 얹음"
+    },
+    {
+      "time": 35.29,
+      "line_id": "t1_13",
+      "cue": "화면 터치 손끝 톡"
+    },
+    {
+      "time": 38.46,
+      "line_id": "t1_14",
+      "cue": "복도 문 닫히는 낮은 소리"
+    },
+    {
+      "time": 40.2,
+      "line_id": "t1_14",
+      "cue": "재킷 소매"
+    },
+    {
+      "time": 41.93,
+      "line_id": "t1_15",
+      "cue": "신부 구두 앞으로 탁"
+    },
+    {
+      "time": 43.65,
+      "line_id": "t1_15",
+      "cue": "치맛단 마찰"
+    },
+    {
+      "time": 45.36,
+      "line_id": "t1_16",
+      "cue": "반지 낀 손으로 줄기 쥠"
+    },
+    {
+      "time": 47.01,
+      "line_id": "t1_16",
+      "cue": "먼 금속 식기"
+    },
+    {
+      "time": 48.6,
+      "line_id": "t1_17",
+      "cue": "연회장 종소리 흐리게"
+    },
+    {
+      "time": 51.31,
+      "line_id": "t1_18",
+      "cue": "리본 치맛자락에 끌림"
+    },
+    {
+      "time": 53.19,
+      "line_id": "t1_19",
+      "cue": "꽃 포장 부스럭"
+    },
+    {
+      "time": 54.6,
+      "line_id": "t1_20",
+      "cue": "꽃대 손바뀜"
+    },
+    {
+      "time": 55.38,
+      "line_id": "t1_20",
+      "cue": "리본 끝 슥"
+    }
+  ]
+}

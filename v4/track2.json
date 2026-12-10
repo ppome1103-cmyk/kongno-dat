@@ -1,0 +1,888 @@
+{
+  "version": "direction 1.0",
+  "track": 2,
+  "title": "뒤통수 감정사",
+  "duration": 52.08,
+  "timing_note": "대화 리허설용 편집 목표. 실제 단어/자막은 트리밍한 Typecast word timestamps 기준. 턴 사이 0.08~0.20초, 1편 반전 직전만 0.4초. 모든 인물 및 상황은 허구.",
+  "plates": [
+    {
+      "id": "B01",
+      "description": "거울 너머 바짝 붙은 서리의 정면. 억지로 뜬 무거운 눈꺼풀. 왼볼 삼각 점 세 개, 삐뚤게 솟은 앞머리, 안경 없음.",
+      "art_key": "extreme close-up over sea-green pinstripe cape"
+    },
+    {
+      "id": "B02",
+      "description": "턱을 접고 턱밑에 사각 그늘 만든 서리. 미술 감정사처럼 심각한 사선 시선, 지나치게 젖혀진 검지 하나. 큰 산호색 손거울 테두리.",
+      "art_key": "fake art critic and round coral hand mirror"
+    },
+    {
+      "id": "B03",
+      "description": "뒷머리가 둥근 산호색 손거울 안에 잡힘. 짧고 검은 머리 끝 뒤로 같은 갈고리 가닥. 낡은 미용실 의자, 본인 뒷모습 외 다른 얼굴 없음.",
+      "art_key": "occiput framed in coral mirror"
+    },
+    {
+      "id": "B04",
+      "description": "거울이 빙글 돌고 서리가 눈으로 따라감. 눈동자 새까만 점, 가슴까지 보이는 세로 구도. 녹색 줄무늬 커트보.",
+      "art_key": "mirror arcs leftward in lived-in salon"
+    },
+    {
+      "id": "B05",
+      "description": "거울 속을 들여다보려고 커트보째 의자 앞으로 오리처럼 몸을 내민 서리. 가게 벽 타일, 무광 집게와 말린 수건.",
+      "art_key": "craning, brow creased; comic foreshortening"
+    },
+    {
+      "id": "B06",
+      "description": "산호 테의 거울 면에 붙은 검은 짧은 머리카락 한 가닥이 목덜미 윤곽에 맞물려 꼬리로 보임. 엄지나 화살표 없음; 후반 한 올 레이어용 깨끗한 면.",
+      "art_key": "one thin clipping on glass aligned with nape"
+    },
+    {
+      "id": "B07",
+      "description": "스타일리스트 팔소매와 검지 한 개가 거울 면의 짧은 머리카락을 바깥으로 밀어냄. 서리 귀와 넋 잃은 표정은 배경. 다른 사람 얼굴 금지.",
+      "art_key": "anonymous sleeve wiping glass; protagonist deflates"
+    },
+    {
+      "id": "B08",
+      "description": "산호색 거울 옆 낮은 선반. 접어둔 누런 사각 안경 한 개와 짧은 검은 빗, 끝 접힌 수건. 머리 뒤로 숨지 않게.",
+      "art_key": "ochre chunky glasses folded on left shelf"
+    },
+    {
+      "id": "B09",
+      "description": "샴푸대 플래시백. 의자에 젖혀진 검은 머리와 오른손으로 벗어 선반에 안경을 놓는 서리. 물방울은 점묘. 안경 중복 없음.",
+      "art_key": "shampoo sink, folded towel, placing spectacles aside"
+    },
+    {
+      "id": "B10",
+      "description": "근시 주관숏: 살구색 타원 한 덩이, 굵은 탄색 머리 덩이, 산호 테의 둥근 손거울. 종이 섬유/잉크 알갱이는 선명, 번들거리는 그라디언트 금지.",
+      "art_key": "two rough cut paper blobs in a coral mirror"
+    },
+    {
+      "id": "B11",
+      "description": "안경을 다시 쓴 서리. 두꺼운 누런 사각테와 동그란 산호 거울 형태가 명료하게 대조된다. 점 세 개, 잔뜩 진지해진 입매.",
+      "art_key": "crisp second inspection, glasses finally on"
+    },
+    {
+      "id": "B12",
+      "description": "거울 정면, 한 손으로 자기 앞머리를 가리키면서 비로소 진심인 가로눈. 마리오네트처럼 굳었던 어깨가 풀림. 눈썹 위 사각 앞머리, 둥근 거울은 아래에서 내려간다.",
+      "art_key": "signature deadpan front view, points at her own fringe"
+    }
+  ],
+  "lines": [
+    {
+      "id": "t2_01",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "뒤통수 보여 주면, 너네 뭘 봐?",
+      "start": 0.0,
+      "end": 2.33,
+      "gap_after": 0.12,
+      "emotion": "toneup",
+      "intensity": 0.7,
+      "tempo": 1.13,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "뒤통수 보여 주면,",
+        "너네 뭘 봐?"
+      ],
+      "keyword": "뒤통수",
+      "action": "고개는 정면이고 눈만 커진다. 화면 밖에 들이민 거울"
+    },
+    {
+      "id": "t2_02",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "난 일단 턱을 딱 당겨. 뭘 좀 아는 사람처럼.",
+      "start": 2.45,
+      "end": 5.46,
+      "gap_after": 0.12,
+      "emotion": "normal",
+      "intensity": 0.65,
+      "tempo": 1.12,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "난 일단 턱을 딱 당겨.",
+        "뭘 좀 아는 사람처럼."
+      ],
+      "keyword": "턱",
+      "action": "턱을 당기는 3단 변형, 어깨선이 뒤늦게 따라감"
+    },
+    {
+      "id": "t2_03",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "왼쪽 한 번. 오른쪽 한 번. 음.",
+      "start": 5.58,
+      "end": 7.76,
+      "gap_after": 0.12,
+      "emotion": "tonedown",
+      "intensity": 0.5,
+      "tempo": 1.08,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "왼쪽 한 번.",
+        "오른쪽 한 번. 음."
+      ],
+      "keyword": "왼쪽",
+      "action": "거울 축이 왼쪽-오른쪽. 눈동자만 반 프레임 늦게 돌아옴"
+    },
+    {
+      "id": "t2_04",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "근데 그 뒤통수, 나도 오늘 처음 뵙거든.",
+      "start": 7.88,
+      "end": 10.89,
+      "gap_after": 0.12,
+      "emotion": "normal",
+      "intensity": 0.57,
+      "tempo": 1.1,
+      "pitch": 0,
+      "subtitle_chunks": [
+        "근데 그 뒤통수,",
+        "나도 오늘 처음 뵙거든."
+      ],
+      "keyword": "처음",
+      "action": "자기 뒷머리 역숏 뒤 낯선 사람에게 인사하듯 정중한 눈"
+    },
+    {
+      "id": "t2_05",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "어제 거랑 뭐가 다른지 내가 어떻게 알아?",
+      "start": 11.01,
+      "end": 14.04,
+      "gap_after": 0.12,
+      "emotion": "angry",
+      "intensity": 0.45,
+      "tempo": 1.13,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "어제 거랑 뭐가 다른지",
+        "내가 어떻게 알아?"
+      ],
+      "keyword": "어제",
+      "action": "같은 뒤통수를 더 가까이 봐도 새 정보가 없다"
+    },
+    {
+      "id": "t2_06",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "거울을 또 한 바퀴 돌려 주셔. 뭐 놓쳤나?",
+      "start": 14.16,
+      "end": 17.14,
+      "gap_after": 0.12,
+      "emotion": "toneup",
+      "intensity": 0.67,
+      "tempo": 1.13,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "거울을 또 한 바퀴",
+        "돌려 주셔.",
+        "뭐 놓쳤나?"
+      ],
+      "keyword": "한 바퀴",
+      "action": "거울 테가 화면을 가로질러 2단 회전; 흘끗 옆눈"
+    },
+    {
+      "id": "t2_07",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "그래서 오늘은 진짜 열심히 봤어.",
+      "start": 17.26,
+      "end": 19.88,
+      "gap_after": 0.12,
+      "emotion": "tonedown",
+      "intensity": 0.55,
+      "tempo": 1.07,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "그래서 오늘은 진짜",
+        "열심히 봤어."
+      ],
+      "keyword": "열심히",
+      "action": "줄무늬 커트보가 부풀고 상체가 앞으로 기울어짐"
+    },
+    {
+      "id": "t2_08",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "목덜미에 삐죽, 꼬리 한 가닥. 드디어 찾았다.",
+      "start": 20.0,
+      "end": 23.22,
+      "gap_after": 0.12,
+      "emotion": "happy",
+      "intensity": 0.67,
+      "tempo": 1.13,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "목덜미에 삐죽,",
+        "꼬리 한 가닥.",
+        "드디어 찾았다."
+      ],
+      "keyword": "한 가닥",
+      "action": "목덜미 꼬리 같은 가닥 발견. 탐정처럼 한 번 미간 모으기"
+    },
+    {
+      "id": "t2_09",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "원장님, 저 꼬리만 좀… 하는데,",
+      "start": 23.34,
+      "end": 25.47,
+      "gap_after": 0.12,
+      "emotion": "toneup",
+      "intensity": 0.5,
+      "tempo": 1.08,
+      "pitch": 0,
+      "subtitle_chunks": [
+        "원장님, 저 꼬리만 좀…",
+        "하는데,"
+      ],
+      "keyword": "꼬리",
+      "action": "작게 손가락이 가닥 바로 앞에서 멈춤"
+    },
+    {
+      "id": "t2_10",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "손가락으로 슥 닦으셔. 거울에 붙은 머리카락이야.",
+      "start": 25.59,
+      "end": 29.24,
+      "gap_after": 0.12,
+      "emotion": "normal",
+      "intensity": 0.66,
+      "tempo": 1.12,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "손가락으로 슥 닦으셔.",
+        "거울에 붙은",
+        "머리카락이야."
+      ],
+      "keyword": "거울에",
+      "action": "거울 위 클리핑만 옆으로 사라짐; 눈이 한 줄로 납작해짐"
+    },
+    {
+      "id": "t2_11",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "그 옆에 누런 네모도 보여. 어? 저거 내 안경인데.",
+      "start": 29.36,
+      "end": 32.89,
+      "gap_after": 0.12,
+      "emotion": "toneup",
+      "intensity": 0.75,
+      "tempo": 1.12,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "그 옆에",
+        "누런 네모도 보여.",
+        "어? 저거 내 안경인데."
+      ],
+      "keyword": "안경",
+      "action": "렌즈가 아니라 선반의 누런 안경으로 초점 이동"
+    },
+    {
+      "id": "t2_12",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "나 샴푸할 때 안경 벗었잖아.",
+      "start": 33.01,
+      "end": 35.39,
+      "gap_after": 0.12,
+      "emotion": "tonedown",
+      "intensity": 0.55,
+      "tempo": 1.09,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "나 샴푸할 때",
+        "안경 벗었잖아."
+      ],
+      "keyword": "샴푸",
+      "action": "면수건 아래 물방울과 안경 다리 접는 회상 한 번"
+    },
+    {
+      "id": "t2_13",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "방금까지 구경한 거, 살구색 동그라미 하나야.",
+      "start": 35.51,
+      "end": 39.07,
+      "gap_after": 0.12,
+      "emotion": "normal",
+      "intensity": 0.58,
+      "tempo": 1.12,
+      "pitch": 0,
+      "subtitle_chunks": [
+        "방금까지 구경한 거,",
+        "살구색 동그라미 하나야."
+      ],
+      "keyword": "동그라미",
+      "action": "종이 살구색 원이 화면을 채우고 산호색 원 테가 드러남"
+    },
+    {
+      "id": "t2_14",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "안경 쓰고 다시 봤지. 와, 되게 선명해.",
+      "start": 39.19,
+      "end": 42.03,
+      "gap_after": 0.12,
+      "emotion": "happy",
+      "intensity": 0.64,
+      "tempo": 1.1,
+      "pitch": 1,
+      "subtitle_chunks": [
+        "안경 쓰고 다시 봤지.",
+        "와, 되게 선명해."
+      ],
+      "keyword": "선명해",
+      "action": "안경 다리 귀에 딱. 뒷머리 윤곽과 빗살이 동시에 선명해짐"
+    },
+    {
+      "id": "t2_15",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "근데 선명하게 봐도, 잘 자른 건진 모르겠어.",
+      "start": 42.15,
+      "end": 45.59,
+      "gap_after": 0.12,
+      "emotion": "tonedown",
+      "intensity": 0.66,
+      "tempo": 1.09,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "근데 선명하게 봐도,",
+        "잘 자른 건진 모르겠어."
+      ],
+      "keyword": "모르겠어",
+      "action": "안경 쓴 선명한 무표정 유지, 눈만 옆으로 움직인다."
+    },
+    {
+      "id": "t2_16",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "거울이 앞으로 오길래 딱 한마디 했어.",
+      "start": 45.71,
+      "end": 48.63,
+      "gap_after": 0.12,
+      "emotion": "normal",
+      "intensity": 0.58,
+      "tempo": 1.13,
+      "pitch": 0,
+      "subtitle_chunks": [
+        "거울이 앞으로 오길래",
+        "딱 한마디 했어."
+      ],
+      "keyword": "앞으로",
+      "action": "거울이 내려가며 앞머리와 눈의 수평이 일치"
+    },
+    {
+      "id": "t2_17",
+      "speaker": "모서리",
+      "voice_name": "다은",
+      "text": "앞머리는 제가 볼게요. 여긴 제 담당이에요.",
+      "start": 48.75,
+      "end": 51.91,
+      "gap_after": 0.17,
+      "emotion": "happy",
+      "intensity": 0.45,
+      "tempo": 1.1,
+      "pitch": -1,
+      "subtitle_chunks": [
+        "앞머리는 제가 볼게요.",
+        "여긴 제 담당이에요."
+      ],
+      "keyword": "제 담당",
+      "action": "앞머리를 자기 손으로 콕, 눈으로 렌즈를 한 번 봄. 거울 테가 아래에서 닫히며 처음에 연결"
+    }
+  ],
+  "shots": [
+    {
+      "id": "T2S01",
+      "line_id": "t2_01",
+      "plate": "B01",
+      "start": 0.0,
+      "end": 2.45,
+      "focus": [
+        0.45,
+        0.38
+      ],
+      "move": "고개는 정면이고 눈만 커진다. 화면 밖에 들이민 거울",
+      "keyword": "뒤통수"
+    },
+    {
+      "id": "T2S02",
+      "line_id": "t2_02",
+      "plate": "B02",
+      "start": 2.45,
+      "end": 5.58,
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "턱을 당기는 3단 변형, 어깨선이 뒤늦게 따라감",
+      "keyword": "턱"
+    },
+    {
+      "id": "T2S03",
+      "line_id": "t2_03",
+      "plate": "B04",
+      "start": 5.58,
+      "end": 7.88,
+      "focus": [
+        0.43,
+        0.42
+      ],
+      "move": "거울 축이 왼쪽-오른쪽. 눈동자만 반 프레임 늦게 돌아옴",
+      "keyword": "왼쪽"
+    },
+    {
+      "id": "T2S04",
+      "line_id": "t2_04",
+      "plate": "B03",
+      "start": 7.88,
+      "end": 9.54,
+      "focus": [
+        0.45,
+        0.43
+      ],
+      "move": "자기 뒷머리 역숏 뒤 낯선 사람에게 인사하듯 정중한 눈",
+      "keyword": "처음"
+    },
+    {
+      "id": "T2S05",
+      "line_id": "t2_04",
+      "plate": "B01",
+      "start": 9.54,
+      "end": 11.01,
+      "focus": [
+        0.45,
+        0.38
+      ],
+      "move": "자기 뒷머리 역숏 뒤 낯선 사람에게 인사하듯 정중한 눈",
+      "keyword": "처음"
+    },
+    {
+      "id": "T2S06",
+      "line_id": "t2_05",
+      "plate": "B03",
+      "start": 11.01,
+      "end": 12.68,
+      "focus": [
+        0.45,
+        0.43
+      ],
+      "move": "같은 뒤통수를 더 가까이 봐도 새 정보가 없다",
+      "keyword": "어제"
+    },
+    {
+      "id": "T2S07",
+      "line_id": "t2_05",
+      "plate": "B05",
+      "start": 12.68,
+      "end": 14.16,
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "같은 뒤통수를 더 가까이 봐도 새 정보가 없다",
+      "keyword": "어제"
+    },
+    {
+      "id": "T2S08",
+      "line_id": "t2_06",
+      "plate": "B04",
+      "start": 14.16,
+      "end": 15.8,
+      "focus": [
+        0.43,
+        0.42
+      ],
+      "move": "거울 테가 화면을 가로질러 2단 회전; 흘끗 옆눈",
+      "keyword": "한 바퀴"
+    },
+    {
+      "id": "T2S09",
+      "line_id": "t2_06",
+      "plate": "B02",
+      "start": 15.8,
+      "end": 17.26,
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "거울 테가 화면을 가로질러 2단 회전; 흘끗 옆눈",
+      "keyword": "한 바퀴"
+    },
+    {
+      "id": "T2S10",
+      "line_id": "t2_07",
+      "plate": "B05",
+      "start": 17.26,
+      "end": 20.0,
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "줄무늬 커트보가 부풀고 상체가 앞으로 기울어짐",
+      "keyword": "열심히"
+    },
+    {
+      "id": "T2S11",
+      "line_id": "t2_08",
+      "plate": "B06",
+      "start": 20.0,
+      "end": 21.77,
+      "focus": [
+        0.46,
+        0.46
+      ],
+      "move": "목덜미 꼬리 같은 가닥 발견. 탐정처럼 한 번 미간 모으기",
+      "keyword": "한 가닥"
+    },
+    {
+      "id": "T2S12",
+      "line_id": "t2_08",
+      "plate": "B02",
+      "start": 21.77,
+      "end": 23.34,
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "목덜미 꼬리 같은 가닥 발견. 탐정처럼 한 번 미간 모으기",
+      "keyword": "한 가닥"
+    },
+    {
+      "id": "T2S13",
+      "line_id": "t2_09",
+      "plate": "B06",
+      "start": 23.34,
+      "end": 25.59,
+      "focus": [
+        0.46,
+        0.46
+      ],
+      "move": "작게 손가락이 가닥 바로 앞에서 멈춤",
+      "keyword": "꼬리"
+    },
+    {
+      "id": "T2S14",
+      "line_id": "t2_10",
+      "plate": "B07",
+      "start": 25.59,
+      "end": 27.59,
+      "focus": [
+        0.43,
+        0.46
+      ],
+      "move": "거울 위 클리핑만 옆으로 사라짐; 눈이 한 줄로 납작해짐",
+      "keyword": "거울에"
+    },
+    {
+      "id": "T2S15",
+      "line_id": "t2_10",
+      "plate": "B01",
+      "start": 27.59,
+      "end": 29.36,
+      "focus": [
+        0.45,
+        0.38
+      ],
+      "move": "거울 위 클리핑만 옆으로 사라짐; 눈이 한 줄로 납작해짐",
+      "keyword": "거울에"
+    },
+    {
+      "id": "T2S16",
+      "line_id": "t2_11",
+      "plate": "B08",
+      "start": 29.36,
+      "end": 31.29,
+      "focus": [
+        0.44,
+        0.47
+      ],
+      "move": "렌즈가 아니라 선반의 누런 안경으로 초점 이동",
+      "keyword": "안경"
+    },
+    {
+      "id": "T2S17",
+      "line_id": "t2_11",
+      "plate": "B05",
+      "start": 31.29,
+      "end": 33.01,
+      "focus": [
+        0.46,
+        0.4
+      ],
+      "move": "렌즈가 아니라 선반의 누런 안경으로 초점 이동",
+      "keyword": "안경"
+    },
+    {
+      "id": "T2S18",
+      "line_id": "t2_12",
+      "plate": "B09",
+      "start": 33.01,
+      "end": 35.51,
+      "focus": [
+        0.46,
+        0.43
+      ],
+      "move": "면수건 아래 물방울과 안경 다리 접는 회상 한 번",
+      "keyword": "샴푸"
+    },
+    {
+      "id": "T2S19",
+      "line_id": "t2_13",
+      "plate": "B10",
+      "start": 35.51,
+      "end": 37.46,
+      "focus": [
+        0.44,
+        0.45
+      ],
+      "move": "종이 살구색 원이 화면을 채우고 산호색 원 테가 드러남",
+      "keyword": "동그라미"
+    },
+    {
+      "id": "T2S20",
+      "line_id": "t2_13",
+      "plate": "B04",
+      "start": 37.46,
+      "end": 39.19,
+      "focus": [
+        0.43,
+        0.42
+      ],
+      "move": "종이 살구색 원이 화면을 채우고 산호색 원 테가 드러남",
+      "keyword": "동그라미"
+    },
+    {
+      "id": "T2S21",
+      "line_id": "t2_14",
+      "plate": "B11",
+      "start": 39.19,
+      "end": 40.76,
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "안경 다리 귀에 딱. 뒷머리 윤곽과 빗살이 동시에 선명해짐",
+      "keyword": "선명해"
+    },
+    {
+      "id": "T2S22",
+      "line_id": "t2_14",
+      "plate": "B03",
+      "start": 40.76,
+      "end": 42.15,
+      "focus": [
+        0.45,
+        0.43
+      ],
+      "move": "안경 다리 귀에 딱. 뒷머리 윤곽과 빗살이 동시에 선명해짐",
+      "keyword": "선명해"
+    },
+    {
+      "id": "T2S23",
+      "line_id": "t2_15",
+      "plate": "B11",
+      "start": 42.15,
+      "end": 44.04,
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "안경 쓴 선명한 무표정 유지, 눈만 옆으로 움직인다.",
+      "keyword": "모르겠어"
+    },
+    {
+      "id": "T2S24",
+      "line_id": "t2_15",
+      "plate": "B12",
+      "start": 44.04,
+      "end": 45.71,
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "안경 쓴 선명한 무표정 유지, 눈만 옆으로 움직인다.",
+      "keyword": "모르겠어"
+    },
+    {
+      "id": "T2S25",
+      "line_id": "t2_16",
+      "plate": "B12",
+      "start": 45.71,
+      "end": 47.32,
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "거울이 내려가며 앞머리와 눈의 수평이 일치",
+      "keyword": "앞으로"
+    },
+    {
+      "id": "T2S26",
+      "line_id": "t2_16",
+      "plate": "B11",
+      "start": 47.32,
+      "end": 48.75,
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "거울이 내려가며 앞머리와 눈의 수평이 일치",
+      "keyword": "앞으로"
+    },
+    {
+      "id": "T2S27",
+      "line_id": "t2_17",
+      "plate": "B12",
+      "start": 48.75,
+      "end": 52.08,
+      "focus": [
+        0.44,
+        0.39
+      ],
+      "move": "앞머리를 자기 손으로 콕, 눈으로 렌즈를 한 번 봄. 거울 테가 아래에서 닫히며 처음에 연결",
+      "keyword": "제 담당"
+    }
+  ],
+  "sfx": [
+    {
+      "time": 0.29,
+      "line_id": "t2_01",
+      "cue": "미용실 의자 가죽 삐걱"
+    },
+    {
+      "time": 2.83,
+      "line_id": "t2_02",
+      "cue": "커트보 턱밑 까슬"
+    },
+    {
+      "time": 5.86,
+      "line_id": "t2_03",
+      "cue": "거울 왼쪽 손잡이"
+    },
+    {
+      "time": 7.01,
+      "line_id": "t2_03",
+      "cue": "우측 손목 작은 탁"
+    },
+    {
+      "time": 8.26,
+      "line_id": "t2_04",
+      "cue": "짧은 빗질"
+    },
+    {
+      "time": 9.82,
+      "line_id": "t2_04",
+      "cue": "의자 스프링 눌림"
+    },
+    {
+      "time": 11.39,
+      "line_id": "t2_05",
+      "cue": "커트보 펴지는 소리"
+    },
+    {
+      "time": 14.53,
+      "line_id": "t2_06",
+      "cue": "거울 테 바람 가름"
+    },
+    {
+      "time": 16.08,
+      "line_id": "t2_06",
+      "cue": "빗 선반 톡"
+    },
+    {
+      "time": 17.59,
+      "line_id": "t2_07",
+      "cue": "의자 가죽 꽉"
+    },
+    {
+      "time": 20.4,
+      "line_id": "t2_08",
+      "cue": "잘린 머리카락 미세 딱"
+    },
+    {
+      "time": 22.07,
+      "line_id": "t2_08",
+      "cue": "손가락 집는 소리"
+    },
+    {
+      "time": 23.61,
+      "line_id": "t2_09",
+      "cue": "가위 두 번 가볍게"
+    },
+    {
+      "time": 26.04,
+      "line_id": "t2_10",
+      "cue": "마른 거울 쓸기"
+    },
+    {
+      "time": 27.93,
+      "line_id": "t2_10",
+      "cue": "느슨한 옷깃 털썩"
+    },
+    {
+      "time": 29.8,
+      "line_id": "t2_11",
+      "cue": "수건 모서리 쓸림"
+    },
+    {
+      "time": 31.62,
+      "line_id": "t2_11",
+      "cue": "접힌 안경 딸깍"
+    },
+    {
+      "time": 33.31,
+      "line_id": "t2_12",
+      "cue": "샴푸대 물 한 방울"
+    },
+    {
+      "time": 34.56,
+      "line_id": "t2_12",
+      "cue": "안경 내려놓는 소리"
+    },
+    {
+      "time": 35.95,
+      "line_id": "t2_13",
+      "cue": "미용실 먼 드라이기 바람"
+    },
+    {
+      "time": 39.55,
+      "line_id": "t2_14",
+      "cue": "안경 다리 펼침"
+    },
+    {
+      "time": 41.03,
+      "line_id": "t2_14",
+      "cue": "귀 위 안착"
+    },
+    {
+      "time": 42.58,
+      "line_id": "t2_15",
+      "cue": "눈가를 긁는 안경 테"
+    },
+    {
+      "time": 46.07,
+      "line_id": "t2_16",
+      "cue": "거울 나무 손잡이 회전"
+    },
+    {
+      "time": 47.59,
+      "line_id": "t2_16",
+      "cue": "의자 커버"
+    },
+    {
+      "time": 49.15,
+      "line_id": "t2_17",
+      "cue": "앞머리 솔기 톡"
+    },
+    {
+      "time": 50.81,
+      "line_id": "t2_17",
+      "cue": "거울 받침 딱"
+    }
+  ]
+}
