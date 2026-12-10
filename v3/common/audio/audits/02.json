@@ -1,0 +1,270 @@
+{
+  "title": "무료배송 산수 / POS Pocket Funk",
+  "duration_s": 29,
+  "cue_count": 24,
+  "independent_cues": [
+    {
+      "name": "액정 켬",
+      "second": 0.0,
+      "frame_30": 0,
+      "sources": [
+        "k/metalLatch",
+        "k/cloth1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "무료배송 도장",
+      "second": 0.85,
+      "frame_30": 26,
+      "sources": [
+        "k/bookPlace2",
+        "k/bookClose"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "더 낸 금액 +9000",
+      "second": 2.2,
+      "frame_30": 66,
+      "sources": [
+        "k/handleCoins",
+        "k/bookPlace1",
+        "k/bookClose"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "가상 조건",
+      "second": 3.5,
+      "frame_30": 105,
+      "sources": [
+        "k/bookFlip2"
+      ],
+      "layer_count": 1
+    },
+    {
+      "name": "비교 기준선",
+      "second": 4.6,
+      "frame_30": 138,
+      "sources": [
+        "k/beltHandle2",
+        "k/metalLatch"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "장바구니 18000",
+      "second": 5.7,
+      "frame_30": 171,
+      "sources": [
+        "k/metalClick",
+        "k/metalPot2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "배송 3000",
+      "second": 6.9,
+      "frame_30": 207,
+      "sources": [
+        "k/beltHandle2",
+        "k/metalLatch",
+        "k/beltHandle1"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "실제 합계 21000",
+      "second": 8.1,
+      "frame_30": 243,
+      "sources": [
+        "k/handleCoins",
+        "k/bookPlace1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "선택 전환",
+      "second": 9.3,
+      "frame_30": 279,
+      "sources": [
+        "k/bookFlip1",
+        "k/metalLatch",
+        "k/bookFlip2"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "상품 12000 추가",
+      "second": 10.5,
+      "frame_30": 315,
+      "sources": [
+        "k/metalClick",
+        "k/metalPot2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "배송비 0",
+      "second": 11.7,
+      "frame_30": 351,
+      "sources": [
+        "k/metalClick",
+        "k/cloth3"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "합계 30000",
+      "second": 13.0,
+      "frame_30": 390,
+      "sources": [
+        "k/handleCoins",
+        "k/bookPlace1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "차액 +9000",
+      "second": 14.4,
+      "frame_30": 432,
+      "sources": [
+        "k/metalPot1",
+        "k/bookClose",
+        "k/handleCoins2"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "새 영수증",
+      "second": 16.0,
+      "frame_30": 480,
+      "sources": [
+        "k/bookFlip1",
+        "k/metalLatch",
+        "k/bookFlip2",
+        "k/bookPlace3"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "바구니 28100",
+      "second": 17.2,
+      "frame_30": 516,
+      "sources": [
+        "k/metalClick",
+        "k/metalPot2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "배송비 3000",
+      "second": 18.4,
+      "frame_30": 552,
+      "sources": [
+        "k/beltHandle2",
+        "k/metalLatch",
+        "k/beltHandle1"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "합계 31100",
+      "second": 19.6,
+      "frame_30": 588,
+      "sources": [
+        "k/handleCoins",
+        "k/bookPlace1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "상품 1900 추가",
+      "second": 20.8,
+      "frame_30": 624,
+      "sources": [
+        "k/metalClick",
+        "k/metalPot2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "무료배송 적용",
+      "second": 22.0,
+      "frame_30": 660,
+      "sources": [
+        "k/bookPlace2",
+        "k/metalLatch"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "두번째 합계 30000",
+      "second": 23.4,
+      "frame_30": 702,
+      "sources": [
+        "k/handleCoins",
+        "k/bookPlace1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "절약 −1100",
+      "second": 24.8,
+      "frame_30": 744,
+      "sources": [
+        "k/handleCoins2",
+        "k/metalPot3"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "손익 경계 27000",
+      "second": 26.2,
+      "frame_30": 786,
+      "sources": [
+        "k/beltHandle2",
+        "k/metalLatch",
+        "k/beltHandle1",
+        "k/bookPlace2"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "재봉선 도장",
+      "second": 27.5,
+      "frame_30": 825,
+      "sources": [
+        "k/bookClose",
+        "k/cloth2",
+        "k/metalClick"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "종이 잘림",
+      "second": 28.6,
+      "frame_30": 858,
+      "sources": [
+        "k/bookFlip3",
+        "k/metalLatch"
+      ],
+      "layer_count": 2
+    }
+  ],
+  "music_hits": 213,
+  "instruments": {
+    "bassoon": 65,
+    "k/bookClose": 41,
+    "snare": 28,
+    "k/handleCoins2": 65,
+    "k/metalPot2": 14
+  },
+  "aac_lufs_i": -15.26,
+  "aac_true_peak_dbtp": -0.98,
+  "aac_lra_lu": 1.1,
+  "master_pass": true,
+  "m4a_sha256": "bbed86472bd0d67234e1a89741fb757d2e5e9ff7df6f87136e0a8c7752e5738e",
+  "s24_wav_sha256": "90db575de45bc47b9792a01bcdbd7c48320a2d10e90e1b3e74aeaeb275f558d7"
+}
