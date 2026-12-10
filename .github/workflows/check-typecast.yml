@@ -1,0 +1,31 @@
+name: Check Typecast credential
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/check-typecast.yml
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check voice-list access (no synthesis)
+        env:
+          TYPECAST_API_KEY: ${{ secrets.TYPECAST_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, urllib.error, urllib.request
+          key = os.environ.get('TYPECAST_API_KEY')
+          if not key:
+              raise SystemExit('TYPECAST_API_KEY is unavailable in this workflow.')
+          req = urllib.request.Request('https://api.typecast.ai/v3/voices', headers={'X-API-KEY': key})
+          try:
+              with urllib.request.urlopen(req, timeout=20) as res:
+                  print(f'Typecast voice list returned HTTP {res.status}. No audio generated.')
+          except urllib.error.HTTPError as e:
+              raise SystemExit(f'Typecast voice list returned HTTP {e.code}.') from None
+          except urllib.error.URLError:
+              raise SystemExit('Typecast network request failed.') from None
+          PY
