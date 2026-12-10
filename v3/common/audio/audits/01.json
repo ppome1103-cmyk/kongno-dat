@@ -1,0 +1,247 @@
+{
+  "title": "따르는 점 / shadow tango",
+  "duration_s": 28,
+  "cue_count": 23,
+  "independent_cues": [
+    {
+      "name": "지도 진입",
+      "second": 0.0,
+      "frame_30": 0,
+      "sources": [
+        "k/bookOpen",
+        "k/cloth3"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "판매자 카드",
+      "second": 1.2,
+      "frame_30": 36,
+      "sources": [
+        "k/metalClick",
+        "marimba"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "접속 표시",
+      "second": 2.4,
+      "frame_30": 72,
+      "sources": [
+        "k/beltHandle1"
+      ],
+      "layer_count": 1
+    },
+    {
+      "name": "대화 바텀시트 열기",
+      "second": 3.6,
+      "frame_30": 108,
+      "sources": [
+        "k/bookFlip2",
+        "k/dropLeather"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "구매자 말풍선",
+      "second": 4.8,
+      "frame_30": 144,
+      "sources": [
+        "k/bookPlace2",
+        "k/cloth2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "판매자 답",
+      "second": 6.1,
+      "frame_30": 183,
+      "sources": [
+        "k/metalClick",
+        "marimba"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "지도 전환",
+      "second": 7.3,
+      "frame_30": 219,
+      "sources": [
+        "k/cloth3"
+      ],
+      "layer_count": 1
+    },
+    {
+      "name": "위치 이동",
+      "second": 8.3,
+      "frame_30": 249,
+      "sources": [
+        "k/footstep04"
+      ],
+      "layer_count": 1
+    },
+    {
+      "name": "방향 틀기",
+      "second": 9.5,
+      "frame_30": 285,
+      "sources": [
+        "k/footstep01",
+        "k/cloth1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "위치 반응",
+      "second": 10.8,
+      "frame_30": 324,
+      "sources": [
+        "k/beltHandle1",
+        "claves"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "카메라 재정렬",
+      "second": 12.1,
+      "frame_30": 363,
+      "sources": [
+        "k/bookFlip3",
+        "marimba"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "채팅 재진입",
+      "second": 13.3,
+      "frame_30": 399,
+      "sources": [
+        "k/bookOpen"
+      ],
+      "layer_count": 1
+    },
+    {
+      "name": "타이핑 시작",
+      "second": 14.5,
+      "frame_30": 435,
+      "sources": [
+        "k/bookPlace3",
+        "k/bookPlace2",
+        "k/bookPlace1"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "메시지 송신",
+      "second": 15.7,
+      "frame_30": 471,
+      "sources": [
+        "k/bookPlace2",
+        "k/cloth2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "상대 타이핑",
+      "second": 17.0,
+      "frame_30": 510,
+      "sources": [
+        "k/metalLatch",
+        "k/metalClick"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "전 아직 집인데요",
+      "second": 18.1,
+      "frame_30": 543,
+      "sources": [
+        "k/metalClick",
+        "marimba",
+        "k/dropLeather"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "지도 축소",
+      "second": 19.4,
+      "frame_30": 582,
+      "sources": [
+        "k/bookFlip1"
+      ],
+      "layer_count": 1
+    },
+    {
+      "name": "주황 핀 정지",
+      "second": 20.7,
+      "frame_30": 621,
+      "sources": [
+        "k/metalLatch",
+        "claves"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "파란 점 터치",
+      "second": 22.0,
+      "frame_30": 660,
+      "sources": [
+        "k/beltHandle2",
+        "k/bookPlace1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "내 위치",
+      "second": 23.2,
+      "frame_30": 696,
+      "sources": [
+        "k/bookClose",
+        "claves"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "읽음",
+      "second": 24.6,
+      "frame_30": 738,
+      "sources": [
+        "k/metalClick",
+        "marimba"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "썼다가 지우기",
+      "second": 26.0,
+      "frame_30": 780,
+      "sources": [
+        "k/bookFlip3",
+        "k/bookPlace2",
+        "k/beltHandle1"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "지도 복귀",
+      "second": 27.3,
+      "frame_30": 819,
+      "sources": [
+        "k/bookClose",
+        "k/metalLatch"
+      ],
+      "layer_count": 2
+    }
+  ],
+  "music_hits": 112,
+  "instruments": {
+    "pizz": 34,
+    "shaker": 57,
+    "marimba": 21
+  },
+  "aac_lufs_i": -15.43,
+  "aac_true_peak_dbtp": -0.21,
+  "aac_lra_lu": 3.2,
+  "master_pass": true,
+  "m4a_sha256": "deb8beab915557edab40be9ab0394a119d048ba4414e5aa91dd3666558448ffa",
+  "s24_wav_sha256": "c76eb3ad428f7828bba9766e0a319bd7a3524da26dc3ab299770ae9702bdee12"
+}

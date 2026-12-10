@@ -1,0 +1,60 @@
+{
+  "movie": "show_01_secondhand_map.mp4",
+  "sha256": "48db838d390c6af2d4c4e806b66b9b9571cf44e281669328e268692a7a3302d4",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "fps": "30/1",
+  "frames": 840,
+  "duration_s": 28.0,
+  "hard_fail": [],
+  "open_manual_checks": [
+    "Review grid + legibility at actual phone scale, every flagged motion/matte interval, bounds and staging. Verify provenance from source and licensed cue manifest. No automatic artistic pass."
+  ],
+  "integrated_lufs": -15.43,
+  "true_peak_dbtp": -0.21,
+  "grid_count": 28,
+  "motion_matte": {
+    "sampling_hz": 6,
+    "low_motion_candidates_s": [],
+    "lowest_spatial_excursions": [
+      {
+        "t": 13.833,
+        "frame_fraction": 0.0045,
+        "peak_tile_fraction": 0.088
+      },
+      {
+        "t": 14.167,
+        "frame_fraction": 0.0046,
+        "peak_tile_fraction": 0.099
+      },
+      {
+        "t": 14.0,
+        "frame_fraction": 0.0049,
+        "peak_tile_fraction": 0.096
+      },
+      {
+        "t": 4.667,
+        "frame_fraction": 0.0182,
+        "peak_tile_fraction": 0.163
+      },
+      {
+        "t": 17.5,
+        "frame_fraction": 0.0215,
+        "peak_tile_fraction": 0.409
+      }
+    ],
+    "edge_black_fraction_over_seconds": {
+      "top": 0.0,
+      "bottom": 0.0,
+      "left": 0.0,
+      "right": 0.0
+    }
+  },
+  "valid_manifest_cues": 23,
+  "sound_source_bytes_match_audit": true,
+  "mux_AAC_packets_match_reference": true
+}

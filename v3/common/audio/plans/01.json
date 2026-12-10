@@ -1,0 +1,1421 @@
+{
+ "title": "따르는 점 / shadow tango",
+ "duration": 28,
+ "music_gain": 0.57,
+ "palette": {
+  "plucked": {
+   "key": "pizz",
+   "lp": 4200,
+   "decay": 0.17
+  },
+  "wood": {
+   "key": "marimba",
+   "hp": 300,
+   "lp": 5800,
+   "decay": 0.16
+  },
+  "brush": {
+   "key": "shaker",
+   "hp": 3200,
+   "lp": 11000
+  }
+ },
+ "notes": [
+  {
+   "s": 0.0,
+   "instrument": "plucked",
+   "semi": 0,
+   "gain": 0.7437,
+   "length": 0.24,
+   "pan": 0.09
+  },
+  {
+   "s": 1.092,
+   "instrument": "plucked",
+   "semi": 7,
+   "gain": 0.4544,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 1.82,
+   "instrument": "plucked",
+   "semi": 0,
+   "gain": 0.6391,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 2.548,
+   "instrument": "plucked",
+   "semi": 12,
+   "gain": 0.3687,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 2.002,
+   "instrument": "brush",
+   "semi": 0.41557948570586234,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 2.184,
+   "instrument": "brush",
+   "semi": -2.94012240283038,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 2.73,
+   "instrument": "brush",
+   "semi": -2.092563048962324,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 2.912,
+   "instrument": "plucked",
+   "semi": -2,
+   "gain": 0.7326,
+   "length": 0.24,
+   "pan": 0.09
+  },
+  {
+   "s": 4.004,
+   "instrument": "plucked",
+   "semi": 5,
+   "gain": 0.4473,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 4.732,
+   "instrument": "plucked",
+   "semi": -2,
+   "gain": 0.6332,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 5.46,
+   "instrument": "plucked",
+   "semi": 10,
+   "gain": 0.366,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 5.096,
+   "instrument": "wood",
+   "semi": -3,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 2.912,
+   "instrument": "brush",
+   "semi": 1.5492623103865606,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 3.458,
+   "instrument": "brush",
+   "semi": 1.6720644991957174,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 3.64,
+   "instrument": "brush",
+   "semi": 1.4553882180260533,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 4.186,
+   "instrument": "brush",
+   "semi": -1.666110037158607,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 4.368,
+   "instrument": "brush",
+   "semi": -0.18354482199086108,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 4.914,
+   "instrument": "brush",
+   "semi": 0.7336204239660677,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 5.096,
+   "instrument": "brush",
+   "semi": -0.0975549376690501,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 5.642,
+   "instrument": "brush",
+   "semi": 1.2028226255153296,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 5.824,
+   "instrument": "plucked",
+   "semi": -5,
+   "gain": 0.7005,
+   "length": 0.24,
+   "pan": 0.09
+  },
+  {
+   "s": 6.916,
+   "instrument": "plucked",
+   "semi": 2,
+   "gain": 0.4337,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 7.644,
+   "instrument": "plucked",
+   "semi": -5,
+   "gain": 0.6237,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 8.372,
+   "instrument": "plucked",
+   "semi": 7,
+   "gain": 0.3727,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 6.188,
+   "instrument": "wood",
+   "semi": -5,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 7.462,
+   "instrument": "wood",
+   "semi": -2,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 8.008,
+   "instrument": "wood",
+   "semi": -6,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 5.824,
+   "instrument": "brush",
+   "semi": 1.904892285354113,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 6.37,
+   "instrument": "brush",
+   "semi": 0.5577632222466105,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 6.552,
+   "instrument": "brush",
+   "semi": -0.5186315140409543,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 7.098,
+   "instrument": "brush",
+   "semi": -2.269257456958106,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 7.28,
+   "instrument": "brush",
+   "semi": -2.1396944220681773,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 7.826,
+   "instrument": "brush",
+   "semi": 1.42965502703795,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 8.008,
+   "instrument": "brush",
+   "semi": -2.995030125177969,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 8.554,
+   "instrument": "brush",
+   "semi": 1.0369014926924045,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 8.736,
+   "instrument": "plucked",
+   "semi": -4,
+   "gain": 0.7055,
+   "length": 0.24,
+   "pan": 0.09
+  },
+  {
+   "s": 9.828,
+   "instrument": "plucked",
+   "semi": 3,
+   "gain": 0.4583,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 10.556,
+   "instrument": "plucked",
+   "semi": -4,
+   "gain": 0.6193,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 11.284,
+   "instrument": "plucked",
+   "semi": 8,
+   "gain": 0.3644,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 10.92,
+   "instrument": "wood",
+   "semi": -5,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 8.736,
+   "instrument": "brush",
+   "semi": -0.919589756123258,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 9.282,
+   "instrument": "brush",
+   "semi": -0.8791806043364532,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 9.464,
+   "instrument": "brush",
+   "semi": 0.8650515069008913,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 10.01,
+   "instrument": "brush",
+   "semi": -2.7155340582851615,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 10.192,
+   "instrument": "brush",
+   "semi": 1.3983227833081093,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 10.738,
+   "instrument": "brush",
+   "semi": -2.478499756507614,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 10.92,
+   "instrument": "brush",
+   "semi": 1.2793891082640698,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 11.466,
+   "instrument": "brush",
+   "semi": -1.9968362648751605,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 11.648,
+   "instrument": "plucked",
+   "semi": 0,
+   "gain": 0.7051,
+   "length": 0.24,
+   "pan": 0.09
+  },
+  {
+   "s": 12.74,
+   "instrument": "plucked",
+   "semi": 7,
+   "gain": 0.4194,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 13.468,
+   "instrument": "plucked",
+   "semi": 0,
+   "gain": 0.6548,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 14.196,
+   "instrument": "plucked",
+   "semi": 12,
+   "gain": 0.3849,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 12.012,
+   "instrument": "wood",
+   "semi": 0,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 13.286,
+   "instrument": "wood",
+   "semi": 3,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 13.832,
+   "instrument": "wood",
+   "semi": -1,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 11.648,
+   "instrument": "brush",
+   "semi": 0.9699470481840651,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 12.194,
+   "instrument": "brush",
+   "semi": 0.7823555688340571,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 12.376,
+   "instrument": "brush",
+   "semi": 1.3214982175254493,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 12.922,
+   "instrument": "brush",
+   "semi": -0.18667615254947378,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 13.104,
+   "instrument": "brush",
+   "semi": 1.4991673583642786,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 13.65,
+   "instrument": "brush",
+   "semi": -1.7005098591422025,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 13.832,
+   "instrument": "brush",
+   "semi": -1.8739199738145387,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 14.378,
+   "instrument": "brush",
+   "semi": 0.9848774451121729,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 14.56,
+   "instrument": "plucked",
+   "semi": 3,
+   "gain": 0.7021,
+   "length": 0.24,
+   "pan": 0.09
+  },
+  {
+   "s": 15.652,
+   "instrument": "plucked",
+   "semi": 10,
+   "gain": 0.4476,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 16.38,
+   "instrument": "plucked",
+   "semi": 3,
+   "gain": 0.6399,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 17.108,
+   "instrument": "plucked",
+   "semi": 15,
+   "gain": 0.3831,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 16.744,
+   "instrument": "wood",
+   "semi": 2,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 14.56,
+   "instrument": "brush",
+   "semi": 1.9827605304293723,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 15.106,
+   "instrument": "brush",
+   "semi": 0.5116098478109081,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 15.288,
+   "instrument": "brush",
+   "semi": -0.8432770208379505,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 15.834,
+   "instrument": "brush",
+   "semi": -2.3545179265950624,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 16.016,
+   "instrument": "brush",
+   "semi": 1.2538412151938916,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 16.562,
+   "instrument": "brush",
+   "semi": -0.9932526028975808,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 16.744,
+   "instrument": "brush",
+   "semi": 0.23340659368565086,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 17.29,
+   "instrument": "brush",
+   "semi": -1.2989990939413594,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 17.472,
+   "instrument": "plucked",
+   "semi": -2,
+   "gain": 0.7077,
+   "length": 0.24,
+   "pan": 0.09
+  },
+  {
+   "s": 18.564,
+   "instrument": "plucked",
+   "semi": 5,
+   "gain": 0.4275,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 19.292,
+   "instrument": "plucked",
+   "semi": -2,
+   "gain": 0.6165,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 20.02,
+   "instrument": "plucked",
+   "semi": 10,
+   "gain": 0.3755,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 17.836,
+   "instrument": "wood",
+   "semi": -2,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 19.11,
+   "instrument": "wood",
+   "semi": 1,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 19.656,
+   "instrument": "wood",
+   "semi": -3,
+   "gain": 0.24,
+   "length": 0.22,
+   "pan": 0.23,
+   "echo": 0.079,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 17.472,
+   "instrument": "brush",
+   "semi": -0.22778145257405846,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 18.018,
+   "instrument": "brush",
+   "semi": 0.26413974808058116,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 18.2,
+   "instrument": "brush",
+   "semi": -2.43199247315915,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 18.746,
+   "instrument": "brush",
+   "semi": -0.5910694107982071,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 18.928,
+   "instrument": "brush",
+   "semi": -1.1345554787494394,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 19.474,
+   "instrument": "brush",
+   "semi": -2.022796099662695,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 19.656,
+   "instrument": "brush",
+   "semi": -0.21842320860894127,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 20.202,
+   "instrument": "brush",
+   "semi": 1.4748130038179497,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 20.384,
+   "instrument": "plucked",
+   "semi": -5,
+   "gain": 0.7215,
+   "length": 0.24,
+   "pan": 0.09
+  },
+  {
+   "s": 21.476,
+   "instrument": "plucked",
+   "semi": 2,
+   "gain": 0.4538,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 22.204,
+   "instrument": "plucked",
+   "semi": -5,
+   "gain": 0.6543,
+   "length": 0.24,
+   "pan": -0.09
+  },
+  {
+   "s": 20.384,
+   "instrument": "brush",
+   "semi": 0.1738383213892547,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 20.93,
+   "instrument": "brush",
+   "semi": -2.146011657694933,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 21.112,
+   "instrument": "brush",
+   "semi": 0.1969532172949715,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 21.658,
+   "instrument": "brush",
+   "semi": -2.517064107275513,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 21.84,
+   "instrument": "brush",
+   "semi": 1.7108347612340093,
+   "gain": 0.155,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 22.386,
+   "instrument": "brush",
+   "semi": 0.8681469520035234,
+   "gain": 0.083,
+   "length": 0.09,
+   "pan": -0.22
+  },
+  {
+   "s": 23.2,
+   "instrument": "wood",
+   "semi": 0,
+   "gain": 0.53,
+   "length": 0.48,
+   "pan": 0.15,
+   "echo": 0.102,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 23.34,
+   "instrument": "wood",
+   "semi": 4,
+   "gain": 0.53,
+   "length": 0.48,
+   "pan": 0.15,
+   "echo": 0.102,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 23.53,
+   "instrument": "wood",
+   "semi": 7,
+   "gain": 0.53,
+   "length": 0.48,
+   "pan": 0.15,
+   "echo": 0.102,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 23.74,
+   "instrument": "wood",
+   "semi": 12,
+   "gain": 0.53,
+   "length": 0.48,
+   "pan": 0.15,
+   "echo": 0.102,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 24.24,
+   "instrument": "wood",
+   "semi": 9,
+   "gain": 0.53,
+   "length": 0.48,
+   "pan": 0.15,
+   "echo": 0.102,
+   "echo_gain": 0.16
+  },
+  {
+   "s": 23.21,
+   "instrument": "plucked",
+   "semi": 3,
+   "gain": 0.74,
+   "length": 0.48,
+   "pan": -0.15
+  },
+  {
+   "s": 24.2,
+   "instrument": "plucked",
+   "semi": -2,
+   "gain": 0.52,
+   "length": 0.55,
+   "pan": -0.15
+  },
+  {
+   "s": 25.38,
+   "instrument": "wood",
+   "semi": 7,
+   "gain": 0.27,
+   "length": 0.3,
+   "pan": 0.14
+  },
+  {
+   "s": 25.7,
+   "instrument": "wood",
+   "semi": 4,
+   "gain": 0.27,
+   "length": 0.3,
+   "pan": 0.14
+  },
+  {
+   "s": 26.35,
+   "instrument": "wood",
+   "semi": 3,
+   "gain": 0.27,
+   "length": 0.3,
+   "pan": 0.14
+  },
+  {
+   "s": 26.91,
+   "instrument": "wood",
+   "semi": 0,
+   "gain": 0.27,
+   "length": 0.3,
+   "pan": 0.14
+  },
+  {
+   "s": 26.92,
+   "instrument": "plucked",
+   "semi": 0,
+   "gain": 0.48,
+   "length": 0.5,
+   "pan": -0.1
+  }
+ ],
+ "cues": [
+  {
+   "name": "지도 진입",
+   "s": 0.0,
+   "gain": 0.54,
+   "pan": -0.13,
+   "layers": [
+    {
+     "key": "k/bookOpen",
+     "gain": 0.86,
+     "semi": -3,
+     "length": 0.3
+    },
+    {
+     "key": "k/cloth3",
+     "gain": 0.37,
+     "semi": 5,
+     "length": 0.2
+    }
+   ]
+  },
+  {
+   "name": "판매자 카드",
+   "s": 1.2,
+   "gain": 0.48,
+   "pan": 0.2,
+   "layers": [
+    {
+     "key": "k/metalClick",
+     "gain": 0.58,
+     "semi": 4,
+     "length": 0.08
+    },
+    {
+     "key": "marimba",
+     "gain": 0.47,
+     "semi": 8,
+     "length": 0.18,
+     "delay": 0.033
+    }
+   ]
+  },
+  {
+   "name": "접속 표시",
+   "s": 2.4,
+   "gain": 0.41,
+   "pan": 0.06,
+   "layers": [
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.67,
+     "semi": 9,
+     "length": 0.12
+    }
+   ]
+  },
+  {
+   "name": "대화 바텀시트 열기",
+   "s": 3.6,
+   "gain": 0.46,
+   "pan": -0.08,
+   "layers": [
+    {
+     "key": "k/bookFlip2",
+     "gain": 0.78,
+     "semi": 5,
+     "length": 0.2
+    },
+    {
+     "key": "k/dropLeather",
+     "gain": 0.22,
+     "semi": 7,
+     "length": 0.09,
+     "delay": 0.07
+    }
+   ]
+  },
+  {
+   "name": "구매자 말풍선",
+   "s": 4.8,
+   "gain": 0.48,
+   "pan": -0.22,
+   "layers": [
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.62,
+     "semi": 8,
+     "length": 0.09
+    },
+    {
+     "key": "k/cloth2",
+     "gain": 0.37,
+     "semi": 5,
+     "length": 0.15
+    }
+   ]
+  },
+  {
+   "name": "판매자 답",
+   "s": 6.1,
+   "gain": 0.48,
+   "pan": 0.2,
+   "layers": [
+    {
+     "key": "k/metalClick",
+     "gain": 0.61,
+     "semi": 4,
+     "length": 0.08
+    },
+    {
+     "key": "marimba",
+     "gain": 0.44,
+     "semi": 8,
+     "length": 0.21,
+     "delay": 0.033
+    }
+   ]
+  },
+  {
+   "name": "지도 전환",
+   "s": 7.3,
+   "gain": 0.48,
+   "pan": -0.06,
+   "layers": [
+    {
+     "key": "k/cloth3",
+     "gain": 0.74,
+     "semi": -4,
+     "length": 0.23,
+     "reverse": true
+    }
+   ]
+  },
+  {
+   "name": "위치 이동",
+   "s": 8.3,
+   "gain": 0.47,
+   "pan": -0.22,
+   "layers": [
+    {
+     "key": "k/footstep04",
+     "gain": 0.74,
+     "semi": 1,
+     "length": 0.22
+    }
+   ]
+  },
+  {
+   "name": "방향 틀기",
+   "s": 9.5,
+   "gain": 0.45,
+   "pan": -0.14,
+   "layers": [
+    {
+     "key": "k/footstep01",
+     "gain": 0.69,
+     "semi": 0,
+     "length": 0.23
+    },
+    {
+     "key": "k/cloth1",
+     "gain": 0.33,
+     "semi": 4,
+     "length": 0.16,
+     "delay": 0.045
+    }
+   ]
+  },
+  {
+   "name": "위치 반응",
+   "s": 10.8,
+   "gain": 0.43,
+   "pan": 0.04,
+   "layers": [
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.54,
+     "semi": 6,
+     "length": 0.12
+    },
+    {
+     "key": "claves",
+     "gain": 0.35,
+     "semi": -4,
+     "length": 0.06
+    }
+   ]
+  },
+  {
+   "name": "카메라 재정렬",
+   "s": 12.1,
+   "gain": 0.48,
+   "pan": 0.12,
+   "layers": [
+    {
+     "key": "k/bookFlip3",
+     "gain": 0.68,
+     "semi": 8,
+     "length": 0.23
+    },
+    {
+     "key": "marimba",
+     "gain": 0.24,
+     "semi": 4,
+     "length": 0.16
+    }
+   ]
+  },
+  {
+   "name": "채팅 재진입",
+   "s": 13.3,
+   "gain": 0.46,
+   "pan": -0.08,
+   "layers": [
+    {
+     "key": "k/bookOpen",
+     "gain": 0.75,
+     "semi": 3,
+     "length": 0.19
+    }
+   ]
+  },
+  {
+   "name": "타이핑 시작",
+   "s": 14.5,
+   "gain": 0.44,
+   "pan": -0.18,
+   "layers": [
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.55,
+     "semi": 12,
+     "length": 0.065
+    },
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.35,
+     "semi": 10,
+     "length": 0.06,
+     "delay": 0.09
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.32,
+     "semi": 14,
+     "length": 0.06,
+     "delay": 0.205
+    }
+   ]
+  },
+  {
+   "name": "메시지 송신",
+   "s": 15.7,
+   "gain": 0.53,
+   "pan": -0.19,
+   "layers": [
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.69,
+     "semi": 8,
+     "length": 0.09
+    },
+    {
+     "key": "k/cloth2",
+     "gain": 0.39,
+     "semi": 5,
+     "length": 0.16
+    }
+   ]
+  },
+  {
+   "name": "상대 타이핑",
+   "s": 17.0,
+   "gain": 0.41,
+   "pan": 0.18,
+   "layers": [
+    {
+     "key": "k/metalLatch",
+     "gain": 0.5,
+     "semi": 12,
+     "length": 0.069
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.41,
+     "semi": 10,
+     "length": 0.077,
+     "delay": 0.12
+    }
+   ]
+  },
+  {
+   "name": "전 아직 집인데요",
+   "s": 18.1,
+   "gain": 0.59,
+   "pan": 0.19,
+   "layers": [
+    {
+     "key": "k/metalClick",
+     "gain": 0.66,
+     "semi": 4,
+     "length": 0.09
+    },
+    {
+     "key": "marimba",
+     "gain": 0.48,
+     "semi": 8,
+     "length": 0.2,
+     "delay": 0.033
+    },
+    {
+     "key": "k/dropLeather",
+     "gain": 0.32,
+     "semi": -9,
+     "length": 0.23
+    }
+   ]
+  },
+  {
+   "name": "지도 축소",
+   "s": 19.4,
+   "gain": 0.48,
+   "pan": -0.08,
+   "layers": [
+    {
+     "key": "k/bookFlip1",
+     "gain": 0.78,
+     "semi": 0,
+     "length": 0.26,
+     "reverse": true
+    }
+   ]
+  },
+  {
+   "name": "주황 핀 정지",
+   "s": 20.7,
+   "gain": 0.46,
+   "pan": 0.2,
+   "layers": [
+    {
+     "key": "k/metalLatch",
+     "gain": 0.6,
+     "semi": 7,
+     "length": 0.14
+    },
+    {
+     "key": "claves",
+     "gain": 0.33,
+     "semi": 4,
+     "length": 0.1,
+     "delay": 0.04
+    }
+   ]
+  },
+  {
+   "name": "파란 점 터치",
+   "s": 22.0,
+   "gain": 0.53,
+   "pan": -0.18,
+   "layers": [
+    {
+     "key": "k/beltHandle2",
+     "gain": 0.64,
+     "semi": 7,
+     "length": 0.12
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.34,
+     "semi": 12,
+     "length": 0.09
+    }
+   ]
+  },
+  {
+   "name": "내 위치",
+   "s": 23.2,
+   "gain": 0.62,
+   "pan": -0.03,
+   "layers": [
+    {
+     "key": "k/bookClose",
+     "gain": 0.65,
+     "semi": -5,
+     "length": 0.22
+    },
+    {
+     "key": "claves",
+     "gain": 0.33,
+     "semi": 5,
+     "length": 0.1,
+     "delay": 0.036
+    }
+   ]
+  },
+  {
+   "name": "읽음",
+   "s": 24.6,
+   "gain": 0.43,
+   "pan": 0.18,
+   "layers": [
+    {
+     "key": "k/metalClick",
+     "gain": 0.53,
+     "semi": 6,
+     "length": 0.075
+    },
+    {
+     "key": "marimba",
+     "gain": 0.37,
+     "semi": 12,
+     "length": 0.16
+    }
+   ]
+  },
+  {
+   "name": "썼다가 지우기",
+   "s": 26.0,
+   "gain": 0.5,
+   "pan": -0.16,
+   "layers": [
+    {
+     "key": "k/bookFlip3",
+     "gain": 0.55,
+     "semi": 11,
+     "length": 0.13,
+     "reverse": true
+    },
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.36,
+     "semi": 13,
+     "length": 0.07,
+     "delay": 0.13
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.27,
+     "semi": 8,
+     "length": 0.075,
+     "delay": 0.24
+    }
+   ]
+  },
+  {
+   "name": "지도 복귀",
+   "s": 27.3,
+   "gain": 0.56,
+   "pan": 0.02,
+   "layers": [
+    {
+     "key": "k/bookClose",
+     "gain": 0.64,
+     "semi": 1,
+     "length": 0.23
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.28,
+     "semi": 7,
+     "length": 0.11,
+     "delay": 0.043
+    }
+   ]
+  }
+ ]
+}
