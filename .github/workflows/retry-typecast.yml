@@ -1,0 +1,105 @@
+name: Retry two rate-limited Typecast scenes
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/retry-typecast.yml
+permissions:
+  contents: write
+jobs:
+  narrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare FFmpeg
+        run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Generate the authorized Korean narration
+        env:
+          TYPECAST_API_KEY: ${{ secrets.TYPECAST_API_KEY }}
+        run: |
+          cat > plan_input.json <<'PLAN_JSON'
+          [{"track":1,"slug":"snore_hideout","title":"찜질방 코골이 격리기지","voice":"ko-KR-InJoonNeural","scenes":[{"tts":"찜질방에서 조용히 자고 싶다고요? 옆 사람이 기관차입니다.","caption":"옆 사람이 기관차다","image":"00.png"},{"tts":"그래서 구석에 일 인용 수면 기지를 만듭니다.","caption":"작전명: 혼자 꿀잠","image":"01.png"},{"tts":"일단 베개로 벽을 쌓죠. 아주 포근한 방음벽입니다.","caption":"① 베개 방음벽","image":"02.png"},{"tts":"그런데 코골이가 벽을 넘어옵니다. 월담도 잘하네요.","caption":"소음이 월담했다","image":"03.png"},{"tts":"이번엔 수건을 커튼처럼 겹겹이 내립니다.","caption":"② 수건 커튼","image":"04.png"},{"tts":"입구에는 슬리퍼를 반대로 놓죠. 이미 나간 척입니다.","caption":"③ 슬리퍼 위장","image":"05.png"},{"tts":"누가 깨울까 봐 자는 인형도 앞에 배치합니다.","caption":"④ 대타 취침 인형","image":"06.png"},{"tts":"드디어 조용합니다. 이제 눈만 감으면 되는데.","caption":"완벽한 꿀잠 각","image":"07.png"},{"tts":"꼬르륵. 이번엔 배가 기관차가 됐습니다.","caption":"내 배가 배신했다","image":"08.png"},{"tts":"숨겨 둔 삶은 달걀을 꺼냅니다. 기지엔 식량도 있죠.","caption":"비상식량 등장","image":"09.png"},{"tts":"그런데 냄새를 맡은 사람들이 하나둘 모입니다.","caption":"달걀 냄새는 못 막았다","image":"10.png"},{"tts":"반대로 놓은 슬리퍼를 보고 빈자리인 줄 압니다.","caption":"위장이 역효과였다","image":"11.png"},{"tts":"베개는 의자가 되고 수건은 식탁보가 됩니다.","caption":"방음벽 → 회식 자리","image":"12.png"},{"tts":"기관차 아저씨까지 들어왔습니다. 달걀 좀 달래요.","caption":"최종 보스 입장","image":"13.png"},{"tts":"축하합니다. 찜질방 달걀 회식장을 만들었습니다.","caption":"축하합니다. 회식장 완성!","image":"14.png"}]},{"track":2,"slug":"noodle_cooling_disaster","title":"라면 한 젓가락 식히는 법","voice":"ko-KR-InJoonNeural","scenes":[{"tts":"라면이 뜨거움. 그래서 선풍기를 붙임.","caption":"라면이 뜨거움","image":"00.png"},{"tts":"면 하나가 안 식어서 선풍기를 키움.","caption":"선풍기를 키움","image":"01.png"},{"tts":"이제 사람이 날아감. 의자를 고정함.","caption":"사람이 먼저 식음","image":"02.png"},{"tts":"바람이 아까워서 풍력 발전기를 세움.","caption":"① 바람 재활용","image":"03.png"},{"tts":"전기가 남아서 라면 공장을 돌림.","caption":"라면이 더 뜨거워짐","image":"04.png"},{"tts":"뜨거운 라면이 늘어남. 구름 냉각기를 만듦.","caption":"② 구름 냉각기","image":"05.png"},{"tts":"구름이 비를 뿌림. 라면이 싱거워짐.","caption":"물 조절 실패","image":"06.png"},{"tts":"국물을 지키려고 그릇 위에 댐을 지음.","caption":"③ 국물 보호 댐","image":"07.png"},{"tts":"댐에서 전기가 또 나옴. 공장이 늘어남.","caption":"전기가 또 남음","image":"08.png"},{"tts":"라면 때문에 도시가 더워짐. 도시를 냉장함.","caption":"④ 도시 냉장고","image":"09.png"},{"tts":"냉장고 뒤에서 더운 바람이 나옴.","caption":"뒤쪽이 문제였음","image":"10.png"},{"tts":"열을 우주로 쏘는 굴뚝을 달음.","caption":"⑤ 우주 배기 굴뚝","image":"11.png"},{"tts":"달이 녹기 시작함. 달에 선풍기를 붙임.","caption":"달까지 더워짐","image":"12.png"},{"tts":"달 선풍기가 지구를 밀어냄. 지구에 브레이크를 달음.","caption":"⑥ 지구 브레이크","image":"13.png"},{"tts":"드디어 라면이 식음. 근데 면이 다 불음.","caption":"완벽하게 식었음","image":"14.png"},{"tts":"전자레인지에 넣음. 이번에는 얼마나 키워야 됨?","caption":"이번에는 데워야 됨","image":"15.png"}],"pitch":"+13Hz"},{"track":3,"slug":"lost_ducks_ocean","title":"바다에 빠진 오리들의 비밀","voice":"ko-KR-HyunsuNeural","disclosure":"1992년 실제 사고를 바탕으로 한 시각적 재구성. 장난감의 정확한 이동 경로는 도식화했다.","scenes":[{"tts":"이 오리들은 목욕탕 대신, 태평양에 입장했습니다.","caption":"목욕탕 대신 태평양 입장","image":"00.png"},{"tts":"천구백구십이 년, 화물선이 북태평양에서 폭풍을 만났죠.","caption":"1992년 · 북태평양","image":"01.png"},{"tts":"바다로 떨어진 컨테이너 안에는, 목욕 장난감이 있었습니다.","caption":"컨테이너 안의 뜻밖의 화물","image":"02.png"},{"tts":"오리를 비롯한 장난감, 약 이만 구천 개가 풀려났습니다.","caption":"약 29,000개가 바다로","image":"03.png"},{"tts":"배도, 모터도, 목적지도 없이 흩어졌죠.","caption":"엔진 없음 · 목적지 없음","image":"04.png"},{"tts":"시간이 흐르고, 장난감들이 해안에서 발견됩니다.","caption":"그런데 해변에 나타났다","image":"05.png"},{"tts":"그런데 말이죠. 과학자들에게는 이게 단순한 분실물이 아니었습니다.","caption":"그런데 말이죠…","image":"06.png"},{"tts":"어디서 발견됐는지 모으면, 보이지 않던 바닷길이 드러나거든요.","caption":"발견 위치가 바닷길의 단서","image":"07.png"},{"tts":"물 위에 떠 있는 장난감을 해류와 바람이 움직인 겁니다.","caption":"운전자는 해류와 바람","image":"08.png"},{"tts":"바다는 가만히 있는 거대한 수영장이 아니었죠.","caption":"멈춰 있는 물이 아니다","image":"09.png"},{"tts":"큰 원을 그리며 흐르는 해류에, 떠다니는 물건이 모이기도 합니다.","caption":"빙글빙글 도는 거대한 흐름","image":"10.png"},{"tts":"연구자들은 사고에서 나온 자료로, 해류를 더 잘 이해했습니다.","caption":"분실물이 연구 자료가 되다","image":"11.png"},{"tts":"물론 바다에 장난감을 버려도 된다는 이야기는 아닙니다.","caption":"실제 사고 · 바다 투기 금지","image":"12.png"},{"tts":"목욕탕에 갔어야 할 오리들이, 바다가 움직인다는 단서를 남긴 거죠.","caption":"목욕탕 대신 바닷길을 보여준 오리","image":"13.png"}]},{"track":4,"slug":"upstairs_without_upstairs","title":"윗집 없는 집","voice":"ko-KR-SunHiNeural","scenes":[{"tts":"윗집이 없는 집에서, 매일 발소리가 났다.","caption":"윗집이 없는 집에서, 매일 발소리가 났다.","image":"00.png"},{"tts":"천장은 낮았고, 창문은 열리지 않았다.","caption":"천장은 낮았고, 창문은 열리지 않았다.","image":"01.png"},{"tts":"집주인은 바람 소리라 했다.","caption":"집주인은 바람 소리라 했다.","image":"02.png"},{"tts":"그날 밤, 식탁 위 물이 흔들렸다.","caption":"그날 밤, 식탁 위 물이 흔들렸다.","image":"03.png"},{"tts":"그리고 발소리가 멈췄다.","caption":"그리고 발소리가 멈췄다.","image":"04.png"},{"tts":"누군가 지붕을 긁고 있었다.","caption":"누군가 지붕을 긁고 있었다.","image":"05.png"},{"tts":"나는 처음으로 현관문을 열었다.","caption":"나는 처음으로 현관문을 열었다.","image":"06.png"},{"tts":"문밖에는 골목도, 계단도 없었다.","caption":"문밖에는 골목도, 계단도 없었다.","image":"07.png"},{"tts":"끝이 보이지 않는 나무 바닥뿐이었다.","caption":"끝이 보이지 않는 나무 바닥뿐이었다.","image":"08.png"},{"tts":"그때 천장이 통째로 들렸다.","caption":"그때 천장이 통째로 들렸다.","image":"09.png"},{"tts":"발소리의 주인이, 나를 내려다봤다.","caption":"발소리의 주인이, 나를 내려다봤다.","image":"10.png"},{"tts":"여기는 집이 아니라, 고양이 장난감이었다.","caption":"여기는 집이 아니라, 고양이 장난감이었다.","image":"11.png"}]},{"track":5,"slug":"earth_rope_quiz","title":"지구의 줄을 딱 1미터 늘리면?","voice":"ko-KR-SunHiNeural","scenes":[{"tts":"지구에 줄을 딱 맞게 감았어.","caption":"지구에 딱 맞게 감은 줄","image":"00.png"},{"tts":"줄을 일 미터만 늘려서 고르게 띄우면?","caption":"1m 늘려서 고르게 띄우면?","image":"01.png"},{"tts":"지나갈 수 있는 가장 큰 건?","caption":"지나갈 수 있는 가장 큰 것은?","image":"02.png"},{"tts":"종이? 개미? 고양이?","caption":"① 종이 ② 개미 ③ 고양이","image":"03.png"},{"tts":"삼.","caption":"골랐어?","image":"04.png"},{"tts":"이.","caption":"생각보다 넓을까?","image":"05.png"},{"tts":"일.","caption":"정답 공개!","image":"06.png"},{"tts":"정답은 약 십육 센티미터!","caption":"약 15.9cm!","image":"07.png"},{"tts":"작은 고양이도 몸을 낮추면 통과할 틈이야.","caption":"작은 고양이가 낮게 지나갈 틈","image":"08.png"},{"tts":"둘레가 늘어난 만큼을 이 파이로 나누면 돼.","caption":"높이 증가 = 늘어난 둘레 ÷ 2π","image":"09.png"},{"tts":"원래 지구 크기는 계산에서 사라져.","caption":"원래 반지름은 사라진다","image":"10.png"},{"tts":"그래서 테니스공도 똑같아.","caption":"테니스공도 똑같이 15.9cm","image":"11.png"},{"tts":"너는 처음에 몇 번 골랐어?","caption":"처음에 몇 번 골랐어?","image":"12.png"}],"pitch":"+17Hz"}]
+          PLAN_JSON
+          python3 - <<'PYTHON'
+          import base64, concurrent.futures, json, os,pathlib,re,subprocess,time,urllib.request,urllib.error,zipfile
+          plan=json.loads(pathlib.Path('plan_input.json').read_text())
+          key=os.environ['TYPECAST_API_KEY']
+          if not key: raise SystemExit('Typecast secret absent')
+          headers={'X-API-KEY':key,'Content-Type':'application/json'}
+          def request(path,data=None):
+              req=urllib.request.Request('https://api.typecast.ai'+path,data=json.dumps(data).encode() if data is not None else None,headers=headers)
+              return urllib.request.urlopen(req,timeout=40)
+          with request('/v3/voices?model=ssfm-v31') as f: result=json.load(f)
+          def listify(x):
+              if isinstance(x,list): return x
+              if isinstance(x,dict):
+                  for k in ['voices','data','items','results','result']:
+                      if k in x:
+                          y=listify(x[k])
+                          if y:return y
+              return []
+          vs=[v for v in listify(result) if isinstance(v,dict) and str(v.get('voice_id','')).startswith('tc_')]
+          if not vs: raise SystemExit('No compatible built-in voices listed')
+          def rank(v):
+              name=str(v.get('name',''))+' '+str(v.get('voice_name',''))
+              return (bool(re.search('[가-힣]',name)), 'KOR' in json.dumps(v,ensure_ascii=False).upper())
+          vs.sort(key=rank,reverse=True)
+          seen=set(); voices={}
+          for cfg in plan:
+              i=cfg['track']; gender={1:'male',2:'male',3:'female',4:'female',5:'male'}[i]
+              eligible=[v for v in vs if v['voice_id'] not in seen]
+              v=next((v for v in eligible if str(v.get('gender','')).lower()==gender),None) or (eligible or vs)[0]
+              voices[i]=v; seen.add(v['voice_id'])
+              print('Track',i,'selected a distinct built-in voice:',v.get('name') or v.get('voice_name') or v['voice_id'],flush=True)
+          root=pathlib.Path('generated_audio')
+          def task(cfg,j,s):
+              i=cfg['track']; voice=voices[i]; target=root/f'track_{i:02}';target.mkdir(parents=True,exist_ok=True)
+              aud=target/f'{j:02}.mp3'; fmt=target/f'{j:02}.json'; text=s['tts']
+              if not text.strip():
+                  fmt.write_text(json.dumps({'duration':0,'engine':'intentional pause','source':text,'words':[]}));return True
+              payload={'text':text,'voice_id':voice['voice_id'],'model':'ssfm-v31','language':'KOR','output':{'audio_format':'mp3','tempo':{1:1.13,2:1.18,3:1.10,4:.98,5:1.13}[i]}}
+              for attempt in range(3):
+                  try:
+                      chunks=[];words=[]
+                      with request('/v1/text-to-speech/stream/with-timestamps?granularity=word',payload) as res:
+                          for line in res:
+                              if not line.strip():continue
+                              x=json.loads(line)
+                              if x.get('audio'):chunks.append(base64.b64decode(x['audio']))
+                              words.extend({'text':w['text'],'start':w['start'],'duration':w['end']-w['start']} for w in x.get('words') or [])
+                      if not chunks: raise RuntimeError('Empty audio')
+                      aud.write_bytes(b''.join(chunks))
+                      dur=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(aud)],stderr=subprocess.DEVNULL))
+                      fmt.write_text(json.dumps({'duration':dur,'engine':'Typecast','source':text,'words':words,'voice':voice.get('name') or voice['voice_id']},ensure_ascii=False))
+                      return True
+                  except urllib.error.HTTPError as e:
+                      if e.code in (400,401,402,403,404,422) or attempt==2:
+                          print(f'track {i}, scene {j}: Typecast HTTP {e.code}',flush=True);return False
+                  except Exception as e:
+                      if attempt==2: print(f'track {i}, scene {j}: {type(e).__name__}',flush=True);return False
+                  time.sleep((attempt+1)*2)
+              return False
+          with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
+              jobs=[pool.submit(task,cfg,j,s) for cfg in plan for j,s in enumerate(cfg['scenes']) if (cfg['track'],j) in {(1,9),(2,15)}]
+              done=sum(f.result() for f in concurrent.futures.as_completed(jobs))
+          print(f'Generated {done}/{len(jobs)} Typecast scene files',flush=True)
+          if not done: raise SystemExit('No usable audio')
+          with zipfile.ZipFile('audio_transfer.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(root.rglob('*')):
+                  if p.is_file():z.write(p,p.relative_to(root))
+          blob=pathlib.Path('audio_transfer.zip').read_bytes()
+          dest=pathlib.Path('typecast-transfer');dest.mkdir(exist_ok=True)
+          block=98304
+          for i in range(0,len(blob),block):
+              (dest/f'{i//block:03}.b64').write_text(base64.b64encode(blob[i:i+block]).decode())
+          (dest/'manifest.json').write_text(json.dumps({'parts':(len(blob)+block-1)//block,'raw_bytes':len(blob),'scenes_completed':done,'scenes_requested':len(jobs)}))
+          PYTHON
+      - name: Transfer only generated narration to the private repository
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add typecast-transfer
+          git commit -m 'Save Typecast audio and native word timing'
+          git push origin HEAD:refs/heads/typecast-audio-retry
