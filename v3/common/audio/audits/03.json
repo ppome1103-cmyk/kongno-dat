@@ -1,0 +1,274 @@
+{
+  "title": "화성기후궤도선 / 편집국의 마지막 교신",
+  "duration_s": 30,
+  "cue_count": 24,
+  "independent_cues": [
+    {
+      "name": "무전 절단",
+      "second": 0.0,
+      "frame_30": 0,
+      "sources": [
+        "k/creak3",
+        "k/metalLatch"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "헤드라인 활자",
+      "second": 1.2,
+      "frame_30": 36,
+      "sources": [
+        "k/bookPlace2",
+        "k/beltHandle1",
+        "k/bookClose"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "통신 끊김",
+      "second": 2.4,
+      "frame_30": 72,
+      "sources": [
+        "k/metalPot3",
+        "claves",
+        "k/creak1"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "날짜 스탬프",
+      "second": 3.6,
+      "frame_30": 108,
+      "sources": [
+        "k/bookPlace2",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "지구 지도 펼침",
+      "second": 4.8,
+      "frame_30": 144,
+      "sources": [
+        "k/bookFlip2",
+        "k/cloth2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "콜로라도 핀",
+      "second": 6.0,
+      "frame_30": 180,
+      "sources": [
+        "k/metalClick",
+        "k/bookPlace1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "캘리포니아 핀",
+      "second": 7.2,
+      "frame_30": 216,
+      "sources": [
+        "k/metalClick",
+        "k/bookPlace1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "전송자료 타자",
+      "second": 8.4,
+      "frame_30": 252,
+      "sources": [
+        "k/metalLatch",
+        "k/beltHandle2",
+        "k/metalClick",
+        "k/bookPlace3"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "파일 열기",
+      "second": 9.6,
+      "frame_30": 288,
+      "sources": [
+        "k/bookFlip1",
+        "k/cloth2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "운동량 메모",
+      "second": 10.8,
+      "frame_30": 324,
+      "sources": [
+        "k/metalLatch",
+        "k/beltHandle2",
+        "k/metalClick"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "송신측 숫자 1",
+      "second": 12.0,
+      "frame_30": 360,
+      "sources": [
+        "k/bookPlace2",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "파운드힘초 밑줄",
+      "second": 13.2,
+      "frame_30": 396,
+      "sources": [
+        "k/cloth4",
+        "k/bookPlace3"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "수신측 숫자 1",
+      "second": 14.4,
+      "frame_30": 432,
+      "sources": [
+        "k/bookPlace2",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "뉴턴초 밑줄",
+      "second": 15.6,
+      "frame_30": 468,
+      "sources": [
+        "k/cloth3",
+        "k/metalClick"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "두 지면 겹침",
+      "second": 16.8,
+      "frame_30": 504,
+      "sources": [
+        "k/bookFlip3",
+        "k/cloth2",
+        "k/bookFlip2"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "4.45배 차이",
+      "second": 18.0,
+      "frame_30": 540,
+      "sources": [
+        "k/bookPlace2",
+        "k/beltHandle1",
+        "k/metalPot2"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "확대경 놓임",
+      "second": 19.4,
+      "frame_30": 582,
+      "sources": [
+        "k/metalLatch",
+        "k/bookPlace2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "궤도 그래프",
+      "second": 20.7,
+      "frame_30": 621,
+      "sources": [
+        "k/bookFlip1",
+        "k/cloth2",
+        "k/metalPot3",
+        "claves"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "예상 궤도",
+      "second": 22.1,
+      "frame_30": 663,
+      "sources": [
+        "k/metalPot3",
+        "claves"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "실제 접근",
+      "second": 23.4,
+      "frame_30": 702,
+      "sources": [
+        "k/metalPot3",
+        "claves",
+        "k/cloth1"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "마지막 신호 절단",
+      "second": 24.7,
+      "frame_30": 741,
+      "sources": [
+        "k/creak3",
+        "k/metalLatch",
+        "k/dropLeather"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "최종 기사 문장",
+      "second": 26.0,
+      "frame_30": 780,
+      "sources": [
+        "k/metalLatch",
+        "k/beltHandle2",
+        "k/metalClick",
+        "k/bookPlace3"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "증거 도장",
+      "second": 27.3,
+      "frame_30": 819,
+      "sources": [
+        "k/bookPlace2",
+        "k/beltHandle1",
+        "k/bookClose"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "NASA 출처 페이지",
+      "second": 28.5,
+      "frame_30": 855,
+      "sources": [
+        "k/bookFlip3",
+        "k/cloth2"
+      ],
+      "layer_count": 2
+    }
+  ],
+  "music_hits": 58,
+  "instruments": {
+    "pizz": 20,
+    "bassoon": 10,
+    "k/metalPot1": 5,
+    "k/bookPlace3": 23
+  },
+  "aac_lufs_i": -15.18,
+  "aac_true_peak_dbtp": -1.11,
+  "aac_lra_lu": 3.2,
+  "master_pass": true,
+  "m4a_sha256": "2ad6c84e02a311664bfbb58b14ed7dcbb65b09f6a1adc2fc205401f6a663ff12",
+  "s24_wav_sha256": "1afd96d5dc0e4fb28d9e6f4f719c4b746debb6b6579e7b7ed33bf9b5375a768a"
+}

@@ -1,0 +1,1165 @@
+{
+ "title": "화성기후궤도선 / 편집국의 마지막 교신",
+ "duration": 30,
+ "music_gain": 0.58,
+ "palette": {
+  "cello": {
+   "key": "pizz",
+   "lp": 1050,
+   "decay": 0.62
+  },
+  "foghorn": {
+   "key": "bassoon",
+   "lp": 1200,
+   "reverse": true
+  },
+  "stop": {
+   "key": "k/metalPot1",
+   "lp": 1250,
+   "decay": 0.19
+  },
+  "paper": {
+   "key": "k/bookPlace3",
+   "hp": 420,
+   "lp": 2600,
+   "decay": 0.032
+  }
+ },
+ "notes": [
+  {
+   "s": 0.05,
+   "instrument": "cello",
+   "semi": -10,
+   "gain": 0.49,
+   "length": 1.3,
+   "pan": -0.11
+  },
+  {
+   "s": 0.8929,
+   "instrument": "foghorn",
+   "semi": -4,
+   "gain": 0.24,
+   "length": 0.75,
+   "pan": 0.11,
+   "echo": 0.16,
+   "echo_gain": 0.19
+  },
+  {
+   "s": 1.8571,
+   "instrument": "cello",
+   "semi": -5,
+   "gain": 0.27,
+   "length": 0.75,
+   "pan": 0.05,
+   "reverse": true
+  },
+  {
+   "s": 2.3,
+   "instrument": "stop",
+   "semi": -9,
+   "gain": 0.18,
+   "length": 0.38,
+   "pan": 0.08,
+   "echo": 0.13
+  },
+  {
+   "s": 0.7143,
+   "instrument": "paper",
+   "semi": 0,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 2.1429,
+   "instrument": "paper",
+   "semi": -2,
+   "gain": 0.09,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 2.9071,
+   "instrument": "cello",
+   "semi": -5,
+   "gain": 0.49,
+   "length": 1.3,
+   "pan": -0.11
+  },
+  {
+   "s": 3.75,
+   "instrument": "foghorn",
+   "semi": 1,
+   "gain": 0.24,
+   "length": 0.75,
+   "pan": 0.11,
+   "echo": 0.16,
+   "echo_gain": 0.19
+  },
+  {
+   "s": 4.7143,
+   "instrument": "cello",
+   "semi": 0,
+   "gain": 0.27,
+   "length": 0.75,
+   "pan": 0.05,
+   "reverse": true
+  },
+  {
+   "s": 3.5714,
+   "instrument": "paper",
+   "semi": -2,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 5.0,
+   "instrument": "paper",
+   "semi": -2,
+   "gain": 0.09,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 5.7643,
+   "instrument": "cello",
+   "semi": -9,
+   "gain": 0.49,
+   "length": 1.3,
+   "pan": -0.11
+  },
+  {
+   "s": 6.6071,
+   "instrument": "foghorn",
+   "semi": -3,
+   "gain": 0.24,
+   "length": 0.75,
+   "pan": 0.11,
+   "echo": 0.16,
+   "echo_gain": 0.19
+  },
+  {
+   "s": 7.5714,
+   "instrument": "cello",
+   "semi": -4,
+   "gain": 0.27,
+   "length": 0.75,
+   "pan": 0.05,
+   "reverse": true
+  },
+  {
+   "s": 8.0143,
+   "instrument": "stop",
+   "semi": -9,
+   "gain": 0.18,
+   "length": 0.38,
+   "pan": 0.08,
+   "echo": 0.13
+  },
+  {
+   "s": 6.4286,
+   "instrument": "paper",
+   "semi": 3,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 7.8571,
+   "instrument": "paper",
+   "semi": 0,
+   "gain": 0.09,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 8.6214,
+   "instrument": "cello",
+   "semi": -12,
+   "gain": 0.49,
+   "length": 1.3,
+   "pan": -0.11
+  },
+  {
+   "s": 9.4643,
+   "instrument": "foghorn",
+   "semi": -6,
+   "gain": 0.24,
+   "length": 0.75,
+   "pan": 0.11,
+   "echo": 0.16,
+   "echo_gain": 0.19
+  },
+  {
+   "s": 10.4286,
+   "instrument": "cello",
+   "semi": -7,
+   "gain": 0.27,
+   "length": 0.75,
+   "pan": 0.05,
+   "reverse": true
+  },
+  {
+   "s": 9.2857,
+   "instrument": "paper",
+   "semi": 3,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 10.7143,
+   "instrument": "paper",
+   "semi": -2,
+   "gain": 0.09,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 11.4786,
+   "instrument": "cello",
+   "semi": -10,
+   "gain": 0.49,
+   "length": 1.3,
+   "pan": -0.11
+  },
+  {
+   "s": 12.3214,
+   "instrument": "foghorn",
+   "semi": -4,
+   "gain": 0.24,
+   "length": 0.75,
+   "pan": 0.11,
+   "echo": 0.16,
+   "echo_gain": 0.19
+  },
+  {
+   "s": 13.2857,
+   "instrument": "cello",
+   "semi": -5,
+   "gain": 0.27,
+   "length": 0.75,
+   "pan": 0.05,
+   "reverse": true
+  },
+  {
+   "s": 13.7286,
+   "instrument": "stop",
+   "semi": -9,
+   "gain": 0.18,
+   "length": 0.38,
+   "pan": 0.08,
+   "echo": 0.13
+  },
+  {
+   "s": 12.1429,
+   "instrument": "paper",
+   "semi": -2,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 13.5714,
+   "instrument": "paper",
+   "semi": 3,
+   "gain": 0.09,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 14.3357,
+   "instrument": "cello",
+   "semi": -8,
+   "gain": 0.49,
+   "length": 1.3,
+   "pan": -0.11
+  },
+  {
+   "s": 15.1786,
+   "instrument": "foghorn",
+   "semi": -2,
+   "gain": 0.24,
+   "length": 0.75,
+   "pan": 0.11,
+   "echo": 0.16,
+   "echo_gain": 0.19
+  },
+  {
+   "s": 16.1429,
+   "instrument": "cello",
+   "semi": -3,
+   "gain": 0.27,
+   "length": 0.75,
+   "pan": 0.05,
+   "reverse": true
+  },
+  {
+   "s": 15.0,
+   "instrument": "paper",
+   "semi": -2,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 16.4286,
+   "instrument": "paper",
+   "semi": 0,
+   "gain": 0.09,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 17.1929,
+   "instrument": "cello",
+   "semi": -13,
+   "gain": 0.49,
+   "length": 1.3,
+   "pan": -0.11
+  },
+  {
+   "s": 18.0357,
+   "instrument": "foghorn",
+   "semi": -7,
+   "gain": 0.24,
+   "length": 0.75,
+   "pan": 0.11,
+   "echo": 0.16,
+   "echo_gain": 0.19
+  },
+  {
+   "s": 19.0,
+   "instrument": "cello",
+   "semi": -8,
+   "gain": 0.27,
+   "length": 0.75,
+   "pan": 0.05,
+   "reverse": true
+  },
+  {
+   "s": 19.4429,
+   "instrument": "stop",
+   "semi": -9,
+   "gain": 0.18,
+   "length": 0.38,
+   "pan": 0.08,
+   "echo": 0.13
+  },
+  {
+   "s": 17.5,
+   "instrument": "paper",
+   "semi": 3,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 18.2143,
+   "instrument": "paper",
+   "semi": 3,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 19.2857,
+   "instrument": "paper",
+   "semi": 0,
+   "gain": 0.09,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 20.05,
+   "instrument": "cello",
+   "semi": -12,
+   "gain": 0.49,
+   "length": 1.3,
+   "pan": -0.11
+  },
+  {
+   "s": 20.8929,
+   "instrument": "foghorn",
+   "semi": -6,
+   "gain": 0.24,
+   "length": 0.75,
+   "pan": 0.11,
+   "echo": 0.16,
+   "echo_gain": 0.19
+  },
+  {
+   "s": 21.8571,
+   "instrument": "cello",
+   "semi": -7,
+   "gain": 0.27,
+   "length": 0.75,
+   "pan": 0.05,
+   "reverse": true
+  },
+  {
+   "s": 20.3571,
+   "instrument": "paper",
+   "semi": 0,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 21.0714,
+   "instrument": "paper",
+   "semi": 3,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 22.1429,
+   "instrument": "paper",
+   "semi": 0,
+   "gain": 0.09,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 22.9071,
+   "instrument": "cello",
+   "semi": -10,
+   "gain": 0.49,
+   "length": 1.3,
+   "pan": -0.11
+  },
+  {
+   "s": 23.75,
+   "instrument": "foghorn",
+   "semi": -4,
+   "gain": 0.24,
+   "length": 0.75,
+   "pan": 0.11,
+   "echo": 0.16,
+   "echo_gain": 0.19
+  },
+  {
+   "s": 24.7143,
+   "instrument": "cello",
+   "semi": -5,
+   "gain": 0.27,
+   "length": 0.75,
+   "pan": 0.05,
+   "reverse": true
+  },
+  {
+   "s": 25.1571,
+   "instrument": "stop",
+   "semi": -9,
+   "gain": 0.18,
+   "length": 0.38,
+   "pan": 0.08,
+   "echo": 0.13
+  },
+  {
+   "s": 23.2143,
+   "instrument": "paper",
+   "semi": 3,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 23.9286,
+   "instrument": "paper",
+   "semi": -2,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": 0.26
+  },
+  {
+   "s": 25.7643,
+   "instrument": "cello",
+   "semi": -7,
+   "gain": 0.49,
+   "length": 1.3,
+   "pan": -0.11
+  },
+  {
+   "s": 26.6071,
+   "instrument": "foghorn",
+   "semi": -1,
+   "gain": 0.24,
+   "length": 0.75,
+   "pan": 0.11,
+   "echo": 0.16,
+   "echo_gain": 0.19
+  },
+  {
+   "s": 27.5714,
+   "instrument": "cello",
+   "semi": -2,
+   "gain": 0.27,
+   "length": 0.75,
+   "pan": 0.05,
+   "reverse": true
+  },
+  {
+   "s": 26.0714,
+   "instrument": "paper",
+   "semi": -2,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 26.7857,
+   "instrument": "paper",
+   "semi": -2,
+   "gain": 0.13,
+   "length": 0.13,
+   "pan": -0.3
+  },
+  {
+   "s": 27.8571,
+   "instrument": "paper",
+   "semi": -2,
+   "gain": 0.09,
+   "length": 0.13,
+   "pan": -0.3
+  }
+ ],
+ "cues": [
+  {
+   "s": 0,
+   "name": "무전 절단",
+   "gain": 0.58,
+   "pan": 0.08,
+   "layers": [
+    {
+     "key": "k/creak3",
+     "gain": 0.55,
+     "semi": 13,
+     "length": 0.13,
+     "hp": 900
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.72,
+     "semi": 0,
+     "length": 0.18,
+     "delay": 0.029
+    }
+   ]
+  },
+  {
+   "s": 1.2,
+   "name": "헤드라인 활자",
+   "gain": 0.58,
+   "pan": -0.12,
+   "layers": [
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.57,
+     "semi": -4,
+     "length": 0.15
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.33,
+     "semi": 4,
+     "length": 0.09,
+     "delay": 0.022
+    },
+    {
+     "key": "k/bookClose",
+     "gain": 0.38,
+     "semi": -5,
+     "length": 0.24
+    }
+   ]
+  },
+  {
+   "s": 2.4,
+   "name": "통신 끊김",
+   "gain": 0.58,
+   "pan": 0.15,
+   "layers": [
+    {
+     "key": "k/metalPot3",
+     "gain": 0.43,
+     "semi": 5,
+     "length": 0.26,
+     "hp": 900,
+     "lp": 4200,
+     "decay": 0.082
+    },
+    {
+     "key": "claves",
+     "gain": 0.28,
+     "semi": 5,
+     "length": 0.1,
+     "echo": 0.22,
+     "echo_gain": 0.29
+    },
+    {
+     "key": "k/creak1",
+     "gain": 0.38,
+     "semi": 16,
+     "length": 0.11,
+     "delay": 0.065
+    }
+   ]
+  },
+  {
+   "s": 3.6,
+   "name": "날짜 스탬프",
+   "gain": 0.58,
+   "pan": -0.1,
+   "layers": [
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.57,
+     "semi": 2,
+     "length": 0.15
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.33,
+     "semi": 10,
+     "length": 0.09,
+     "delay": 0.022
+    }
+   ]
+  },
+  {
+   "s": 4.8,
+   "name": "지구 지도 펼침",
+   "gain": 0.62,
+   "pan": -0.19,
+   "layers": [
+    {
+     "key": "k/bookFlip2",
+     "gain": 0.86,
+     "semi": -3,
+     "length": 0.38
+    },
+    {
+     "key": "k/cloth2",
+     "gain": 0.28,
+     "semi": -8,
+     "length": 0.26,
+     "delay": 0.07
+    }
+   ]
+  },
+  {
+   "s": 6,
+   "name": "콜로라도 핀",
+   "gain": 0.58,
+   "pan": -0.31,
+   "layers": [
+    {
+     "key": "k/metalClick",
+     "gain": 0.7,
+     "semi": 7,
+     "length": 0.085,
+     "hp": 750
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.53,
+     "semi": 4,
+     "length": 0.095
+    }
+   ]
+  },
+  {
+   "s": 7.2,
+   "name": "캘리포니아 핀",
+   "gain": 0.58,
+   "pan": 0.27,
+   "layers": [
+    {
+     "key": "k/metalClick",
+     "gain": 0.7,
+     "semi": 11,
+     "length": 0.085,
+     "hp": 750
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.53,
+     "semi": 8,
+     "length": 0.095
+    }
+   ]
+  },
+  {
+   "s": 8.4,
+   "name": "전송자료 타자",
+   "gain": 0.58,
+   "pan": -0.1,
+   "layers": [
+    {
+     "key": "k/metalLatch",
+     "gain": 0.62,
+     "semi": 4,
+     "length": 0.083,
+     "delay": 0.0,
+     "lp": 5600
+    },
+    {
+     "key": "k/beltHandle2",
+     "gain": 0.565,
+     "semi": 8,
+     "length": 0.083,
+     "delay": 0.073,
+     "lp": 5600
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.51,
+     "semi": 2,
+     "length": 0.083,
+     "delay": 0.146,
+     "lp": 5600
+    },
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.45499999999999996,
+     "semi": 5,
+     "length": 0.083,
+     "delay": 0.21899999999999997,
+     "lp": 5600
+    }
+   ]
+  },
+  {
+   "s": 9.6,
+   "name": "파일 열기",
+   "gain": 0.58,
+   "pan": 0.15,
+   "layers": [
+    {
+     "key": "k/bookFlip1",
+     "gain": 0.86,
+     "semi": -1,
+     "length": 0.38
+    },
+    {
+     "key": "k/cloth2",
+     "gain": 0.28,
+     "semi": -6,
+     "length": 0.26,
+     "delay": 0.07
+    }
+   ]
+  },
+  {
+   "s": 10.8,
+   "name": "운동량 메모",
+   "gain": 0.55,
+   "pan": -0.18,
+   "layers": [
+    {
+     "key": "k/metalLatch",
+     "gain": 0.62,
+     "semi": 6,
+     "length": 0.083,
+     "delay": 0.0,
+     "lp": 5600
+    },
+    {
+     "key": "k/beltHandle2",
+     "gain": 0.565,
+     "semi": 8,
+     "length": 0.083,
+     "delay": 0.073,
+     "lp": 5600
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.51,
+     "semi": 1,
+     "length": 0.083,
+     "delay": 0.146,
+     "lp": 5600
+    }
+   ]
+  },
+  {
+   "s": 12,
+   "name": "송신측 숫자 1",
+   "gain": 0.58,
+   "pan": -0.22,
+   "layers": [
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.57,
+     "semi": 0,
+     "length": 0.15
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.33,
+     "semi": 8,
+     "length": 0.09,
+     "delay": 0.022
+    }
+   ]
+  },
+  {
+   "s": 13.2,
+   "name": "파운드힘초 밑줄",
+   "gain": 0.56,
+   "pan": -0.22,
+   "layers": [
+    {
+     "key": "k/cloth4",
+     "gain": 0.66,
+     "semi": 2,
+     "length": 0.31,
+     "hp": 800
+    },
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.24,
+     "semi": 10,
+     "length": 0.09,
+     "delay": 0.12
+    }
+   ]
+  },
+  {
+   "s": 14.4,
+   "name": "수신측 숫자 1",
+   "gain": 0.58,
+   "pan": 0.24,
+   "layers": [
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.57,
+     "semi": 3,
+     "length": 0.15
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.33,
+     "semi": 11,
+     "length": 0.09,
+     "delay": 0.022
+    }
+   ]
+  },
+  {
+   "s": 15.6,
+   "name": "뉴턴초 밑줄",
+   "gain": 0.57,
+   "pan": 0.22,
+   "layers": [
+    {
+     "key": "k/cloth3",
+     "gain": 0.7,
+     "semi": 6,
+     "length": 0.27,
+     "hp": 800
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.29,
+     "semi": 6,
+     "length": 0.1,
+     "delay": 0.12
+    }
+   ]
+  },
+  {
+   "s": 16.8,
+   "name": "두 지면 겹침",
+   "gain": 0.61,
+   "pan": 0,
+   "layers": [
+    {
+     "key": "k/bookFlip3",
+     "gain": 0.86,
+     "semi": 1,
+     "length": 0.38
+    },
+    {
+     "key": "k/cloth2",
+     "gain": 0.28,
+     "semi": -4,
+     "length": 0.26,
+     "delay": 0.07
+    },
+    {
+     "key": "k/bookFlip2",
+     "gain": 0.42,
+     "semi": -1,
+     "length": 0.25,
+     "delay": 0.12
+    }
+   ]
+  },
+  {
+   "s": 18,
+   "name": "4.45배 차이",
+   "gain": 0.69,
+   "pan": 0.05,
+   "layers": [
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.57,
+     "semi": -5,
+     "length": 0.15
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.33,
+     "semi": 3,
+     "length": 0.09,
+     "delay": 0.022
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.47,
+     "semi": -8,
+     "length": 0.48,
+     "lp": 1450,
+     "decay": 0.19
+    }
+   ]
+  },
+  {
+   "s": 19.4,
+   "name": "확대경 놓임",
+   "gain": 0.58,
+   "pan": -0.18,
+   "layers": [
+    {
+     "key": "k/metalLatch",
+     "gain": 0.52,
+     "semi": -5,
+     "length": 0.19
+    },
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.43,
+     "semi": -4,
+     "length": 0.2,
+     "delay": 0.05
+    }
+   ]
+  },
+  {
+   "s": 20.7,
+   "name": "궤도 그래프",
+   "gain": 0.58,
+   "pan": 0.09,
+   "layers": [
+    {
+     "key": "k/bookFlip1",
+     "gain": 0.86,
+     "semi": 3,
+     "length": 0.38
+    },
+    {
+     "key": "k/cloth2",
+     "gain": 0.28,
+     "semi": -2,
+     "length": 0.26,
+     "delay": 0.07
+    },
+    {
+     "key": "k/metalPot3",
+     "gain": 0.43,
+     "semi": 3,
+     "length": 0.26,
+     "hp": 900,
+     "lp": 4200,
+     "decay": 0.082
+    },
+    {
+     "key": "claves",
+     "gain": 0.28,
+     "semi": 3,
+     "length": 0.1,
+     "echo": 0.22,
+     "echo_gain": 0.29
+    }
+   ]
+  },
+  {
+   "s": 22.1,
+   "name": "예상 궤도",
+   "gain": 0.57,
+   "pan": -0.23,
+   "layers": [
+    {
+     "key": "k/metalPot3",
+     "gain": 0.43,
+     "semi": 5,
+     "length": 0.26,
+     "hp": 900,
+     "lp": 4200,
+     "decay": 0.082
+    },
+    {
+     "key": "claves",
+     "gain": 0.28,
+     "semi": 5,
+     "length": 0.1,
+     "echo": 0.22,
+     "echo_gain": 0.29
+    }
+   ]
+  },
+  {
+   "s": 23.4,
+   "name": "실제 접근",
+   "gain": 0.6,
+   "pan": 0.22,
+   "layers": [
+    {
+     "key": "k/metalPot3",
+     "gain": 0.43,
+     "semi": 1,
+     "length": 0.26,
+     "hp": 900,
+     "lp": 4200,
+     "decay": 0.082
+    },
+    {
+     "key": "claves",
+     "gain": 0.28,
+     "semi": 1,
+     "length": 0.1,
+     "echo": 0.22,
+     "echo_gain": 0.29
+    },
+    {
+     "key": "k/cloth1",
+     "gain": 0.4,
+     "semi": -5,
+     "length": 0.46,
+     "reverse": true
+    }
+   ]
+  },
+  {
+   "s": 24.7,
+   "name": "마지막 신호 절단",
+   "gain": 0.67,
+   "pan": 0,
+   "layers": [
+    {
+     "key": "k/creak3",
+     "gain": 0.68,
+     "semi": 16,
+     "length": 0.12,
+     "hp": 990
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.55,
+     "semi": -1,
+     "length": 0.17,
+     "delay": 0.07
+    },
+    {
+     "key": "k/dropLeather",
+     "gain": 0.47,
+     "semi": -8,
+     "length": 0.2,
+     "delay": 0.15
+    }
+   ]
+  },
+  {
+   "s": 26,
+   "name": "최종 기사 문장",
+   "gain": 0.56,
+   "pan": -0.14,
+   "layers": [
+    {
+     "key": "k/metalLatch",
+     "gain": 0.62,
+     "semi": 1,
+     "length": 0.083,
+     "delay": 0.0,
+     "lp": 5600
+    },
+    {
+     "key": "k/beltHandle2",
+     "gain": 0.565,
+     "semi": 5,
+     "length": 0.083,
+     "delay": 0.073,
+     "lp": 5600
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.51,
+     "semi": 6,
+     "length": 0.083,
+     "delay": 0.146,
+     "lp": 5600
+    },
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.45499999999999996,
+     "semi": 3,
+     "length": 0.083,
+     "delay": 0.21899999999999997,
+     "lp": 5600
+    }
+   ]
+  },
+  {
+   "s": 27.3,
+   "name": "증거 도장",
+   "gain": 0.64,
+   "pan": 0,
+   "layers": [
+    {
+     "key": "k/bookPlace2",
+     "gain": 0.57,
+     "semi": -7,
+     "length": 0.15
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.33,
+     "semi": 1,
+     "length": 0.09,
+     "delay": 0.022
+    },
+    {
+     "key": "k/bookClose",
+     "gain": 0.56,
+     "semi": -3,
+     "length": 0.32
+    }
+   ]
+  },
+  {
+   "s": 28.5,
+   "name": "NASA 출처 페이지",
+   "gain": 0.55,
+   "pan": 0.11,
+   "layers": [
+    {
+     "key": "k/bookFlip3",
+     "gain": 0.86,
+     "semi": -4,
+     "length": 0.38
+    },
+    {
+     "key": "k/cloth2",
+     "gain": 0.28,
+     "semi": -9,
+     "length": 0.26,
+     "delay": 0.07
+    }
+   ]
+  }
+ ]
+}
