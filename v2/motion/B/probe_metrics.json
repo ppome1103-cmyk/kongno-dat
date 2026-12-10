@@ -1,0 +1,14 @@
+{
+  "engine": "Blender 4.3.2 Cycles CPU",
+  "count": 30,
+  "unique_pixel_hashes": 30,
+  "evidence": "keyframed orbit/dolly geometry; locally rendered consecutive pixel buffers",
+  "wall_s": 3.285,
+  "min_adjacent_rgb_mae": 1.072,
+  "first_last_rgb_mae": 21.446,
+  "resolution": [
+    180,
+    320
+  ],
+  "fps": 30
+}

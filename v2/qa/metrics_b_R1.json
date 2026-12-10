@@ -1,0 +1,227 @@
+{
+  "file": "b_r1.mp4",
+  "track": "b",
+  "round": "R1",
+  "sha256": "a12c8d4f00474c1232a5886531128c305b88e1be6c0e1f092022fb02082dc873",
+  "duration_s": 31.2,
+  "frames": 936,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "pixel_format": "yuv420p",
+  "fps": "30/1",
+  "codecs": [
+    "h264",
+    "aac"
+  ],
+  "av_end_delta_s": 0.0,
+  "grid_frames": 32,
+  "visual": {
+    "samples": 187,
+    "motion_sample_fps": 6,
+    "near_static_windows_s": [],
+    "near_static_endpoint_pairs_s": [],
+    "edge_black_fraction": {
+      "top": 0.0,
+      "bottom": 0.0,
+      "left": 0.0,
+      "right": 0.0
+    },
+    "black_frame_times_s": []
+  },
+  "audio": {
+    "integrated_lufs": -15.13,
+    "true_peak_dbtp": -1.32,
+    "mix_below_-48dBFS_over_250ms": [],
+    "narration_below_-48dBFS_over_250ms": [
+      [
+        0.8,
+        1.06
+      ]
+    ]
+  },
+  "dialogue_xcorr": {
+    "matched_windows": 30,
+    "total_windows": 30,
+    "max_abs_lag_ms": 0.0,
+    "windows": [
+      {
+        "s": 0.45,
+        "lag_ms": 0.0,
+        "r": 0.735
+      },
+      {
+        "s": 1.45,
+        "lag_ms": 0.0,
+        "r": 0.819
+      },
+      {
+        "s": 2.45,
+        "lag_ms": 0.0,
+        "r": 0.755
+      },
+      {
+        "s": 3.45,
+        "lag_ms": 0.0,
+        "r": 0.965
+      },
+      {
+        "s": 4.45,
+        "lag_ms": 0.0,
+        "r": 0.917
+      },
+      {
+        "s": 5.45,
+        "lag_ms": 0.0,
+        "r": 0.996
+      },
+      {
+        "s": 6.45,
+        "lag_ms": 0.0,
+        "r": 0.827
+      },
+      {
+        "s": 7.45,
+        "lag_ms": 0.0,
+        "r": 0.309
+      },
+      {
+        "s": 8.45,
+        "lag_ms": 0.0,
+        "r": 0.979
+      },
+      {
+        "s": 9.45,
+        "lag_ms": 0.0,
+        "r": 0.953
+      },
+      {
+        "s": 10.45,
+        "lag_ms": 0.0,
+        "r": 0.925
+      },
+      {
+        "s": 11.45,
+        "lag_ms": 0.0,
+        "r": 0.807
+      },
+      {
+        "s": 12.45,
+        "lag_ms": 0.0,
+        "r": 0.633
+      },
+      {
+        "s": 13.45,
+        "lag_ms": 0.0,
+        "r": 0.98
+      },
+      {
+        "s": 14.45,
+        "lag_ms": 0.0,
+        "r": 0.93
+      },
+      {
+        "s": 15.45,
+        "lag_ms": 0.0,
+        "r": 0.991
+      },
+      {
+        "s": 16.45,
+        "lag_ms": 0.0,
+        "r": 0.842
+      },
+      {
+        "s": 17.45,
+        "lag_ms": 0.0,
+        "r": 0.959
+      },
+      {
+        "s": 18.45,
+        "lag_ms": 0.0,
+        "r": 0.928
+      },
+      {
+        "s": 19.45,
+        "lag_ms": 0.0,
+        "r": 0.944
+      },
+      {
+        "s": 20.45,
+        "lag_ms": 0.0,
+        "r": 0.919
+      },
+      {
+        "s": 21.45,
+        "lag_ms": 0.0,
+        "r": 0.989
+      },
+      {
+        "s": 22.45,
+        "lag_ms": 0.0,
+        "r": 0.976
+      },
+      {
+        "s": 23.45,
+        "lag_ms": 0.0,
+        "r": 0.914
+      },
+      {
+        "s": 24.45,
+        "lag_ms": 0.0,
+        "r": 0.761
+      },
+      {
+        "s": 25.45,
+        "lag_ms": 0.0,
+        "r": 0.805
+      },
+      {
+        "s": 26.45,
+        "lag_ms": 0.0,
+        "r": 0.727
+      },
+      {
+        "s": 27.45,
+        "lag_ms": 0.0,
+        "r": 0.971
+      },
+      {
+        "s": 28.45,
+        "lag_ms": 0.0,
+        "r": 0.97
+      },
+      {
+        "s": 29.45,
+        "lag_ms": 0.0,
+        "r": 0.999
+      }
+    ]
+  },
+  "captions": {
+    "n": 66,
+    "visible_boxes": 66,
+    "natively_anchored": 66,
+    "max_onset_offset_s": 0.034,
+    "unsafe_boxes": [],
+    "missing_boxes": [],
+    "missing_timing": []
+  },
+  "sfx_count": 34,
+  "typecast_word_evidence_file_sha256": "ada406796df11d248d6b01c7276d377f869b8e44eb31fecd88b4f7cf37e5ce69",
+  "typecast_evidence_top_level": [
+    "duration",
+    "sr",
+    "engine",
+    "words",
+    "phrases",
+    "alignment"
+  ],
+  "source_words": 66,
+  "engine": "Typecast ssfm-v31",
+  "caption_words_match_source": true,
+  "actual_highlight_vs_source_max_s": 0.034,
+  "hard_metric_failures": [],
+  "requires_human_review": [],
+  "gate": "HOLD_FOR_VISUAL_AND_SOUND_REVIEW"
+}

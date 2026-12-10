@@ -1,0 +1,1683 @@
+{
+  "title": "접어 놓을걸",
+  "bpm": 160,
+  "quarter_seconds": 0.375,
+  "form": "소형 첼로/마림바 → 바순/클라베스 → 셰이커/스네어 기계 → 마감 정적·종지",
+  "recorded_instruments": [
+    "bassoon",
+    "claves",
+    "marimba",
+    "pizz",
+    "shaker",
+    "snare"
+  ],
+  "event_count": 238,
+  "events": [
+    {
+      "instrument": "pizz",
+      "at": 0.0,
+      "pitch": 45,
+      "gate": 0.44,
+      "gain": -16.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 0.75,
+      "pitch": 52,
+      "gate": 0.22,
+      "gain": -16.7
+    },
+    {
+      "instrument": "marimba",
+      "at": 0.014,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -23.2
+    },
+    {
+      "instrument": "pizz",
+      "at": 1.5,
+      "pitch": 45,
+      "gate": 0.44,
+      "gain": -16.7
+    },
+    {
+      "instrument": "pizz",
+      "at": 2.25,
+      "pitch": 52,
+      "gate": 0.22,
+      "gain": -17.0
+    },
+    {
+      "instrument": "marimba",
+      "at": 1.702,
+      "pitch": 72,
+      "gate": 0.28,
+      "gain": -22.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 3.0,
+      "pitch": 50,
+      "gate": 0.44,
+      "gain": -17.0
+    },
+    {
+      "instrument": "pizz",
+      "at": 3.75,
+      "pitch": 57,
+      "gate": 0.22,
+      "gain": -17.3
+    },
+    {
+      "instrument": "marimba",
+      "at": 3.014,
+      "pitch": 65,
+      "gate": 0.28,
+      "gain": -22.5
+    },
+    {
+      "instrument": "pizz",
+      "at": 4.5,
+      "pitch": 52,
+      "gate": 0.44,
+      "gain": -17.1
+    },
+    {
+      "instrument": "pizz",
+      "at": 5.25,
+      "pitch": 59,
+      "gate": 0.22,
+      "gain": -16.1
+    },
+    {
+      "instrument": "marimba",
+      "at": 4.702,
+      "pitch": 71,
+      "gate": 0.28,
+      "gain": -22.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 6.0,
+      "pitch": 45,
+      "gate": 0.44,
+      "gain": -16.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 6.75,
+      "pitch": 52,
+      "gate": 0.22,
+      "gain": -16.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 6.014,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -21.6
+    },
+    {
+      "instrument": "pizz",
+      "at": 7.5,
+      "pitch": 48,
+      "gate": 0.44,
+      "gain": -17.5
+    },
+    {
+      "instrument": "pizz",
+      "at": 8.25,
+      "pitch": 55,
+      "gate": 0.22,
+      "gain": -17.6
+    },
+    {
+      "instrument": "marimba",
+      "at": 7.702,
+      "pitch": 72,
+      "gate": 0.28,
+      "gain": -21.7
+    },
+    {
+      "instrument": "marimba",
+      "at": 8.076,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -21.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 8.639,
+      "pitch": 67,
+      "gate": 0.47,
+      "gain": -23.4
+    },
+    {
+      "instrument": "bassoon",
+      "at": 7.905,
+      "pitch": 60,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "bassoon",
+      "at": 8.842,
+      "pitch": 55,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "claves",
+      "at": 7.875,
+      "pitch": 1.0327442852354114,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "claves",
+      "at": 8.625,
+      "pitch": 1.0218660129463184,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 9.0,
+      "pitch": 50,
+      "gate": 0.44,
+      "gain": -17.0
+    },
+    {
+      "instrument": "pizz",
+      "at": 9.75,
+      "pitch": 57,
+      "gate": 0.22,
+      "gain": -16.6
+    },
+    {
+      "instrument": "marimba",
+      "at": 9.014,
+      "pitch": 65,
+      "gate": 0.28,
+      "gain": -23.0
+    },
+    {
+      "instrument": "marimba",
+      "at": 9.576,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -23.0
+    },
+    {
+      "instrument": "marimba",
+      "at": 10.045,
+      "pitch": 74,
+      "gate": 0.47,
+      "gain": -23.8
+    },
+    {
+      "instrument": "bassoon",
+      "at": 9.405,
+      "pitch": 62,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "bassoon",
+      "at": 10.342,
+      "pitch": 57,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "claves",
+      "at": 9.375,
+      "pitch": 0.9643486122010244,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "claves",
+      "at": 10.125,
+      "pitch": 0.9726085663453877,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 10.5,
+      "pitch": 52,
+      "gate": 0.44,
+      "gain": -17.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 11.25,
+      "pitch": 59,
+      "gate": 0.22,
+      "gain": -15.9
+    },
+    {
+      "instrument": "marimba",
+      "at": 10.701,
+      "pitch": 71,
+      "gate": 0.28,
+      "gain": -22.5
+    },
+    {
+      "instrument": "marimba",
+      "at": 10.983,
+      "pitch": 68,
+      "gate": 0.28,
+      "gain": -22.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 11.451,
+      "pitch": 64,
+      "gate": 0.47,
+      "gain": -22.8
+    },
+    {
+      "instrument": "bassoon",
+      "at": 10.905,
+      "pitch": 64,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "bassoon",
+      "at": 11.842,
+      "pitch": 59,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "claves",
+      "at": 10.875,
+      "pitch": 0.9839116775393439,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "claves",
+      "at": 11.625,
+      "pitch": 0.968032628792831,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 12.0,
+      "pitch": 45,
+      "gate": 0.44,
+      "gain": -17.7
+    },
+    {
+      "instrument": "pizz",
+      "at": 12.75,
+      "pitch": 52,
+      "gate": 0.22,
+      "gain": -16.5
+    },
+    {
+      "instrument": "marimba",
+      "at": 12.014,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -22.9
+    },
+    {
+      "instrument": "marimba",
+      "at": 12.295,
+      "pitch": 72,
+      "gate": 0.28,
+      "gain": -21.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 12.951,
+      "pitch": 74,
+      "gate": 0.47,
+      "gain": -22.7
+    },
+    {
+      "instrument": "bassoon",
+      "at": 12.405,
+      "pitch": 57,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "bassoon",
+      "at": 13.342,
+      "pitch": 52,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "claves",
+      "at": 12.375,
+      "pitch": 0.9945390057151479,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "claves",
+      "at": 13.125,
+      "pitch": 1.0057923204207024,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 13.5,
+      "pitch": 45,
+      "gate": 0.44,
+      "gain": -15.7
+    },
+    {
+      "instrument": "pizz",
+      "at": 14.25,
+      "pitch": 52,
+      "gate": 0.22,
+      "gain": -16.0
+    },
+    {
+      "instrument": "marimba",
+      "at": 13.701,
+      "pitch": 72,
+      "gate": 0.28,
+      "gain": -22.6
+    },
+    {
+      "instrument": "marimba",
+      "at": 14.076,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -22.0
+    },
+    {
+      "instrument": "marimba",
+      "at": 14.639,
+      "pitch": 67,
+      "gate": 0.47,
+      "gain": -21.5
+    },
+    {
+      "instrument": "bassoon",
+      "at": 13.905,
+      "pitch": 57,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "bassoon",
+      "at": 14.842,
+      "pitch": 52,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "claves",
+      "at": 13.875,
+      "pitch": 1.0120088470228648,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "claves",
+      "at": 14.625,
+      "pitch": 1.0698040975886336,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 15.0,
+      "pitch": 50,
+      "gate": 0.44,
+      "gain": -16.5
+    },
+    {
+      "instrument": "pizz",
+      "at": 15.75,
+      "pitch": 57,
+      "gate": 0.22,
+      "gain": -16.5
+    },
+    {
+      "instrument": "marimba",
+      "at": 15.014,
+      "pitch": 65,
+      "gate": 0.28,
+      "gain": -22.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 15.576,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -23.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 16.045,
+      "pitch": 74,
+      "gate": 0.47,
+      "gain": -21.8
+    },
+    {
+      "instrument": "bassoon",
+      "at": 15.405,
+      "pitch": 62,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "bassoon",
+      "at": 16.343,
+      "pitch": 57,
+      "gate": 0.21,
+      "gain": -21.4
+    },
+    {
+      "instrument": "claves",
+      "at": 15.375,
+      "pitch": 1.0138681473176252,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "claves",
+      "at": 16.125,
+      "pitch": 0.9922029408317365,
+      "gate": 0.1,
+      "gain": -26.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 16.5,
+      "pitch": 52,
+      "gate": 0.44,
+      "gain": -15.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 17.062,
+      "pitch": 59,
+      "gate": 0.22,
+      "gain": -16.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 17.531,
+      "pitch": 64,
+      "gate": 0.22,
+      "gain": -16.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 16.701,
+      "pitch": 71,
+      "gate": 0.28,
+      "gain": -21.9
+    },
+    {
+      "instrument": "marimba",
+      "at": 16.983,
+      "pitch": 68,
+      "gate": 0.28,
+      "gain": -23.5
+    },
+    {
+      "instrument": "marimba",
+      "at": 17.451,
+      "pitch": 64,
+      "gate": 0.47,
+      "gain": -22.0
+    },
+    {
+      "instrument": "bassoon",
+      "at": 16.905,
+      "pitch": 64,
+      "gate": 0.21,
+      "gain": -20.8
+    },
+    {
+      "instrument": "bassoon",
+      "at": 17.843,
+      "pitch": 59,
+      "gate": 0.21,
+      "gain": -20.8
+    },
+    {
+      "instrument": "claves",
+      "at": 16.688,
+      "pitch": 0.9837542057510825,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "claves",
+      "at": 17.25,
+      "pitch": 0.9979218855909046,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "claves",
+      "at": 17.812,
+      "pitch": 1.0175882590390866,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "shaker",
+      "at": 16.7,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 17.075,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 17.45,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 17.825,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "snare",
+      "at": 17.625,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "pizz",
+      "at": 18.0,
+      "pitch": 45,
+      "gate": 0.44,
+      "gain": -16.2
+    },
+    {
+      "instrument": "pizz",
+      "at": 18.562,
+      "pitch": 52,
+      "gate": 0.22,
+      "gain": -15.7
+    },
+    {
+      "instrument": "pizz",
+      "at": 19.031,
+      "pitch": 57,
+      "gate": 0.22,
+      "gain": -15.8
+    },
+    {
+      "instrument": "marimba",
+      "at": 18.014,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -22.6
+    },
+    {
+      "instrument": "marimba",
+      "at": 18.295,
+      "pitch": 72,
+      "gate": 0.28,
+      "gain": -21.7
+    },
+    {
+      "instrument": "marimba",
+      "at": 18.951,
+      "pitch": 74,
+      "gate": 0.47,
+      "gain": -21.2
+    },
+    {
+      "instrument": "bassoon",
+      "at": 18.405,
+      "pitch": 57,
+      "gate": 0.21,
+      "gain": -20.8
+    },
+    {
+      "instrument": "bassoon",
+      "at": 19.343,
+      "pitch": 52,
+      "gate": 0.21,
+      "gain": -20.8
+    },
+    {
+      "instrument": "claves",
+      "at": 18.188,
+      "pitch": 0.9972578137263965,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "claves",
+      "at": 18.75,
+      "pitch": 0.9594372757548978,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "claves",
+      "at": 19.312,
+      "pitch": 1.0178787528926176,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "shaker",
+      "at": 18.2,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 18.575,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 18.95,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 19.325,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "snare",
+      "at": 19.125,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "pizz",
+      "at": 19.5,
+      "pitch": 48,
+      "gate": 0.44,
+      "gain": -15.9
+    },
+    {
+      "instrument": "pizz",
+      "at": 20.062,
+      "pitch": 55,
+      "gate": 0.22,
+      "gain": -17.1
+    },
+    {
+      "instrument": "pizz",
+      "at": 20.531,
+      "pitch": 60,
+      "gate": 0.22,
+      "gain": -16.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 19.701,
+      "pitch": 72,
+      "gate": 0.28,
+      "gain": -20.9
+    },
+    {
+      "instrument": "marimba",
+      "at": 20.076,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -21.9
+    },
+    {
+      "instrument": "marimba",
+      "at": 20.639,
+      "pitch": 67,
+      "gate": 0.47,
+      "gain": -20.7
+    },
+    {
+      "instrument": "bassoon",
+      "at": 19.905,
+      "pitch": 60,
+      "gate": 0.21,
+      "gain": -20.8
+    },
+    {
+      "instrument": "bassoon",
+      "at": 20.843,
+      "pitch": 55,
+      "gate": 0.21,
+      "gain": -20.8
+    },
+    {
+      "instrument": "claves",
+      "at": 19.688,
+      "pitch": 0.9999486347626164,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "claves",
+      "at": 20.25,
+      "pitch": 1.009682335268279,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "claves",
+      "at": 20.812,
+      "pitch": 1.036000186797354,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "shaker",
+      "at": 19.7,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 20.075,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 20.45,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 20.825,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "snare",
+      "at": 20.625,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "pizz",
+      "at": 21.0,
+      "pitch": 50,
+      "gate": 0.44,
+      "gain": -16.7
+    },
+    {
+      "instrument": "pizz",
+      "at": 21.562,
+      "pitch": 57,
+      "gate": 0.22,
+      "gain": -15.1
+    },
+    {
+      "instrument": "pizz",
+      "at": 22.031,
+      "pitch": 62,
+      "gate": 0.22,
+      "gain": -15.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 21.014,
+      "pitch": 65,
+      "gate": 0.28,
+      "gain": -20.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 21.576,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -20.9
+    },
+    {
+      "instrument": "marimba",
+      "at": 22.045,
+      "pitch": 74,
+      "gate": 0.47,
+      "gain": -20.5
+    },
+    {
+      "instrument": "bassoon",
+      "at": 21.405,
+      "pitch": 62,
+      "gate": 0.21,
+      "gain": -20.8
+    },
+    {
+      "instrument": "bassoon",
+      "at": 22.343,
+      "pitch": 57,
+      "gate": 0.21,
+      "gain": -20.8
+    },
+    {
+      "instrument": "claves",
+      "at": 21.188,
+      "pitch": 0.999527079331066,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "claves",
+      "at": 21.75,
+      "pitch": 0.9835717825664394,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "claves",
+      "at": 22.312,
+      "pitch": 1.0177900647100246,
+      "gate": 0.1,
+      "gain": -25.8
+    },
+    {
+      "instrument": "shaker",
+      "at": 21.2,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 21.575,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 21.95,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 22.325,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "snare",
+      "at": 22.125,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "pizz",
+      "at": 22.5,
+      "pitch": 52,
+      "gate": 0.44,
+      "gain": -15.3
+    },
+    {
+      "instrument": "pizz",
+      "at": 23.062,
+      "pitch": 59,
+      "gate": 0.22,
+      "gain": -15.6
+    },
+    {
+      "instrument": "pizz",
+      "at": 23.531,
+      "pitch": 64,
+      "gate": 0.22,
+      "gain": -15.4
+    },
+    {
+      "instrument": "marimba",
+      "at": 22.701,
+      "pitch": 71,
+      "gate": 0.28,
+      "gain": -20.2
+    },
+    {
+      "instrument": "marimba",
+      "at": 22.983,
+      "pitch": 68,
+      "gate": 0.28,
+      "gain": -21.6
+    },
+    {
+      "instrument": "marimba",
+      "at": 23.451,
+      "pitch": 64,
+      "gate": 0.47,
+      "gain": -20.7
+    },
+    {
+      "instrument": "bassoon",
+      "at": 22.905,
+      "pitch": 64,
+      "gate": 0.21,
+      "gain": -20.2
+    },
+    {
+      "instrument": "bassoon",
+      "at": 23.843,
+      "pitch": 59,
+      "gate": 0.21,
+      "gain": -20.2
+    },
+    {
+      "instrument": "claves",
+      "at": 22.688,
+      "pitch": 1.0315615374244549,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "claves",
+      "at": 23.25,
+      "pitch": 0.9741472266720544,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "claves",
+      "at": 23.812,
+      "pitch": 1.0286676107157058,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "shaker",
+      "at": 22.5,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 22.7,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 22.875,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 23.075,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 23.25,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 23.45,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 23.625,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 23.825,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "snare",
+      "at": 22.875,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "snare",
+      "at": 23.625,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "snare",
+      "at": 23.906,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -30
+    },
+    {
+      "instrument": "pizz",
+      "at": 24.0,
+      "pitch": 45,
+      "gate": 0.44,
+      "gain": -15.9
+    },
+    {
+      "instrument": "pizz",
+      "at": 24.562,
+      "pitch": 52,
+      "gate": 0.22,
+      "gain": -15.6
+    },
+    {
+      "instrument": "pizz",
+      "at": 25.031,
+      "pitch": 57,
+      "gate": 0.22,
+      "gain": -17.1
+    },
+    {
+      "instrument": "marimba",
+      "at": 24.014,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -20.9
+    },
+    {
+      "instrument": "marimba",
+      "at": 24.295,
+      "pitch": 72,
+      "gate": 0.28,
+      "gain": -19.9
+    },
+    {
+      "instrument": "marimba",
+      "at": 24.951,
+      "pitch": 74,
+      "gate": 0.47,
+      "gain": -19.8
+    },
+    {
+      "instrument": "bassoon",
+      "at": 24.405,
+      "pitch": 57,
+      "gate": 0.21,
+      "gain": -20.2
+    },
+    {
+      "instrument": "bassoon",
+      "at": 25.343,
+      "pitch": 52,
+      "gate": 0.21,
+      "gain": -20.2
+    },
+    {
+      "instrument": "claves",
+      "at": 24.188,
+      "pitch": 0.9585271991399952,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "claves",
+      "at": 24.75,
+      "pitch": 1.0008807773764326,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "claves",
+      "at": 25.312,
+      "pitch": 0.9932636285182513,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "shaker",
+      "at": 24.0,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 24.2,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 24.375,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 24.575,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 24.75,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 24.95,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 25.125,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 25.325,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "snare",
+      "at": 24.375,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "snare",
+      "at": 25.125,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "snare",
+      "at": 25.406,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -30
+    },
+    {
+      "instrument": "pizz",
+      "at": 25.5,
+      "pitch": 45,
+      "gate": 0.44,
+      "gain": -15.5
+    },
+    {
+      "instrument": "pizz",
+      "at": 26.062,
+      "pitch": 52,
+      "gate": 0.22,
+      "gain": -15.4
+    },
+    {
+      "instrument": "pizz",
+      "at": 26.531,
+      "pitch": 57,
+      "gate": 0.22,
+      "gain": -15.0
+    },
+    {
+      "instrument": "marimba",
+      "at": 25.701,
+      "pitch": 72,
+      "gate": 0.28,
+      "gain": -21.7
+    },
+    {
+      "instrument": "marimba",
+      "at": 26.076,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -22.3
+    },
+    {
+      "instrument": "marimba",
+      "at": 26.639,
+      "pitch": 67,
+      "gate": 0.47,
+      "gain": -20.7
+    },
+    {
+      "instrument": "bassoon",
+      "at": 25.905,
+      "pitch": 57,
+      "gate": 0.21,
+      "gain": -20.2
+    },
+    {
+      "instrument": "bassoon",
+      "at": 26.843,
+      "pitch": 52,
+      "gate": 0.21,
+      "gain": -20.2
+    },
+    {
+      "instrument": "claves",
+      "at": 25.688,
+      "pitch": 1.0211574077718941,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "claves",
+      "at": 26.25,
+      "pitch": 0.9890603759776732,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "claves",
+      "at": 26.812,
+      "pitch": 1.012420426742397,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "shaker",
+      "at": 25.5,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 25.7,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 25.875,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 26.075,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 26.25,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 26.45,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 26.625,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 26.825,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "snare",
+      "at": 25.875,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "snare",
+      "at": 26.625,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "snare",
+      "at": 26.906,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -30
+    },
+    {
+      "instrument": "pizz",
+      "at": 27.0,
+      "pitch": 50,
+      "gate": 0.44,
+      "gain": -16.2
+    },
+    {
+      "instrument": "pizz",
+      "at": 27.562,
+      "pitch": 57,
+      "gate": 0.22,
+      "gain": -16.8
+    },
+    {
+      "instrument": "pizz",
+      "at": 28.031,
+      "pitch": 62,
+      "gate": 0.22,
+      "gain": -16.2
+    },
+    {
+      "instrument": "marimba",
+      "at": 27.014,
+      "pitch": 65,
+      "gate": 0.28,
+      "gain": -22.8
+    },
+    {
+      "instrument": "marimba",
+      "at": 27.576,
+      "pitch": 69,
+      "gate": 0.28,
+      "gain": -20.3
+    },
+    {
+      "instrument": "marimba",
+      "at": 28.045,
+      "pitch": 74,
+      "gate": 0.47,
+      "gain": -20.6
+    },
+    {
+      "instrument": "bassoon",
+      "at": 27.405,
+      "pitch": 62,
+      "gate": 0.21,
+      "gain": -20.2
+    },
+    {
+      "instrument": "bassoon",
+      "at": 28.343,
+      "pitch": 57,
+      "gate": 0.21,
+      "gain": -20.2
+    },
+    {
+      "instrument": "claves",
+      "at": 27.188,
+      "pitch": 0.9928010089494768,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "claves",
+      "at": 27.75,
+      "pitch": 0.9950364187044674,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "claves",
+      "at": 28.312,
+      "pitch": 1.0257726682332395,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "shaker",
+      "at": 27.0,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 27.2,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 27.375,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 27.575,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 27.75,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 27.95,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 28.125,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 28.325,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "snare",
+      "at": 27.375,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "snare",
+      "at": 28.125,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "snare",
+      "at": 28.406,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -30
+    },
+    {
+      "instrument": "pizz",
+      "at": 28.5,
+      "pitch": 52,
+      "gate": 0.44,
+      "gain": -14.9
+    },
+    {
+      "instrument": "pizz",
+      "at": 29.062,
+      "pitch": 59,
+      "gate": 0.22,
+      "gain": -15.9
+    },
+    {
+      "instrument": "marimba",
+      "at": 28.701,
+      "pitch": 71,
+      "gate": 0.28,
+      "gain": -21.3
+    },
+    {
+      "instrument": "marimba",
+      "at": 28.983,
+      "pitch": 68,
+      "gate": 0.28,
+      "gain": -21.0
+    },
+    {
+      "instrument": "bassoon",
+      "at": 28.905,
+      "pitch": 64,
+      "gate": 0.21,
+      "gain": -20.2
+    },
+    {
+      "instrument": "claves",
+      "at": 28.688,
+      "pitch": 1.0312586311156815,
+      "gate": 0.1,
+      "gain": -25.2
+    },
+    {
+      "instrument": "shaker",
+      "at": 28.5,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 28.7,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "shaker",
+      "at": 28.875,
+      "pitch": 0.98,
+      "gate": 0.15,
+      "gain": -29
+    },
+    {
+      "instrument": "shaker",
+      "at": 29.075,
+      "pitch": 1.06,
+      "gate": 0.15,
+      "gain": -27
+    },
+    {
+      "instrument": "snare",
+      "at": 28.875,
+      "pitch": 1.08,
+      "gate": 0.2,
+      "gain": -25
+    },
+    {
+      "instrument": "marimba",
+      "at": 30.18,
+      "pitch": 64,
+      "gate": 0.36,
+      "gain": -19
+    },
+    {
+      "instrument": "pizz",
+      "at": 30.194,
+      "pitch": 40,
+      "gate": 0.31,
+      "gain": -18
+    },
+    {
+      "instrument": "marimba",
+      "at": 30.34,
+      "pitch": 68,
+      "gate": 0.36,
+      "gain": -18.0
+    },
+    {
+      "instrument": "pizz",
+      "at": 30.354,
+      "pitch": 44,
+      "gate": 0.31,
+      "gain": -18
+    },
+    {
+      "instrument": "marimba",
+      "at": 30.5,
+      "pitch": 69,
+      "gate": 0.36,
+      "gain": -17
+    },
+    {
+      "instrument": "pizz",
+      "at": 30.514,
+      "pitch": 45,
+      "gate": 0.31,
+      "gain": -18
+    }
+  ]
+}

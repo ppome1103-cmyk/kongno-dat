@@ -1,0 +1,83 @@
+{
+  "basis": "Direct inspection of real R1 source images (native continuous 30fps); frame indices are 1-based, sample time/interpolation approximately ±1 display frame. Not inferred from narration alone.",
+  "expected_motion": [
+    {
+      "visual": "Roll + nail remains in center; silhouette exits as camera pans to mug",
+      "sample_seconds": [
+        2.6,
+        2.8,
+        3.0,
+        3.2,
+        3.4
+      ],
+      "source_frames": [
+        79,
+        85,
+        91,
+        97,
+        103
+      ],
+      "cue_change": "last skitter 3.9→2.8; slip 4.3→3.0"
+    },
+    {
+      "visual": "Mug starts entering frame at 3.4, body partly shown at 3.6, fully legible with price tag 3.8",
+      "sample_seconds": [
+        3.4,
+        3.6,
+        3.8
+      ],
+      "source_frames": [
+        103,
+        109,
+        115
+      ],
+      "cue_change": "first ceramic identifying ring 2.6→3.8 (visual entrance, not literal impact)"
+    },
+    {
+      "visual": "Cup leaves table, rises over opening carton at 8.5, apex 8.7–8.9; descending cup visible at 9.1, completely occluded in carton by 9.25",
+      "sample_seconds": [
+        7.9,
+        8.1,
+        8.3,
+        8.5,
+        8.7,
+        8.9,
+        9.1,
+        9.25,
+        9.35
+      ],
+      "source_frames": [
+        238,
+        244,
+        250,
+        256,
+        262,
+        268,
+        274,
+        279,
+        281
+      ],
+      "cue_change": "small scrape/ring 8.0, opening 8.2, NEW layered muffled ceramic+leather+cardboard catch 9.2, tape finish 9.3"
+    },
+    {
+      "visual": "Bare handle at 12.95–13.1; tape approaches 13.3 and hits/starts wrapping 13.45, valve turns and door begins opening 13.6–13.8",
+      "sample_seconds": [
+        12.95,
+        13.1,
+        13.3,
+        13.45,
+        13.6,
+        13.8
+      ],
+      "source_frames": [
+        389,
+        394,
+        400,
+        405,
+        409,
+        415
+      ],
+      "cue_change": "mechanical latch 13.0→13.5"
+    }
+  ]
+}

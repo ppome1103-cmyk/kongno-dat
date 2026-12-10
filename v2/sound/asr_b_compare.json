@@ -1,0 +1,32 @@
+{
+  "method": "Whisper base Korean CPU int8, beam 5, blind, entire mix; fixed text-normalization and valid 1cm/1센티/3000원 variants. Diagnostic only, no human listening guarantee.",
+  "reference_length": 145,
+  "results": {
+    "draft": {
+      "transcript": "테이프 끝 보여? 난 안 보여 컵 하나 보내려다 손톱만 갈렸어 그래서 끝을 접어주는 놀러를 달았지 컵까지는 싸도 돼 그거 파는 거니까 근데 저 양말은 아직 안 말랐거든 아 문꼬리 그거 누르지 마 내 방은 안 돼 전세야 저기요 옆집은 이사 안 가는데요 팩배 막힐 편의점도 안에 들어갔어 컵값은 3000원 배송비는 모르겠다 다 감고 나서 딱 1센티 줬더라 아 이건 한 번에 잡히네",
+      "character_errors": 6,
+      "error_rate": 0.0414
+    },
+    "stage_locked_score_experiment_rejected": {
+      "transcript": "테이프 끝 보여? 난 안 보여. 컵 하나 보내려다 손톱만 갈렸어. 그래서 끝을 접어주는 논러를 달았지. 컵까지는 싸도 돼, 그거 파는 거니까. 근데 저 양말은 아직 안 맞았거든? 아, 문꼬리, 그거 누르지 마. 내 방은 안 돼, 전세야. 저기요, 옆집은 이사 안 가는데요. 팩배 막힐 편의점도 안에 들어갔어. 컵값은 3000원, 배송비는 모르겠다. 다 감고 나서 딱 1센티 접더라. 아 이건 한 번에 잡히",
+      "character_errors": 8,
+      "error_rate": 0.0552
+    },
+    "selective_duck_original_score": {
+      "transcript": "테이프 끝 보여? 난 안 보여 컵 하나 보내려다 손톱만 갈렸어 그래서 끝을 접어주는 놀러를 달았지 컵까지는 싸도 돼 그거 파는 거니까 근데 저 양말은 아직 안 말랐거든 아 문꼬리 그거 누르지 마 내 방은 안 돼 전세야 저기요 옆집은 이사 안 가는데요 택배 막힐 편의점도 안에 들어갔어 컵값은 3000원 배송비는 모르겠다 다 감고 나서 딱 1cm 접더라 아 이건 한 번에 잡히네",
+      "character_errors": 4,
+      "error_rate": 0.0276
+    },
+    "dialogue_only": {
+      "transcript": "테이프 끝 보여? 난 안 보여 컵 하나 보내려다 손톱만 갈렸어 그래서 끝을 접어주는 롤러를 달았지 컵까지는 싸도 돼 그거 파는 거니까 근데 저 양말은 아직 안 말랐거든? 아 문꼬리 그거 누르지 마 내 방은 안 돼 전세야 저기요 옆집은 이사 안 가는데요 택배 맡길 편의점도 안에 들어갔어 컵값은 3000원 배송비는 모르겠다 다 감고 나서 딱 1cm 접더라 아 이건 한 번에 잡히네",
+      "character_errors": 1,
+      "error_rate": 0.0069
+    }
+  },
+  "targeted_failure": "Opening and closing words decoded correctly; in two busy passages 20.68–22.98 and 26.76–28.57s, R0 mix rendered 팩배 막힐/줬더라 although unaccompanied source rendered 택배 맡길/접더라. In the selected candidate, 택배 and 접더라 recovered; 맡길 still decoded as 막힐, so residual uncertainty remains.",
+  "decision": "Keep orchestral original instead of changing tempo throughout; duck the effects (upper mid-range and amplitude) and score only over the two problematic phrases. Retain native Typecast timestamps and original source audio. Both R0 and candidate use 34 separate cues and the same 238-note score.",
+  "r2_final_note": {
+    "transcript": "테이프 끝 보여? 난 안 보여 컵 하나 보내려다 손톱만 갈렸어 그래서 끝을 접어주는 놀러를 달았지 컵까지는 싸도 돼 그거 파는 거니까 근데 저 양말을 하지가 안 말랐거든 아 문꼬리 그거 누르지 마 내 방은 안 돼 전세야 저기요 옆집은 이사 안 가는데요 택배 막힐 편의점도 안에 들어갔어 컵값은 3000원 배송비는 모르겠다 다 감고 나서 딱 1cm 접더라 아 이건 한 번에 잡히",
+    "note": "This R2 re-spotting changed only effects before 13.6s and the resulting two-pass mastering. R1 vs R2 on 29.4–30.5s: PCM correlation 1.000000 and RMS power difference -0.067dB. Same dialogue samples and word positions. Full-mix ASR still dropped the last ending and changed another word. This is not a human listening result or proof of a missing sound."
+  }
+}

@@ -1,0 +1,1151 @@
+{
+  "blender": "4.3.2",
+  "engine": "CYCLES",
+  "resolution": [
+    648,
+    1152
+  ],
+  "samples": 1,
+  "objects": 908,
+  "meshes": 529,
+  "curves": 334,
+  "materials": 33,
+  "story_beats": 24,
+  "sets": [
+    "bench",
+    "room",
+    "neighbourhood"
+  ],
+  "ribbons": 16,
+  "render_pass": 2,
+  "fps": 30,
+  "frames": 936,
+  "caption_targets": [
+    {
+      "word": "테이프",
+      "provider_start": 0.0816,
+      "provider_end": 0.6471,
+      "planned_start": 0.08,
+      "planned_end": 0.65,
+      "video_frame": 3,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        368,
+        652
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "끝",
+      "provider_start": 0.6471,
+      "provider_end": 0.8043,
+      "planned_start": 0.65,
+      "planned_end": 0.84,
+      "video_frame": 20,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        368,
+        652
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "보여?",
+      "provider_start": 0.9614,
+      "provider_end": 1.2844,
+      "planned_start": 0.96,
+      "planned_end": 1.32,
+      "video_frame": 29,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        423,
+        597
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "난",
+      "provider_start": 1.6463,
+      "provider_end": 1.8349,
+      "planned_start": 1.65,
+      "planned_end": 1.83,
+      "video_frame": 50,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        347,
+        673
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "안",
+      "provider_start": 1.8349,
+      "provider_end": 2.0862,
+      "planned_start": 1.83,
+      "planned_end": 2.09,
+      "video_frame": 56,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        347,
+        673
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "보여.",
+      "provider_start": 2.0862,
+      "provider_end": 2.545,
+      "planned_start": 2.09,
+      "planned_end": 2.58,
+      "video_frame": 63,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        347,
+        673
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "컵",
+      "provider_start": 2.625,
+      "provider_end": 2.8223,
+      "planned_start": 2.62,
+      "planned_end": 2.82,
+      "video_frame": 79,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        263,
+        757
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "하나",
+      "provider_start": 2.8223,
+      "provider_end": 3.2272,
+      "planned_start": 2.82,
+      "planned_end": 3.23,
+      "video_frame": 85,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        263,
+        757
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "보내려다",
+      "provider_start": 3.2272,
+      "provider_end": 3.8476,
+      "planned_start": 3.23,
+      "planned_end": 3.88,
+      "video_frame": 97,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        263,
+        757
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "손톱만",
+      "provider_start": 3.966,
+      "provider_end": 4.5732,
+      "planned_start": 3.97,
+      "planned_end": 4.57,
+      "video_frame": 119,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        293,
+        727
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "갈렸어.",
+      "provider_start": 4.5732,
+      "provider_end": 5.145,
+      "planned_start": 4.57,
+      "planned_end": 5.18,
+      "video_frame": 138,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        293,
+        727
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "그래서",
+      "provider_start": 5.226,
+      "provider_end": 5.7952,
+      "planned_start": 5.23,
+      "planned_end": 5.8,
+      "video_frame": 157,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        190,
+        830
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "끝을",
+      "provider_start": 5.7952,
+      "provider_end": 6.1575,
+      "planned_start": 5.8,
+      "planned_end": 6.16,
+      "video_frame": 174,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        190,
+        830
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "접어",
+      "provider_start": 6.1575,
+      "provider_end": 6.4679,
+      "planned_start": 6.16,
+      "planned_end": 6.47,
+      "video_frame": 185,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        190,
+        830
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "주는",
+      "provider_start": 6.4679,
+      "provider_end": 6.7784,
+      "planned_start": 6.47,
+      "planned_end": 6.78,
+      "video_frame": 195,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        190,
+        830
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "롤러를",
+      "provider_start": 6.7784,
+      "provider_end": 7.1924,
+      "planned_start": 6.78,
+      "planned_end": 7.19,
+      "video_frame": 204,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        293,
+        727
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "달았지.",
+      "provider_start": 7.1924,
+      "provider_end": 7.745,
+      "planned_start": 7.19,
+      "planned_end": 7.78,
+      "video_frame": 216,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        293,
+        727
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "컵까지는",
+      "provider_start": 7.8709,
+      "provider_end": 8.457,
+      "planned_start": 7.87,
+      "planned_end": 8.46,
+      "video_frame": 237,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        252,
+        768
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "싸도",
+      "provider_start": 8.457,
+      "provider_end": 8.7988,
+      "planned_start": 8.46,
+      "planned_end": 8.8,
+      "video_frame": 254,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        252,
+        768
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "돼.",
+      "provider_start": 8.7988,
+      "provider_end": 9.0977,
+      "planned_start": 8.8,
+      "planned_end": 9.13,
+      "video_frame": 264,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        252,
+        768
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "그거",
+      "provider_start": 9.253,
+      "provider_end": 9.546,
+      "planned_start": 9.25,
+      "planned_end": 9.55,
+      "video_frame": 278,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        252,
+        768
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "파는",
+      "provider_start": 9.546,
+      "provider_end": 9.839,
+      "planned_start": 9.55,
+      "planned_end": 9.84,
+      "video_frame": 287,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        252,
+        768
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "거니까.",
+      "provider_start": 9.839,
+      "provider_end": 10.345,
+      "planned_start": 9.84,
+      "planned_end": 10.38,
+      "video_frame": 296,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        252,
+        768
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "근데",
+      "provider_start": 10.457,
+      "provider_end": 11.0154,
+      "planned_start": 10.46,
+      "planned_end": 11.05,
+      "video_frame": 314,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        295,
+        725
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "저",
+      "provider_start": 11.1077,
+      "provider_end": 11.399,
+      "planned_start": 11.11,
+      "planned_end": 11.4,
+      "video_frame": 334,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        295,
+        725
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "양말은",
+      "provider_start": 11.399,
+      "provider_end": 11.8846,
+      "planned_start": 11.4,
+      "planned_end": 11.88,
+      "video_frame": 342,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        295,
+        725
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "아직",
+      "provider_start": 11.8846,
+      "provider_end": 12.1759,
+      "planned_start": 11.88,
+      "planned_end": 12.18,
+      "video_frame": 357,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        245,
+        775
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "안",
+      "provider_start": 12.1759,
+      "provider_end": 12.3701,
+      "planned_start": 12.18,
+      "planned_end": 12.37,
+      "video_frame": 366,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        245,
+        775
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "말랐거든?",
+      "provider_start": 12.3701,
+      "provider_end": 12.945,
+      "planned_start": 12.37,
+      "planned_end": 12.98,
+      "video_frame": 372,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        245,
+        775
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "아,",
+      "provider_start": 13.0329,
+      "provider_end": 13.3772,
+      "planned_start": 13.03,
+      "planned_end": 13.41,
+      "video_frame": 391,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        461,
+        559
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "문고리!",
+      "provider_start": 13.5902,
+      "provider_end": 14.3354,
+      "planned_start": 13.59,
+      "planned_end": 14.37,
+      "video_frame": 408,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        396,
+        624
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "그거",
+      "provider_start": 14.5393,
+      "provider_end": 14.8224,
+      "planned_start": 14.54,
+      "planned_end": 14.82,
+      "video_frame": 437,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        283,
+        737
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "누르지",
+      "provider_start": 14.8224,
+      "provider_end": 15.2754,
+      "planned_start": 14.82,
+      "planned_end": 15.28,
+      "video_frame": 445,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        283,
+        737
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "마.",
+      "provider_start": 15.2754,
+      "provider_end": 15.545,
+      "planned_start": 15.28,
+      "planned_end": 15.58,
+      "video_frame": 459,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        283,
+        737
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "내",
+      "provider_start": 15.7637,
+      "provider_end": 15.9949,
+      "planned_start": 15.76,
+      "planned_end": 15.99,
+      "video_frame": 473,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        305,
+        715
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "방은",
+      "provider_start": 15.9949,
+      "provider_end": 16.3802,
+      "planned_start": 15.99,
+      "planned_end": 16.38,
+      "video_frame": 480,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        305,
+        715
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "안",
+      "provider_start": 16.3802,
+      "provider_end": 16.6885,
+      "planned_start": 16.38,
+      "planned_end": 16.69,
+      "video_frame": 492,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        305,
+        715
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "돼.",
+      "provider_start": 16.6885,
+      "provider_end": 16.9197,
+      "planned_start": 16.69,
+      "planned_end": 16.95,
+      "video_frame": 501,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        305,
+        715
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "전세야.",
+      "provider_start": 17.2742,
+      "provider_end": 18.145,
+      "planned_start": 17.27,
+      "planned_end": 18.18,
+      "video_frame": 519,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        398,
+        622
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "저기요,",
+      "provider_start": 18.2906,
+      "provider_end": 18.8123,
+      "planned_start": 18.29,
+      "planned_end": 18.85,
+      "video_frame": 549,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        222,
+        798
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "옆집은",
+      "provider_start": 18.9102,
+      "provider_end": 19.4829,
+      "planned_start": 18.91,
+      "planned_end": 19.48,
+      "video_frame": 568,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        222,
+        798
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "이사",
+      "provider_start": 19.4829,
+      "provider_end": 19.7432,
+      "planned_start": 19.48,
+      "planned_end": 19.74,
+      "video_frame": 585,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        222,
+        798
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "안",
+      "provider_start": 19.7432,
+      "provider_end": 19.9515,
+      "planned_start": 19.74,
+      "planned_end": 19.95,
+      "video_frame": 593,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        325,
+        695
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "가는데요.",
+      "provider_start": 19.9515,
+      "provider_end": 20.745,
+      "planned_start": 19.95,
+      "planned_end": 20.78,
+      "video_frame": 599,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        325,
+        695
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "택배",
+      "provider_start": 20.8535,
+      "provider_end": 21.2379,
+      "planned_start": 20.85,
+      "planned_end": 21.24,
+      "video_frame": 626,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        231,
+        789
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "맡길",
+      "provider_start": 21.2379,
+      "provider_end": 21.6771,
+      "planned_start": 21.24,
+      "planned_end": 21.68,
+      "video_frame": 638,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        231,
+        789
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "편의점도",
+      "provider_start": 21.6771,
+      "provider_end": 22.3359,
+      "planned_start": 21.68,
+      "planned_end": 22.34,
+      "video_frame": 651,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        231,
+        789
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "안에",
+      "provider_start": 22.3359,
+      "provider_end": 22.6664,
+      "planned_start": 22.34,
+      "planned_end": 22.67,
+      "video_frame": 671,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        293,
+        727
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "들어갔어.",
+      "provider_start": 22.6664,
+      "provider_end": 23.345,
+      "planned_start": 22.67,
+      "planned_end": 23.38,
+      "video_frame": 680,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        293,
+        727
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "컵값은",
+      "provider_start": 23.4412,
+      "provider_end": 24.0977,
+      "planned_start": 23.44,
+      "planned_end": 24.1,
+      "video_frame": 704,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        283,
+        737
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "삼천",
+      "provider_start": 24.0977,
+      "provider_end": 24.4512,
+      "planned_start": 24.1,
+      "planned_end": 24.45,
+      "video_frame": 723,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        283,
+        737
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "원.",
+      "provider_start": 24.4512,
+      "provider_end": 24.63,
+      "planned_start": 24.45,
+      "planned_end": 24.66,
+      "video_frame": 734,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        283,
+        737
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "배송비는",
+      "provider_start": 24.7441,
+      "provider_end": 25.3501,
+      "planned_start": 24.74,
+      "planned_end": 25.35,
+      "video_frame": 743,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        230,
+        790
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "모르겠다.",
+      "provider_start": 25.3501,
+      "provider_end": 25.945,
+      "planned_start": 25.35,
+      "planned_end": 25.98,
+      "video_frame": 761,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        230,
+        790
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "다",
+      "provider_start": 26.1085,
+      "provider_end": 26.3005,
+      "planned_start": 26.11,
+      "planned_end": 26.3,
+      "video_frame": 784,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        315,
+        705
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "감고",
+      "provider_start": 26.3005,
+      "provider_end": 26.6365,
+      "planned_start": 26.3,
+      "planned_end": 26.64,
+      "video_frame": 790,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        315,
+        705
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "나서,",
+      "provider_start": 26.6365,
+      "provider_end": 26.9668,
+      "planned_start": 26.64,
+      "planned_end": 27.0,
+      "video_frame": 800,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        315,
+        705
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "딱",
+      "provider_start": 27.1597,
+      "provider_end": 27.3517,
+      "planned_start": 27.16,
+      "planned_end": 27.35,
+      "video_frame": 815,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        472,
+        548
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "일",
+      "provider_start": 27.3517,
+      "provider_end": 27.6397,
+      "planned_start": 27.35,
+      "planned_end": 27.64,
+      "video_frame": 821,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        399,
+        621
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "센티",
+      "provider_start": 27.6397,
+      "provider_end": 28.1197,
+      "planned_start": 27.64,
+      "planned_end": 28.15,
+      "video_frame": 830,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        399,
+        621
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "접더라.",
+      "provider_start": 28.2637,
+      "provider_end": 28.545,
+      "planned_start": 28.26,
+      "planned_end": 28.58,
+      "video_frame": 848,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        398,
+        622
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "아.",
+      "provider_start": 28.7133,
+      "provider_end": 29.019,
+      "planned_start": 28.71,
+      "planned_end": 29.05,
+      "video_frame": 862,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        461,
+        559
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "이건",
+      "provider_start": 29.0756,
+      "provider_end": 29.5827,
+      "planned_start": 29.08,
+      "planned_end": 29.58,
+      "video_frame": 873,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        399,
+        621
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "한",
+      "provider_start": 29.5827,
+      "provider_end": 29.9449,
+      "planned_start": 29.58,
+      "planned_end": 29.94,
+      "video_frame": 888,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        399,
+        621
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "번에",
+      "provider_start": 29.9449,
+      "provider_end": 30.3796,
+      "planned_start": 29.94,
+      "planned_end": 30.38,
+      "video_frame": 899,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        325,
+        695
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    },
+    {
+      "word": "잡히네.",
+      "provider_start": 30.3796,
+      "provider_end": 31.02,
+      "planned_start": 30.38,
+      "planned_end": 31.05,
+      "video_frame": 912,
+      "uncertainty": "projected provider word onset, not independent alignment",
+      "xspan": [
+        325,
+        695
+      ],
+      "yspan": [
+        1254,
+        1366
+      ]
+    }
+  ],
+  "source_working_width": 648,
+  "source_frame_hash_count": 936,
+  "blender_rendered_frames": 936,
+  "no_frame_holds": true
+}

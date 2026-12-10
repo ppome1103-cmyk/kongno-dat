@@ -1,0 +1,563 @@
+{
+  "duration": 31.2,
+  "sr": 48000,
+  "engine": "Typecast ssfm-v31",
+  "words": [
+    {
+      "text": "테이프",
+      "start": 0.0816,
+      "end": 0.6471,
+      "line": 0
+    },
+    {
+      "text": "끝",
+      "start": 0.6471,
+      "end": 0.8043,
+      "line": 0
+    },
+    {
+      "text": "보여?",
+      "start": 0.9614,
+      "end": 1.2844,
+      "line": 0
+    },
+    {
+      "text": "난",
+      "start": 1.6463,
+      "end": 1.8349,
+      "line": 0
+    },
+    {
+      "text": "안",
+      "start": 1.8349,
+      "end": 2.0862,
+      "line": 0
+    },
+    {
+      "text": "보여.",
+      "start": 2.0862,
+      "end": 2.545,
+      "line": 0
+    },
+    {
+      "text": "컵",
+      "start": 2.625,
+      "end": 2.8223,
+      "line": 1
+    },
+    {
+      "text": "하나",
+      "start": 2.8223,
+      "end": 3.2272,
+      "line": 1
+    },
+    {
+      "text": "보내려다",
+      "start": 3.2272,
+      "end": 3.8476,
+      "line": 1
+    },
+    {
+      "text": "손톱만",
+      "start": 3.966,
+      "end": 4.5732,
+      "line": 1
+    },
+    {
+      "text": "갈렸어.",
+      "start": 4.5732,
+      "end": 5.145,
+      "line": 1
+    },
+    {
+      "text": "그래서",
+      "start": 5.226,
+      "end": 5.7952,
+      "line": 2
+    },
+    {
+      "text": "끝을",
+      "start": 5.7952,
+      "end": 6.1575,
+      "line": 2
+    },
+    {
+      "text": "접어",
+      "start": 6.1575,
+      "end": 6.4679,
+      "line": 2
+    },
+    {
+      "text": "주는",
+      "start": 6.4679,
+      "end": 6.7784,
+      "line": 2
+    },
+    {
+      "text": "롤러를",
+      "start": 6.7784,
+      "end": 7.1924,
+      "line": 2
+    },
+    {
+      "text": "달았지.",
+      "start": 7.1924,
+      "end": 7.745,
+      "line": 2
+    },
+    {
+      "text": "컵까지는",
+      "start": 7.8709,
+      "end": 8.457,
+      "line": 3
+    },
+    {
+      "text": "싸도",
+      "start": 8.457,
+      "end": 8.7988,
+      "line": 3
+    },
+    {
+      "text": "돼.",
+      "start": 8.7988,
+      "end": 9.0977,
+      "line": 3
+    },
+    {
+      "text": "그거",
+      "start": 9.253,
+      "end": 9.546,
+      "line": 3
+    },
+    {
+      "text": "파는",
+      "start": 9.546,
+      "end": 9.839,
+      "line": 3
+    },
+    {
+      "text": "거니까.",
+      "start": 9.839,
+      "end": 10.345,
+      "line": 3
+    },
+    {
+      "text": "근데",
+      "start": 10.457,
+      "end": 11.0154,
+      "line": 4
+    },
+    {
+      "text": "저",
+      "start": 11.1077,
+      "end": 11.399,
+      "line": 4
+    },
+    {
+      "text": "양말은",
+      "start": 11.399,
+      "end": 11.8846,
+      "line": 4
+    },
+    {
+      "text": "아직",
+      "start": 11.8846,
+      "end": 12.1759,
+      "line": 4
+    },
+    {
+      "text": "안",
+      "start": 12.1759,
+      "end": 12.3701,
+      "line": 4
+    },
+    {
+      "text": "말랐거든?",
+      "start": 12.3701,
+      "end": 12.945,
+      "line": 4
+    },
+    {
+      "text": "아,",
+      "start": 13.0329,
+      "end": 13.3772,
+      "line": 5
+    },
+    {
+      "text": "문고리!",
+      "start": 13.5902,
+      "end": 14.3354,
+      "line": 5
+    },
+    {
+      "text": "그거",
+      "start": 14.5393,
+      "end": 14.8224,
+      "line": 5
+    },
+    {
+      "text": "누르지",
+      "start": 14.8224,
+      "end": 15.2754,
+      "line": 5
+    },
+    {
+      "text": "마.",
+      "start": 15.2754,
+      "end": 15.545,
+      "line": 5
+    },
+    {
+      "text": "내",
+      "start": 15.7637,
+      "end": 15.9949,
+      "line": 6
+    },
+    {
+      "text": "방은",
+      "start": 15.9949,
+      "end": 16.3802,
+      "line": 6
+    },
+    {
+      "text": "안",
+      "start": 16.3802,
+      "end": 16.6885,
+      "line": 6
+    },
+    {
+      "text": "돼.",
+      "start": 16.6885,
+      "end": 16.9197,
+      "line": 6
+    },
+    {
+      "text": "전세야.",
+      "start": 17.2742,
+      "end": 18.145,
+      "line": 6
+    },
+    {
+      "text": "저기요,",
+      "start": 18.2906,
+      "end": 18.8123,
+      "line": 7
+    },
+    {
+      "text": "옆집은",
+      "start": 18.9102,
+      "end": 19.4829,
+      "line": 7
+    },
+    {
+      "text": "이사",
+      "start": 19.4829,
+      "end": 19.7432,
+      "line": 7
+    },
+    {
+      "text": "안",
+      "start": 19.7432,
+      "end": 19.9515,
+      "line": 7
+    },
+    {
+      "text": "가는데요.",
+      "start": 19.9515,
+      "end": 20.745,
+      "line": 7
+    },
+    {
+      "text": "택배",
+      "start": 20.8535,
+      "end": 21.2379,
+      "line": 8
+    },
+    {
+      "text": "맡길",
+      "start": 21.2379,
+      "end": 21.6771,
+      "line": 8
+    },
+    {
+      "text": "편의점도",
+      "start": 21.6771,
+      "end": 22.3359,
+      "line": 8
+    },
+    {
+      "text": "안에",
+      "start": 22.3359,
+      "end": 22.6664,
+      "line": 8
+    },
+    {
+      "text": "들어갔어.",
+      "start": 22.6664,
+      "end": 23.345,
+      "line": 8
+    },
+    {
+      "text": "컵값은",
+      "start": 23.4412,
+      "end": 24.0977,
+      "line": 9
+    },
+    {
+      "text": "삼천",
+      "start": 24.0977,
+      "end": 24.4512,
+      "line": 9
+    },
+    {
+      "text": "원.",
+      "start": 24.4512,
+      "end": 24.63,
+      "line": 9
+    },
+    {
+      "text": "배송비는",
+      "start": 24.7441,
+      "end": 25.3501,
+      "line": 9
+    },
+    {
+      "text": "모르겠다.",
+      "start": 25.3501,
+      "end": 25.945,
+      "line": 9
+    },
+    {
+      "text": "다",
+      "start": 26.1085,
+      "end": 26.3005,
+      "line": 10
+    },
+    {
+      "text": "감고",
+      "start": 26.3005,
+      "end": 26.6365,
+      "line": 10
+    },
+    {
+      "text": "나서,",
+      "start": 26.6365,
+      "end": 26.9668,
+      "line": 10
+    },
+    {
+      "text": "딱",
+      "start": 27.1597,
+      "end": 27.3517,
+      "line": 10
+    },
+    {
+      "text": "일",
+      "start": 27.3517,
+      "end": 27.6397,
+      "line": 10
+    },
+    {
+      "text": "센티",
+      "start": 27.6397,
+      "end": 28.1197,
+      "line": 10
+    },
+    {
+      "text": "접더라.",
+      "start": 28.2637,
+      "end": 28.545,
+      "line": 10
+    },
+    {
+      "text": "아.",
+      "start": 28.7133,
+      "end": 29.019,
+      "line": 11
+    },
+    {
+      "text": "이건",
+      "start": 29.0756,
+      "end": 29.5827,
+      "line": 11
+    },
+    {
+      "text": "한",
+      "start": 29.5827,
+      "end": 29.9449,
+      "line": 11
+    },
+    {
+      "text": "번에",
+      "start": 29.9449,
+      "end": 30.3796,
+      "line": 11
+    },
+    {
+      "text": "잡히네.",
+      "start": 30.3796,
+      "end": 31.02,
+      "line": 11
+    }
+  ],
+  "phrases": [
+    {
+      "text": "테이프 끝 보여? 난 안 보여.",
+      "start": 0.0,
+      "end": 2.6
+    },
+    {
+      "text": "컵 하나 보내려다 손톱만 갈렸어.",
+      "start": 2.6,
+      "end": 5.2
+    },
+    {
+      "text": "그래서 끝을 접어 주는 롤러를 달았지.",
+      "start": 5.2,
+      "end": 7.8
+    },
+    {
+      "text": "컵까지는 싸도 돼. 그거 파는 거니까.",
+      "start": 7.8,
+      "end": 10.4
+    },
+    {
+      "text": "근데 저 양말은 아직 안 말랐거든?",
+      "start": 10.4,
+      "end": 13.0
+    },
+    {
+      "text": "아, 문고리! 그거 누르지 마.",
+      "start": 13.0,
+      "end": 15.6
+    },
+    {
+      "text": "내 방은 안 돼. 전세야.",
+      "start": 15.6,
+      "end": 18.2
+    },
+    {
+      "text": "저기요, 옆집은 이사 안 가는데요.",
+      "start": 18.2,
+      "end": 20.8
+    },
+    {
+      "text": "택배 맡길 편의점도 안에 들어갔어.",
+      "start": 20.8,
+      "end": 23.4
+    },
+    {
+      "text": "컵값은 삼천 원. 배송비는 모르겠다.",
+      "start": 23.4,
+      "end": 26.0
+    },
+    {
+      "text": "다 감고 나서, 딱 일 센티 접더라.",
+      "start": 26.0,
+      "end": 28.6
+    },
+    {
+      "text": "아. 이건 한 번에 잡히네.",
+      "start": 28.6,
+      "end": 31.2
+    }
+  ],
+  "alignment": [
+    {
+      "index": 0,
+      "seconds": 2.52,
+      "original_audio_seconds": 2.4294,
+      "source_after_trim": 2.005,
+      "provider_tempo": 1.0,
+      "additional_time_stretch": 0.7956
+    },
+    {
+      "index": 1,
+      "seconds": 2.52,
+      "original_audio_seconds": 3.0563,
+      "source_after_trim": 2.49,
+      "provider_tempo": 1.02,
+      "additional_time_stretch": 0.9881
+    },
+    {
+      "index": 2,
+      "seconds": 2.52,
+      "original_audio_seconds": 2.8212,
+      "source_after_trim": 2.435,
+      "provider_tempo": 1.07,
+      "additional_time_stretch": 0.9663
+    },
+    {
+      "index": 3,
+      "seconds": 2.52,
+      "original_audio_seconds": 2.9779,
+      "source_after_trim": 2.58,
+      "provider_tempo": 1.04,
+      "additional_time_stretch": 1.0238
+    },
+    {
+      "index": 4,
+      "seconds": 2.52,
+      "original_audio_seconds": 3.1347,
+      "source_after_trim": 2.595,
+      "provider_tempo": 1.12,
+      "additional_time_stretch": 1.0298
+    },
+    {
+      "index": 5,
+      "seconds": 2.52,
+      "original_audio_seconds": 2.56,
+      "source_after_trim": 2.225,
+      "provider_tempo": 1.07,
+      "additional_time_stretch": 0.8829
+    },
+    {
+      "index": 6,
+      "seconds": 2.52,
+      "original_audio_seconds": 2.1159,
+      "source_after_trim": 1.635,
+      "provider_tempo": 0.99,
+      "additional_time_stretch": 0.6488
+    },
+    {
+      "index": 7,
+      "seconds": 2.52,
+      "original_audio_seconds": 2.9257,
+      "source_after_trim": 2.42,
+      "provider_tempo": 1.06,
+      "additional_time_stretch": 0.9603
+    },
+    {
+      "index": 8,
+      "seconds": 2.52,
+      "original_audio_seconds": 2.6122,
+      "source_after_trim": 2.295,
+      "provider_tempo": 1.06,
+      "additional_time_stretch": 0.9107
+    },
+    {
+      "index": 9,
+      "seconds": 2.52,
+      "original_audio_seconds": 3.0825,
+      "source_after_trim": 2.495,
+      "provider_tempo": 1.06,
+      "additional_time_stretch": 0.9901
+    },
+    {
+      "index": 10,
+      "seconds": 2.52,
+      "original_audio_seconds": 3.0302,
+      "source_after_trim": 2.625,
+      "provider_tempo": 1.04,
+      "additional_time_stretch": 1.0417
+    },
+    {
+      "index": 11,
+      "seconds": 2.34,
+      "original_audio_seconds": 1.8547,
+      "source_after_trim": 1.615,
+      "provider_tempo": 0.94,
+      "additional_time_stretch": 0.6902
+    }
+  ]
+}

@@ -5,7 +5,8 @@ p=argparse.ArgumentParser()
 p.add_argument('movie');p.add_argument('round');p.add_argument('--captions');p.add_argument('--camera');p.add_argument('--master');p.add_argument('--words');p.add_argument('--dialogue')
 a=p.parse_args()
 h=Path(__file__).resolve().parent; root=h.parent; f=Path(a.movie).resolve();s=root/'sound';ws=s/'work_b'
-base=ws/'round0' if a.round=='R0' and (ws/'round0'/'words_b.json').exists() else s
+frozen=ws/('round'+a.round.removeprefix('R'))
+base=frozen if (frozen/'words_b.json').is_file() else s
 def prefer(spec,options):
  for p in ([Path(spec)] if spec else options):
   if p.exists():return p

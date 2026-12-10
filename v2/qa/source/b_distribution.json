@@ -1,0 +1,10 @@
+{
+  "library_original_sha256": "fb34e73236ad69e4ba351301b846959031d7cd6f2cffcf76c16e91d84171d293",
+  "github_delivery_sha256": "50799a9b6bb826971a909ea74a1978bb45d1821efcac97be70c0ab2d9ab2414b",
+  "github_delivery_bytes": 11125581,
+  "video_frames_both": 936,
+  "length_both_seconds": 31.2,
+  "aac_packets_sha256": "SHA256=fed9137be257c1b421478f5824b8a7badb771d6b73e15c78d127ce92eb83f6b9",
+  "description": "GitHub connector request size capped at 16 MiB. Video bitrate only transcoded; no editing or elapsed-time change, AAC copied bit-for-bit.",
+  "decoded_half_resolution_video_ssim": 0.98467
+}

@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,Noto Sans CJK KR,65,&H00E4E7EA,&H00E4E7EA,&H000E1016,&H6406080D,-1,0,0,0,100,100,0,0,1,4,2,5,105,173,420,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:00.65,D,,0,0,0,,{\an5\pos(509,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}테이프 {\1c&HDFE1E3&}끝
+Dialogue: 0,0:00:00.65,0:00:00.84,D,,0,0,0,,{\an5\pos(511,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}테이프 {\1c&HC5EAF5&}끝
+Dialogue: 0,0:00:00.96,0:00:01.32,D,,0,0,0,,{\an5\pos(509,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&H81B0FF&}보여?
+Dialogue: 0,0:00:01.65,0:00:01.83,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}난 {\1c&HDFE1E3&}안 {\1c&HDFE1E3&}보여.
+Dialogue: 0,0:00:01.83,0:00:02.09,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}난 {\1c&H65EAFF&}안 {\1c&HDFE1E3&}보여.
+Dialogue: 0,0:00:02.09,0:00:02.58,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}난 {\1c&HDFE1E3&}안 {\1c&H65EAFF&}보여.
+Dialogue: 0,0:00:02.62,0:00:02.82,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}컵 {\1c&HDFE1E3&}하나 {\1c&HDFE1E3&}보내려다
+Dialogue: 0,0:00:02.82,0:00:03.23,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}컵 {\1c&HC5EAF5&}하나 {\1c&HDFE1E3&}보내려다
+Dialogue: 0,0:00:03.23,0:00:03.88,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}컵 {\1c&HDFE1E3&}하나 {\1c&HC5EAF5&}보내려다
+Dialogue: 0,0:00:03.97,0:00:04.57,D,,0,0,0,,{\an5\pos(509,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&H81B0FF&}손톱만 {\1c&HDFE1E3&}갈렸어.
+Dialogue: 0,0:00:04.57,0:00:05.18,D,,0,0,0,,{\an5\pos(511,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}손톱만 {\1c&HC5EAF5&}갈렸어.
+Dialogue: 0,0:00:05.23,0:00:05.80,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}그래서 {\1c&HDFE1E3&}끝을 {\1c&HDFE1E3&}접어 {\1c&HDFE1E3&}주는
+Dialogue: 0,0:00:05.80,0:00:06.16,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}그래서 {\1c&HC5EAF5&}끝을 {\1c&HDFE1E3&}접어 {\1c&HDFE1E3&}주는
+Dialogue: 0,0:00:06.16,0:00:06.47,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}그래서 {\1c&HDFE1E3&}끝을 {\1c&HC5EAF5&}접어 {\1c&HDFE1E3&}주는
+Dialogue: 0,0:00:06.47,0:00:06.78,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}그래서 {\1c&HDFE1E3&}끝을 {\1c&HDFE1E3&}접어 {\1c&HC5EAF5&}주는
+Dialogue: 0,0:00:06.78,0:00:07.19,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&H65EAFF&}롤러를 {\1c&HDFE1E3&}달았지.
+Dialogue: 0,0:00:07.19,0:00:07.78,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}롤러를 {\1c&HC5EAF5&}달았지.
+Dialogue: 0,0:00:07.87,0:00:08.46,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&H65EAFF&}컵까지는 {\1c&HDFE1E3&}싸도 {\1c&HDFE1E3&}돼.
+Dialogue: 0,0:00:08.46,0:00:08.80,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}컵까지는 {\1c&HC5EAF5&}싸도 {\1c&HDFE1E3&}돼.
+Dialogue: 0,0:00:08.80,0:00:09.13,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}컵까지는 {\1c&HDFE1E3&}싸도 {\1c&HC5EAF5&}돼.
+Dialogue: 0,0:00:09.25,0:00:09.55,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}그거 {\1c&HDFE1E3&}파는 {\1c&HDFE1E3&}거니까.
+Dialogue: 0,0:00:09.55,0:00:09.84,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}그거 {\1c&HC5EAF5&}파는 {\1c&HDFE1E3&}거니까.
+Dialogue: 0,0:00:09.84,0:00:10.38,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}그거 {\1c&HDFE1E3&}파는 {\1c&HC5EAF5&}거니까.
+Dialogue: 0,0:00:10.46,0:00:11.05,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}근데 {\1c&HDFE1E3&}저 {\1c&HDFE1E3&}양말은
+Dialogue: 0,0:00:11.11,0:00:11.40,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}근데 {\1c&HC5EAF5&}저 {\1c&HDFE1E3&}양말은
+Dialogue: 0,0:00:11.40,0:00:11.88,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}근데 {\1c&HDFE1E3&}저 {\1c&H65EAFF&}양말은
+Dialogue: 0,0:00:11.88,0:00:12.18,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}아직 {\1c&HDFE1E3&}안 {\1c&HDFE1E3&}말랐거든?
+Dialogue: 0,0:00:12.18,0:00:12.37,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}아직 {\1c&HC5EAF5&}안 {\1c&HDFE1E3&}말랐거든?
+Dialogue: 0,0:00:12.37,0:00:12.98,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}아직 {\1c&HDFE1E3&}안 {\1c&HC5EAF5&}말랐거든?
+Dialogue: 0,0:00:13.03,0:00:13.41,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}아,
+Dialogue: 0,0:00:13.59,0:00:14.37,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&H65EAFF&}문고리!
+Dialogue: 0,0:00:14.54,0:00:14.82,D,,0,0,0,,{\an5\pos(509,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}그거 {\1c&HDFE1E3&}누르지 {\1c&HDFE1E3&}마.
+Dialogue: 0,0:00:14.82,0:00:15.28,D,,0,0,0,,{\an5\pos(511,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}그거 {\1c&HC5EAF5&}누르지 {\1c&HDFE1E3&}마.
+Dialogue: 0,0:00:15.28,0:00:15.58,D,,0,0,0,,{\an5\pos(509,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}그거 {\1c&HDFE1E3&}누르지 {\1c&HC5EAF5&}마.
+Dialogue: 0,0:00:15.76,0:00:15.99,D,,0,0,0,,{\an5\pos(509,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}내 {\1c&HDFE1E3&}방은 {\1c&HDFE1E3&}안 {\1c&HDFE1E3&}돼.
+Dialogue: 0,0:00:15.99,0:00:16.38,D,,0,0,0,,{\an5\pos(511,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}내 {\1c&HC5EAF5&}방은 {\1c&HDFE1E3&}안 {\1c&HDFE1E3&}돼.
+Dialogue: 0,0:00:16.38,0:00:16.69,D,,0,0,0,,{\an5\pos(509,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}내 {\1c&HDFE1E3&}방은 {\1c&HC5EAF5&}안 {\1c&HDFE1E3&}돼.
+Dialogue: 0,0:00:16.69,0:00:16.95,D,,0,0,0,,{\an5\pos(511,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}내 {\1c&HDFE1E3&}방은 {\1c&HDFE1E3&}안 {\1c&HC5EAF5&}돼.
+Dialogue: 0,0:00:17.27,0:00:18.18,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&H65EAFF&}전세야.
+Dialogue: 0,0:00:18.29,0:00:18.85,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}저기요, {\1c&HDFE1E3&}옆집은 {\1c&HDFE1E3&}이사
+Dialogue: 0,0:00:18.91,0:00:19.48,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}저기요, {\1c&H65EAFF&}옆집은 {\1c&HDFE1E3&}이사
+Dialogue: 0,0:00:19.48,0:00:19.74,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}저기요, {\1c&HDFE1E3&}옆집은 {\1c&HC5EAF5&}이사
+Dialogue: 0,0:00:19.74,0:00:19.95,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}안 {\1c&HDFE1E3&}가는데요.
+Dialogue: 0,0:00:19.95,0:00:20.78,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}안 {\1c&HC5EAF5&}가는데요.
+Dialogue: 0,0:00:20.85,0:00:21.24,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}택배 {\1c&HDFE1E3&}맡길 {\1c&HDFE1E3&}편의점도
+Dialogue: 0,0:00:21.24,0:00:21.68,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}택배 {\1c&HC5EAF5&}맡길 {\1c&HDFE1E3&}편의점도
+Dialogue: 0,0:00:21.68,0:00:22.34,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}택배 {\1c&HDFE1E3&}맡길 {\1c&H65EAFF&}편의점도
+Dialogue: 0,0:00:22.34,0:00:22.67,D,,0,0,0,,{\an5\pos(509,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}안에 {\1c&HDFE1E3&}들어갔어.
+Dialogue: 0,0:00:22.67,0:00:23.38,D,,0,0,0,,{\an5\pos(511,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}안에 {\1c&HC5EAF5&}들어갔어.
+Dialogue: 0,0:00:23.44,0:00:24.10,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}컵값은 {\1c&HDFE1E3&}삼천 {\1c&HDFE1E3&}원.
+Dialogue: 0,0:00:24.10,0:00:24.45,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}컵값은 {\1c&HC5EAF5&}삼천 {\1c&HDFE1E3&}원.
+Dialogue: 0,0:00:24.45,0:00:24.66,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}컵값은 {\1c&HDFE1E3&}삼천 {\1c&HC5EAF5&}원.
+Dialogue: 0,0:00:24.74,0:00:25.35,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&H65EAFF&}배송비는 {\1c&HDFE1E3&}모르겠다.
+Dialogue: 0,0:00:25.35,0:00:25.98,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}배송비는 {\1c&HC5EAF5&}모르겠다.
+Dialogue: 0,0:00:26.11,0:00:26.30,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}다 {\1c&HDFE1E3&}감고 {\1c&HDFE1E3&}나서,
+Dialogue: 0,0:00:26.30,0:00:26.64,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}다 {\1c&HC5EAF5&}감고 {\1c&HDFE1E3&}나서,
+Dialogue: 0,0:00:26.64,0:00:27.00,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}다 {\1c&HDFE1E3&}감고 {\1c&HC5EAF5&}나서,
+Dialogue: 0,0:00:27.16,0:00:27.35,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}딱
+Dialogue: 0,0:00:27.35,0:00:27.64,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&H65EAFF&}일 {\1c&HDFE1E3&}센티
+Dialogue: 0,0:00:27.64,0:00:28.15,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}일 {\1c&H65EAFF&}센티
+Dialogue: 0,0:00:28.26,0:00:28.58,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}접더라.
+Dialogue: 0,0:00:28.71,0:00:29.05,D,,0,0,0,,{\an5\pos(509,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}아.
+Dialogue: 0,0:00:29.08,0:00:29.58,D,,0,0,0,,{\an5\pos(509,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HC5EAF5&}이건 {\1c&HDFE1E3&}한
+Dialogue: 0,0:00:29.58,0:00:29.94,D,,0,0,0,,{\an5\pos(511,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}이건 {\1c&H81B0FF&}한
+Dialogue: 0,0:00:29.94,0:00:30.38,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&H65EAFF&}번에 {\1c&HDFE1E3&}잡히네.
+Dialogue: 0,0:00:30.38,0:00:31.06,D,,0,0,0,,{\an5\pos(510,1310)\fs82\fscx102\fscy102\t(0,90,\fscx100\fscy100)\bord4.2\shad1.9}{\1c&HDFE1E3&}번에 {\1c&HC5EAF5&}잡히네.

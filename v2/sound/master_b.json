@@ -1,0 +1,1189 @@
+{
+  "duration": 31.2,
+  "cue_count": 35,
+  "unique_events": 29,
+  "layers": 79,
+  "source": "Kenney CC0 50 RPG sound effects",
+  "loudness_lufs": -15.05,
+  "peak_dbtp": -1.75,
+  "reveal_silence": null,
+  "cues": [
+    {
+      "at": 0.1,
+      "description": "원형 테이프 모서리를 손톱으로 처음 긁음",
+      "sample": "fingernail_edge",
+      "db": -10,
+      "pan": -0.14,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.15,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 400,
+          "lo_pass": 8500,
+          "reverse": false,
+          "source_slice": [
+            0.27,
+            0.61
+          ],
+          "derived_clip": "tapePick"
+        },
+        {
+          "file": "bookFlip3.ogg",
+          "pitch_rate": 1.6,
+          "offset": 0.03,
+          "gain_db": -14,
+          "hi_pass": 1700,
+          "lo_pass": 6800,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 0.6,
+      "description": "끝으로 보였던 선에서 미끄러짐",
+      "sample": "no_grip",
+      "db": -16,
+      "pan": 0.08,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.21,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 900,
+          "lo_pass": 6500,
+          "reverse": false,
+          "source_slice": [
+            3.65,
+            4.12
+          ],
+          "derived_clip": "tapeSkid"
+        },
+        {
+          "file": "cloth3.ogg",
+          "pitch_rate": 1.28,
+          "offset": 0.04,
+          "gain_db": -12,
+          "hi_pass": 800,
+          "lo_pass": 5700,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 1.4,
+      "description": "빈 종이 심지가 헛돌다 멈춤",
+      "sample": "rollers_stutter",
+      "db": -13,
+      "pan": 0.35,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "creak2.ogg",
+          "pitch_rate": 1.12,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 290,
+          "lo_pass": 7300,
+          "reverse": false
+        },
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.04,
+          "offset": 0.044,
+          "gain_db": -6,
+          "hi_pass": 950,
+          "lo_pass": 7200,
+          "reverse": false,
+          "source_slice": [
+            7.74,
+            8.2
+          ],
+          "derived_clip": "tapeRoll"
+        },
+        {
+          "file": "metalClick.ogg",
+          "pitch_rate": 1.45,
+          "offset": 0.19,
+          "gain_db": -7,
+          "hi_pass": 650,
+          "lo_pass": 4900,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 2.8,
+      "description": "렌즈가 손톱에서 컵으로 넘어가기 전 마지막 헛긁음",
+      "sample": "fingernail_edge",
+      "db": -13,
+      "pan": 0.28,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.15,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 400,
+          "lo_pass": 8500,
+          "reverse": false,
+          "source_slice": [
+            0.27,
+            0.61
+          ],
+          "derived_clip": "tapePick"
+        },
+        {
+          "file": "bookFlip3.ogg",
+          "pitch_rate": 1.6,
+          "offset": 0.03,
+          "gain_db": -14,
+          "hi_pass": 1700,
+          "lo_pass": 6800,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 3.0,
+      "description": "컵 정면 쇼트가 되기 전 손이 화면에서 빠지는 얇은 미끄럼",
+      "sample": "no_grip",
+      "db": -16,
+      "pan": 0.2,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.21,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 900,
+          "lo_pass": 6500,
+          "reverse": false,
+          "source_slice": [
+            3.65,
+            4.12
+          ],
+          "derived_clip": "tapeSkid"
+        },
+        {
+          "file": "cloth3.ogg",
+          "pitch_rate": 1.28,
+          "offset": 0.04,
+          "gain_db": -12,
+          "hi_pass": 800,
+          "lo_pass": 5700,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 3.8,
+      "description": "팬으로 컵 몸통이 처음 온전히 드러나는 순간 컵 가장자리 울림",
+      "sample": "mug_set",
+      "db": -13,
+      "pan": -0.52,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "metalPot3.ogg",
+          "pitch_rate": 1.02,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 330,
+          "lo_pass": 8900,
+          "reverse": false
+        },
+        {
+          "file": "bookPlace3.ogg",
+          "pitch_rate": 0.94,
+          "offset": 0.008,
+          "gain_db": -3,
+          "hi_pass": 90,
+          "lo_pass": 950,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 5.3,
+      "description": "도면에서 실물 보조 롤러 체결",
+      "sample": "machine_bolt",
+      "db": -11,
+      "pan": -0.44,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "metalLatch.ogg",
+          "pitch_rate": 0.78,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 170,
+          "lo_pass": 7200,
+          "reverse": false
+        },
+        {
+          "file": "beltHandle1.ogg",
+          "pitch_rate": 1.3,
+          "offset": 0.09,
+          "gain_db": -5,
+          "hi_pass": 750,
+          "lo_pass": 6800,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 6.5,
+      "description": "고무 롤러 스타트",
+      "sample": "roller_engage",
+      "db": -13,
+      "pan": 0.1,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "creak1.ogg",
+          "pitch_rate": 0.72,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 210,
+          "lo_pass": 4400,
+          "reverse": false
+        },
+        {
+          "file": "metalClick.ogg",
+          "pitch_rate": 1.37,
+          "offset": 0.055,
+          "gain_db": -5,
+          "hi_pass": 500,
+          "lo_pass": 6900,
+          "reverse": false
+        },
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 0.96,
+          "offset": 0.18,
+          "gain_db": -4,
+          "hi_pass": 510,
+          "lo_pass": 7600,
+          "reverse": false,
+          "source_slice": [
+            7.74,
+            8.2
+          ],
+          "derived_clip": "tapeRoll"
+        }
+      ]
+    },
+    {
+      "at": 8.0,
+      "description": "테이블을 떠나는 컵의 작은 바닥 마찰과 도자기 울림",
+      "sample": "mug_set",
+      "db": -16,
+      "pan": 0.18,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "metalPot3.ogg",
+          "pitch_rate": 1.02,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 330,
+          "lo_pass": 8900,
+          "reverse": false
+        },
+        {
+          "file": "bookPlace3.ogg",
+          "pitch_rate": 0.94,
+          "offset": 0.008,
+          "gain_db": -3,
+          "hi_pass": 90,
+          "lo_pass": 950,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 8.2,
+      "description": "컵이 떠오를 때 골판지 뚜껑이 실제로 열림",
+      "sample": "cardboard_fold",
+      "db": -14,
+      "pan": -0.24,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "bookClose.ogg",
+          "pitch_rate": 0.8,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 95,
+          "lo_pass": 4000,
+          "reverse": false
+        },
+        {
+          "file": "clothBelt2.ogg",
+          "pitch_rate": 1.34,
+          "offset": 0.09,
+          "gain_db": -4,
+          "hi_pass": 390,
+          "lo_pass": 6500,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 9.2,
+      "description": "공중에 뜬 컵이 골판지 속에 들어가는 쿠션 있는 퐁",
+      "sample": "cup_drop_inside",
+      "db": -12,
+      "pan": -0.05,
+      "wet": 0.2,
+      "layers": [
+        {
+          "file": "metalPot3.ogg",
+          "pitch_rate": 0.94,
+          "offset": 0,
+          "gain_db": -4,
+          "hi_pass": 300,
+          "lo_pass": 2350,
+          "reverse": false
+        },
+        {
+          "file": "dropLeather.ogg",
+          "pitch_rate": 0.83,
+          "offset": 0.008,
+          "gain_db": -1,
+          "hi_pass": 55,
+          "lo_pass": 1450,
+          "reverse": false
+        },
+        {
+          "file": "bookClose.ogg",
+          "pitch_rate": 1.22,
+          "offset": 0.086,
+          "gain_db": -8,
+          "hi_pass": 360,
+          "lo_pass": 3300,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 9.3,
+      "description": "컵이 상자 안에 사라진 뒤 뚜껑이 닫히며 테이프가 끝남",
+      "sample": "tape_wrap",
+      "db": -13,
+      "pan": 0.44,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 0.8,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 300,
+          "lo_pass": 7700,
+          "reverse": false,
+          "source_slice": [
+            8.62,
+            9.52
+          ],
+          "derived_clip": "tapeFlutter"
+        },
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.28,
+          "offset": 0.13,
+          "gain_db": -5,
+          "hi_pass": 900,
+          "lo_pass": 8300,
+          "reverse": false,
+          "source_slice": [
+            2.2,
+            2.62
+          ],
+          "derived_clip": "tapeTug"
+        }
+      ]
+    },
+    {
+      "at": 10.4,
+      "description": "건조대 금속이 덜컹",
+      "sample": "rack_rattle",
+      "db": -12,
+      "pan": -0.34,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "metalLatch.ogg",
+          "pitch_rate": 0.91,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 230,
+          "lo_pass": 5600,
+          "reverse": false
+        },
+        {
+          "file": "metalPot2.ogg",
+          "pitch_rate": 1.3,
+          "offset": 0.09,
+          "gain_db": -6,
+          "hi_pass": 750,
+          "lo_pass": 5600,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 11.7,
+      "description": "젖은 양말 펄럭",
+      "sample": "damp_sock",
+      "db": -10,
+      "pan": 0.51,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "cloth4.ogg",
+          "pitch_rate": 0.74,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 175,
+          "lo_pass": 3300,
+          "reverse": false
+        },
+        {
+          "file": "dropLeather.ogg",
+          "pitch_rate": 0.91,
+          "offset": 0.045,
+          "gain_db": -2,
+          "hi_pass": 65,
+          "lo_pass": 720,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 12.3,
+      "description": "양말이 남긴 물방울",
+      "sample": "wet_drop",
+      "db": -18,
+      "pan": 0.34,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "metalPot3.ogg",
+          "pitch_rate": 1.82,
+          "offset": 0,
+          "gain_db": -8,
+          "hi_pass": 720,
+          "lo_pass": 4000,
+          "reverse": false
+        },
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.72,
+          "offset": 0.021,
+          "gain_db": -5,
+          "hi_pass": 800,
+          "lo_pass": 6800,
+          "reverse": false,
+          "source_slice": [
+            10.83,
+            11.05
+          ],
+          "derived_clip": "tapeTab"
+        }
+      ]
+    },
+    {
+      "at": 13.5,
+      "description": "테이프 끝이 손잡이에 도달하고 손잡이가 실제 회전한 시점의 금속음",
+      "sample": "latch_down",
+      "db": -10,
+      "pan": -0.27,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "metalLatch.ogg",
+          "pitch_rate": 0.85,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 220,
+          "lo_pass": 6400,
+          "reverse": false
+        },
+        {
+          "file": "doorClose_3.ogg",
+          "pitch_rate": 0.82,
+          "offset": 0.025,
+          "gain_db": -5,
+          "hi_pass": 65,
+          "lo_pass": 1950,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 14.3,
+      "description": "유리문 힌지와 쓸리는 테이프",
+      "sample": "tug_door",
+      "db": -10,
+      "pan": 0.2,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 0.67,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 210,
+          "lo_pass": 6200,
+          "reverse": false,
+          "source_slice": [
+            4.56,
+            4.89
+          ],
+          "derived_clip": "tapeTear"
+        },
+        {
+          "file": "doorOpen_1.ogg",
+          "pitch_rate": 1.09,
+          "offset": 0.07,
+          "gain_db": -6,
+          "hi_pass": 300,
+          "lo_pass": 3800,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 15.6,
+      "description": "유리 창틀과 새시 부르르",
+      "sample": "window_skim",
+      "db": -14,
+      "pan": -0.49,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "drawKnife3.ogg",
+          "pitch_rate": 1.25,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 350,
+          "lo_pass": 3800,
+          "reverse": false
+        },
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 0.95,
+          "offset": 0.04,
+          "gain_db": -3,
+          "hi_pass": 1350,
+          "lo_pass": 7200,
+          "reverse": false,
+          "source_slice": [
+            3.65,
+            4.12
+          ],
+          "derived_clip": "tapeSkid"
+        }
+      ]
+    },
+    {
+      "at": 16.4,
+      "description": "박스 변환 시작의 낮은 접힘",
+      "sample": "room_pop",
+      "db": -14,
+      "pan": 0.03,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "bookClose.ogg",
+          "pitch_rate": 0.56,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 50,
+          "lo_pass": 2900,
+          "reverse": false
+        },
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 0.83,
+          "offset": 0.062,
+          "gain_db": -3,
+          "hi_pass": 510,
+          "lo_pass": 7600,
+          "reverse": false,
+          "source_slice": [
+            2.2,
+            2.62
+          ],
+          "derived_clip": "tapeTug"
+        }
+      ]
+    },
+    {
+      "at": 16.9,
+      "description": "원룸 네 벽이 접히는 연타",
+      "sample": "flaps_four",
+      "db": -11,
+      "pan": 0.38,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "bookPlace3.ogg",
+          "pitch_rate": 0.91,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 95,
+          "lo_pass": 4200,
+          "reverse": false
+        },
+        {
+          "file": "bookPlace2.ogg",
+          "pitch_rate": 1.1,
+          "offset": 0.1,
+          "gain_db": -3,
+          "hi_pass": 250,
+          "lo_pass": 3800,
+          "reverse": false
+        },
+        {
+          "file": "bookPlace1.ogg",
+          "pitch_rate": 1.3,
+          "offset": 0.19,
+          "gain_db": -5,
+          "hi_pass": 300,
+          "lo_pass": 5200,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 18.2,
+      "description": "옆집으로 가는 난간 배관 통통",
+      "sample": "pipe_ticks",
+      "db": -15,
+      "pan": 0.52,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "metalPot1.ogg",
+          "pitch_rate": 0.92,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 300,
+          "lo_pass": 3700,
+          "reverse": false
+        },
+        {
+          "file": "metalPot1.ogg",
+          "pitch_rate": 1.13,
+          "offset": 0.12,
+          "gain_db": -6,
+          "hi_pass": 580,
+          "lo_pass": 4900,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 19.5,
+      "description": "이웃집 포장 도미노 3연타",
+      "sample": "flaps_four",
+      "db": -11,
+      "pan": 0.19,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "bookPlace3.ogg",
+          "pitch_rate": 0.91,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 95,
+          "lo_pass": 4200,
+          "reverse": false
+        },
+        {
+          "file": "bookPlace2.ogg",
+          "pitch_rate": 1.1,
+          "offset": 0.1,
+          "gain_db": -3,
+          "hi_pass": 250,
+          "lo_pass": 3800,
+          "reverse": false
+        },
+        {
+          "file": "bookPlace1.ogg",
+          "pitch_rate": 1.3,
+          "offset": 0.19,
+          "gain_db": -5,
+          "hi_pass": 300,
+          "lo_pass": 5200,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 20.0,
+      "description": "바깥길로 날아가는 소포",
+      "sample": "package_speeds",
+      "db": -14,
+      "pan": -0.5,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 0.7,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 220,
+          "lo_pass": 5900,
+          "reverse": false,
+          "source_slice": [
+            8.62,
+            9.52
+          ],
+          "derived_clip": "tapeFlutter"
+        },
+        {
+          "file": "footstep06.ogg",
+          "pitch_rate": 0.46,
+          "offset": 0.11,
+          "gain_db": -3,
+          "hi_pass": 55,
+          "lo_pass": 380,
+          "reverse": false
+        },
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.2,
+          "offset": 0.24,
+          "gain_db": -6,
+          "hi_pass": 450,
+          "lo_pass": 7900,
+          "reverse": false,
+          "source_slice": [
+            2.2,
+            2.62
+          ],
+          "derived_clip": "tapeTug"
+        }
+      ]
+    },
+    {
+      "at": 20.8,
+      "description": "편의점 간판 인서트",
+      "sample": "store_sign",
+      "db": -14,
+      "pan": 0.4,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "metalPot1.ogg",
+          "pitch_rate": 1.55,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 480,
+          "lo_pass": 5200,
+          "reverse": false
+        },
+        {
+          "file": "metalClick.ogg",
+          "pitch_rate": 1.88,
+          "offset": 0.11,
+          "gain_db": -9,
+          "hi_pass": 800,
+          "lo_pass": 7400,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 22.1,
+      "description": "편의점 문종이 울리며 접힘",
+      "sample": "door_bell",
+      "db": -12,
+      "pan": -0.21,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "metalPot3.ogg",
+          "pitch_rate": 1.63,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 600,
+          "lo_pass": 6000,
+          "reverse": false
+        },
+        {
+          "file": "metalPot1.ogg",
+          "pitch_rate": 1.97,
+          "offset": 0.1,
+          "gain_db": -4,
+          "hi_pass": 600,
+          "lo_pass": 6600,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 23.0,
+      "description": "배송 라인으로 질주",
+      "sample": "conveyor",
+      "db": -13,
+      "pan": 0.48,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "creak3.ogg",
+          "pitch_rate": 0.47,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 100,
+          "lo_pass": 2400,
+          "reverse": false
+        },
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 0.65,
+          "offset": 0.09,
+          "gain_db": -4,
+          "hi_pass": 1350,
+          "lo_pass": 7600,
+          "reverse": false,
+          "source_slice": [
+            8.62,
+            9.52
+          ],
+          "derived_clip": "tapeFlutter"
+        },
+        {
+          "file": "metalLatch.ogg",
+          "pitch_rate": 1.1,
+          "offset": 0.23,
+          "gain_db": -11,
+          "hi_pass": 400,
+          "lo_pass": 6900,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 23.5,
+      "description": "도로를 감싸며 바닥 철썩 3번",
+      "sample": "three_steps",
+      "db": -12,
+      "pan": -0.32,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "dropLeather.ogg",
+          "pitch_rate": 0.97,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 100,
+          "lo_pass": 3300,
+          "reverse": false
+        },
+        {
+          "file": "bookPlace1.ogg",
+          "pitch_rate": 0.84,
+          "offset": 0.13,
+          "gain_db": -2,
+          "hi_pass": 70,
+          "lo_pass": 3700,
+          "reverse": false
+        },
+        {
+          "file": "bookClose.ogg",
+          "pitch_rate": 0.52,
+          "offset": 0.26,
+          "gain_db": -4,
+          "hi_pass": 52,
+          "lo_pass": 2100,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 24.7,
+      "description": "덩치와 배송비가 커지는 묵직한 착지",
+      "sample": "carton_crash",
+      "db": -12,
+      "pan": 0.1,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "doorClose_4.ogg",
+          "pitch_rate": 0.61,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 45,
+          "lo_pass": 2900,
+          "reverse": false
+        },
+        {
+          "file": "dropLeather.ogg",
+          "pitch_rate": 0.66,
+          "offset": 0.037,
+          "gain_db": -2,
+          "hi_pass": 64,
+          "lo_pass": 900,
+          "reverse": false
+        },
+        {
+          "file": "bookClose.ogg",
+          "pitch_rate": 0.9,
+          "offset": 0.09,
+          "gain_db": -7,
+          "hi_pass": 550,
+          "lo_pass": 5100,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 25.4,
+      "description": "소포에 붙는 라벨",
+      "sample": "sticker_slap",
+      "db": -16,
+      "pan": 0.3,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.6,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 300,
+          "lo_pass": 6400,
+          "reverse": false,
+          "source_slice": [
+            2.2,
+            2.62
+          ],
+          "derived_clip": "tapeTug"
+        },
+        {
+          "file": "bookPlace1.ogg",
+          "pitch_rate": 1.57,
+          "offset": 0.013,
+          "gain_db": -5,
+          "hi_pass": 140,
+          "lo_pass": 1400,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 26.0,
+      "description": "테이프 감속",
+      "sample": "spool_brake",
+      "db": -13,
+      "pan": -0.34,
+      "wet": 0.64,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 0.63,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 330,
+          "lo_pass": 6600,
+          "reverse": false,
+          "source_slice": [
+            8.62,
+            9.52
+          ],
+          "derived_clip": "tapeFlutter"
+        },
+        {
+          "file": "creak2.ogg",
+          "pitch_rate": 0.83,
+          "offset": 0.035,
+          "gain_db": -5,
+          "hi_pass": 120,
+          "lo_pass": 3700,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 27.3,
+      "description": "딱 한 센티 손잡이 접힘",
+      "sample": "tab_fold",
+      "db": -8,
+      "pan": 0.12,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.17,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 580,
+          "lo_pass": 8500,
+          "reverse": false,
+          "source_slice": [
+            4.56,
+            4.89
+          ],
+          "derived_clip": "tapeTear"
+        },
+        {
+          "file": "bookFlip2.ogg",
+          "pitch_rate": 1.46,
+          "offset": 0.033,
+          "gain_db": -10,
+          "hi_pass": 1100,
+          "lo_pass": 6000,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 27.6,
+      "sample": "sticker_slap",
+      "description": "1cm 접고 프레스 가볍게 압착",
+      "db": -16,
+      "pan": 0.06,
+      "wet": 0.2,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.6,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 300,
+          "lo_pass": 6400,
+          "reverse": false,
+          "source_slice": [
+            2.2,
+            2.62
+          ],
+          "derived_clip": "tapeTug"
+        },
+        {
+          "file": "bookPlace1.ogg",
+          "pitch_rate": 1.57,
+          "offset": 0.013,
+          "gain_db": -5,
+          "hi_pass": 140,
+          "lo_pass": 1400,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 28.6,
+      "description": "전에 못 찾던 손톱이 작은 탭을 바로 잡음",
+      "sample": "fingernail_edge",
+      "db": -20,
+      "pan": -0.12,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.15,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 400,
+          "lo_pass": 8500,
+          "reverse": false,
+          "source_slice": [
+            0.27,
+            0.61
+          ],
+          "derived_clip": "tapePick"
+        },
+        {
+          "file": "bookFlip3.ogg",
+          "pitch_rate": 1.6,
+          "offset": 0.03,
+          "gain_db": -14,
+          "hi_pass": 1700,
+          "lo_pass": 6800,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "at": 29.9,
+      "description": "이번에는 한 번만에 테이프 끝 잡는 톡",
+      "sample": "tab_catch",
+      "db": -7,
+      "pan": 0.04,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.12,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 330,
+          "lo_pass": 9300,
+          "reverse": false,
+          "source_slice": [
+            10.83,
+            11.05
+          ],
+          "derived_clip": "tapeTab"
+        },
+        {
+          "file": "cc0/tape_dispenser.ogg",
+          "pitch_rate": 1.85,
+          "offset": 0.04,
+          "gain_db": -10,
+          "hi_pass": 700,
+          "lo_pass": 8000,
+          "reverse": false,
+          "source_slice": [
+            0.27,
+            0.61
+          ],
+          "derived_clip": "tapePick"
+        }
+      ]
+    },
+    {
+      "at": 30.6,
+      "description": "처음의 컵 소리로 마지막 확인",
+      "sample": "mug_clink",
+      "db": -19,
+      "pan": 0.29,
+      "wet": 0.22,
+      "layers": [
+        {
+          "file": "metalPot3.ogg",
+          "pitch_rate": 1.25,
+          "offset": 0,
+          "gain_db": 0,
+          "hi_pass": 350,
+          "lo_pass": 7800,
+          "reverse": false
+        },
+        {
+          "file": "beltHandle1.ogg",
+          "pitch_rate": 1.55,
+          "offset": 0.08,
+          "gain_db": -13,
+          "hi_pass": 1100,
+          "lo_pass": 4500,
+          "reverse": false
+        }
+      ]
+    }
+  ],
+  "foley_source_note": "Kenney CC0 and megashroom real CC0 tape dispenser recording, subclips in props_b.py",
+  "music": "Original sampled orchestral score, 6 CC0 VSCO instruments",
+  "music_events": 238,
+  "music_bpm": 160,
+  "master_sha256": "8ca9c2f3d2ad5d397431f12c825f9678f82ad75c38ed8169b13441a658c6676a",
+  "dialogue_sha256": "a812ec3a42db17324363f2036616cf1fb836302357558df672273cf10a4c15c8"
+}

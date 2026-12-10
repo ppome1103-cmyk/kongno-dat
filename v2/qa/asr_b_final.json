@@ -1,0 +1,806 @@
+{
+  "method": "Independent audio-only faster-whisper Korean decoder; no prompt, no transcript supplied. Global character match; only exact segmented word matches with p>=0.65 retained. Its word boundaries are estimates, not ground truth. Inspect >250ms disagreements by ear.",
+  "model": "kng-asr-model",
+  "source_n": 66,
+  "decoded_n": 63,
+  "exact_anchors": 50,
+  "median_abs_delta_s": 0.118,
+  "anchors_above_250ms": [
+    {
+      "text": "끝을",
+      "native": 5.795,
+      "independent": 5.54,
+      "delta_s": -0.255,
+      "probability": 0.9826
+    },
+    {
+      "text": "저",
+      "native": 11.108,
+      "independent": 10.74,
+      "delta_s": -0.368,
+      "probability": 0.9027
+    },
+    {
+      "text": "그거",
+      "native": 14.539,
+      "independent": 14.18,
+      "delta_s": -0.359,
+      "probability": 0.7907
+    },
+    {
+      "text": "전세야.",
+      "native": 17.274,
+      "independent": 16.86,
+      "delta_s": -0.414,
+      "probability": 0.8495
+    },
+    {
+      "text": "택배",
+      "native": 20.854,
+      "independent": 20.44,
+      "delta_s": -0.413,
+      "probability": 0.9268
+    },
+    {
+      "text": "다",
+      "native": 26.108,
+      "independent": 25.8,
+      "delta_s": -0.308,
+      "probability": 0.9812
+    },
+    {
+      "text": "딱",
+      "native": 27.16,
+      "independent": 26.82,
+      "delta_s": -0.34,
+      "probability": 0.985
+    },
+    {
+      "text": "접더라.",
+      "native": 28.264,
+      "independent": 27.92,
+      "delta_s": -0.344,
+      "probability": 0.9629
+    },
+    {
+      "text": "아.",
+      "native": 28.713,
+      "independent": 28.46,
+      "delta_s": -0.253,
+      "probability": 0.9469
+    }
+  ],
+  "coverage": 0.758,
+  "anchors": [
+    {
+      "text": "테이프",
+      "native": 0.082,
+      "independent": 0.0,
+      "delta_s": -0.082,
+      "probability": 0.8322
+    },
+    {
+      "text": "끝",
+      "native": 0.647,
+      "independent": 0.5,
+      "delta_s": -0.147,
+      "probability": 0.9751
+    },
+    {
+      "text": "보여?",
+      "native": 0.961,
+      "independent": 0.76,
+      "delta_s": -0.201,
+      "probability": 0.8203
+    },
+    {
+      "text": "난",
+      "native": 1.646,
+      "independent": 1.6,
+      "delta_s": -0.046,
+      "probability": 0.9153
+    },
+    {
+      "text": "보여.",
+      "native": 2.086,
+      "independent": 2.04,
+      "delta_s": -0.046,
+      "probability": 0.9911
+    },
+    {
+      "text": "하나",
+      "native": 2.822,
+      "independent": 2.86,
+      "delta_s": 0.038,
+      "probability": 0.8809
+    },
+    {
+      "text": "보내려다",
+      "native": 3.227,
+      "independent": 3.12,
+      "delta_s": -0.107,
+      "probability": 0.961
+    },
+    {
+      "text": "갈렸어.",
+      "native": 4.573,
+      "independent": 4.48,
+      "delta_s": -0.093,
+      "probability": 0.9497
+    },
+    {
+      "text": "그래서",
+      "native": 5.226,
+      "independent": 5.08,
+      "delta_s": -0.146,
+      "probability": 0.8205
+    },
+    {
+      "text": "끝을",
+      "native": 5.795,
+      "independent": 5.54,
+      "delta_s": -0.255,
+      "probability": 0.9826
+    },
+    {
+      "text": "롤러를",
+      "native": 6.778,
+      "independent": 6.68,
+      "delta_s": -0.098,
+      "probability": 0.9522
+    },
+    {
+      "text": "달았지.",
+      "native": 7.192,
+      "independent": 7.18,
+      "delta_s": -0.012,
+      "probability": 0.9472
+    },
+    {
+      "text": "컵까지는",
+      "native": 7.871,
+      "independent": 7.68,
+      "delta_s": -0.191,
+      "probability": 0.8764
+    },
+    {
+      "text": "싸도",
+      "native": 8.457,
+      "independent": 8.42,
+      "delta_s": -0.037,
+      "probability": 0.9322
+    },
+    {
+      "text": "돼.",
+      "native": 8.799,
+      "independent": 8.74,
+      "delta_s": -0.059,
+      "probability": 0.9612
+    },
+    {
+      "text": "파는",
+      "native": 9.546,
+      "independent": 9.44,
+      "delta_s": -0.106,
+      "probability": 0.9938
+    },
+    {
+      "text": "거니까.",
+      "native": 9.839,
+      "independent": 9.8,
+      "delta_s": -0.039,
+      "probability": 0.9335
+    },
+    {
+      "text": "근데",
+      "native": 10.457,
+      "independent": 10.26,
+      "delta_s": -0.197,
+      "probability": 0.7674
+    },
+    {
+      "text": "저",
+      "native": 11.108,
+      "independent": 10.74,
+      "delta_s": -0.368,
+      "probability": 0.9027
+    },
+    {
+      "text": "양말은",
+      "native": 11.399,
+      "independent": 11.28,
+      "delta_s": -0.119,
+      "probability": 0.9456
+    },
+    {
+      "text": "아직",
+      "native": 11.885,
+      "independent": 11.86,
+      "delta_s": -0.025,
+      "probability": 0.9815
+    },
+    {
+      "text": "안",
+      "native": 12.176,
+      "independent": 12.12,
+      "delta_s": -0.056,
+      "probability": 0.9222
+    },
+    {
+      "text": "말랐거든?",
+      "native": 12.37,
+      "independent": 12.34,
+      "delta_s": -0.03,
+      "probability": 0.9626
+    },
+    {
+      "text": "아,",
+      "native": 13.033,
+      "independent": 12.88,
+      "delta_s": -0.153,
+      "probability": 0.9036
+    },
+    {
+      "text": "그거",
+      "native": 14.539,
+      "independent": 14.18,
+      "delta_s": -0.359,
+      "probability": 0.7907
+    },
+    {
+      "text": "누르지",
+      "native": 14.822,
+      "independent": 14.72,
+      "delta_s": -0.102,
+      "probability": 0.9406
+    },
+    {
+      "text": "마.",
+      "native": 15.275,
+      "independent": 15.2,
+      "delta_s": -0.075,
+      "probability": 0.9916
+    },
+    {
+      "text": "방은",
+      "native": 15.995,
+      "independent": 15.86,
+      "delta_s": -0.135,
+      "probability": 0.9938
+    },
+    {
+      "text": "돼.",
+      "native": 16.689,
+      "independent": 16.54,
+      "delta_s": -0.149,
+      "probability": 0.9914
+    },
+    {
+      "text": "전세야.",
+      "native": 17.274,
+      "independent": 16.86,
+      "delta_s": -0.414,
+      "probability": 0.8495
+    },
+    {
+      "text": "저기요,",
+      "native": 18.291,
+      "independent": 18.06,
+      "delta_s": -0.231,
+      "probability": 0.9677
+    },
+    {
+      "text": "옆집은",
+      "native": 18.91,
+      "independent": 18.76,
+      "delta_s": -0.15,
+      "probability": 0.9094
+    },
+    {
+      "text": "이사",
+      "native": 19.483,
+      "independent": 19.44,
+      "delta_s": -0.043,
+      "probability": 0.975
+    },
+    {
+      "text": "안",
+      "native": 19.743,
+      "independent": 19.7,
+      "delta_s": -0.043,
+      "probability": 0.9949
+    },
+    {
+      "text": "가는데요.",
+      "native": 19.951,
+      "independent": 19.96,
+      "delta_s": 0.009,
+      "probability": 0.9758
+    },
+    {
+      "text": "택배",
+      "native": 20.854,
+      "independent": 20.44,
+      "delta_s": -0.413,
+      "probability": 0.9268
+    },
+    {
+      "text": "맡길",
+      "native": 21.238,
+      "independent": 21.16,
+      "delta_s": -0.078,
+      "probability": 0.8658
+    },
+    {
+      "text": "편의점도",
+      "native": 21.677,
+      "independent": 21.56,
+      "delta_s": -0.117,
+      "probability": 0.9559
+    },
+    {
+      "text": "안에",
+      "native": 22.336,
+      "independent": 22.14,
+      "delta_s": -0.196,
+      "probability": 0.9578
+    },
+    {
+      "text": "들어갔어.",
+      "native": 22.666,
+      "independent": 22.52,
+      "delta_s": -0.146,
+      "probability": 0.9835
+    },
+    {
+      "text": "컵값은",
+      "native": 23.441,
+      "independent": 23.26,
+      "delta_s": -0.181,
+      "probability": 0.9199
+    },
+    {
+      "text": "배송비는",
+      "native": 24.744,
+      "independent": 24.62,
+      "delta_s": -0.124,
+      "probability": 0.9679
+    },
+    {
+      "text": "모르겠다.",
+      "native": 25.35,
+      "independent": 25.28,
+      "delta_s": -0.07,
+      "probability": 0.9966
+    },
+    {
+      "text": "다",
+      "native": 26.108,
+      "independent": 25.8,
+      "delta_s": -0.308,
+      "probability": 0.9812
+    },
+    {
+      "text": "감고",
+      "native": 26.3,
+      "independent": 26.24,
+      "delta_s": -0.061,
+      "probability": 0.9734
+    },
+    {
+      "text": "나서,",
+      "native": 26.637,
+      "independent": 26.62,
+      "delta_s": -0.017,
+      "probability": 0.8618
+    },
+    {
+      "text": "딱",
+      "native": 27.16,
+      "independent": 26.82,
+      "delta_s": -0.34,
+      "probability": 0.985
+    },
+    {
+      "text": "접더라.",
+      "native": 28.264,
+      "independent": 27.92,
+      "delta_s": -0.344,
+      "probability": 0.9629
+    },
+    {
+      "text": "아.",
+      "native": 28.713,
+      "independent": 28.46,
+      "delta_s": -0.253,
+      "probability": 0.9469
+    },
+    {
+      "text": "번에",
+      "native": 29.945,
+      "independent": 29.82,
+      "delta_s": -0.125,
+      "probability": 0.9383
+    }
+  ],
+  "decoded_words": [
+    {
+      "text": "테이프",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.8322
+    },
+    {
+      "text": "끝",
+      "start": 0.5,
+      "end": 0.76,
+      "probability": 0.9751
+    },
+    {
+      "text": "보여?",
+      "start": 0.76,
+      "end": 1.2,
+      "probability": 0.8203
+    },
+    {
+      "text": "난",
+      "start": 1.6,
+      "end": 1.78,
+      "probability": 0.9153
+    },
+    {
+      "text": "안",
+      "start": 1.78,
+      "end": 2.04,
+      "probability": 0.644
+    },
+    {
+      "text": "보여",
+      "start": 2.04,
+      "end": 2.3,
+      "probability": 0.9911
+    },
+    {
+      "text": "컵",
+      "start": 2.3,
+      "end": 2.86,
+      "probability": 0.6102
+    },
+    {
+      "text": "하나",
+      "start": 2.86,
+      "end": 3.12,
+      "probability": 0.8809
+    },
+    {
+      "text": "보내려다",
+      "start": 3.12,
+      "end": 3.76,
+      "probability": 0.961
+    },
+    {
+      "text": "톤톤만",
+      "start": 3.76,
+      "end": 4.48,
+      "probability": 0.5488
+    },
+    {
+      "text": "갈렸어",
+      "start": 4.48,
+      "end": 5.08,
+      "probability": 0.9497
+    },
+    {
+      "text": "그래서",
+      "start": 5.08,
+      "end": 5.54,
+      "probability": 0.8205
+    },
+    {
+      "text": "끝을",
+      "start": 5.54,
+      "end": 6.1,
+      "probability": 0.9826
+    },
+    {
+      "text": "접어주는",
+      "start": 6.1,
+      "end": 6.68,
+      "probability": 0.9694
+    },
+    {
+      "text": "롤러를",
+      "start": 6.68,
+      "end": 7.18,
+      "probability": 0.9522
+    },
+    {
+      "text": "달았지",
+      "start": 7.18,
+      "end": 7.68,
+      "probability": 0.9472
+    },
+    {
+      "text": "컵까지는",
+      "start": 7.68,
+      "end": 8.42,
+      "probability": 0.8764
+    },
+    {
+      "text": "싸도",
+      "start": 8.42,
+      "end": 8.74,
+      "probability": 0.9322
+    },
+    {
+      "text": "돼",
+      "start": 8.74,
+      "end": 9.0,
+      "probability": 0.9612
+    },
+    {
+      "text": "그거",
+      "start": 9.0,
+      "end": 9.44,
+      "probability": 0.4854
+    },
+    {
+      "text": "파는",
+      "start": 9.44,
+      "end": 9.8,
+      "probability": 0.9938
+    },
+    {
+      "text": "거니까",
+      "start": 9.8,
+      "end": 10.26,
+      "probability": 0.9335
+    },
+    {
+      "text": "근데",
+      "start": 10.26,
+      "end": 10.74,
+      "probability": 0.7674
+    },
+    {
+      "text": "저",
+      "start": 10.74,
+      "end": 11.28,
+      "probability": 0.9027
+    },
+    {
+      "text": "양말은",
+      "start": 11.28,
+      "end": 11.86,
+      "probability": 0.9456
+    },
+    {
+      "text": "아직",
+      "start": 11.86,
+      "end": 12.12,
+      "probability": 0.9815
+    },
+    {
+      "text": "안",
+      "start": 12.12,
+      "end": 12.34,
+      "probability": 0.9222
+    },
+    {
+      "text": "말랐거든",
+      "start": 12.34,
+      "end": 12.88,
+      "probability": 0.9626
+    },
+    {
+      "text": "아,",
+      "start": 12.88,
+      "end": 13.24,
+      "probability": 0.9036
+    },
+    {
+      "text": "문꼬리",
+      "start": 13.7,
+      "end": 14.18,
+      "probability": 0.9181
+    },
+    {
+      "text": "그거",
+      "start": 14.18,
+      "end": 14.72,
+      "probability": 0.7907
+    },
+    {
+      "text": "누르지",
+      "start": 14.72,
+      "end": 15.2,
+      "probability": 0.9406
+    },
+    {
+      "text": "마",
+      "start": 15.2,
+      "end": 15.4,
+      "probability": 0.9916
+    },
+    {
+      "text": "내",
+      "start": 15.4,
+      "end": 15.86,
+      "probability": 0.3971
+    },
+    {
+      "text": "방은",
+      "start": 15.86,
+      "end": 16.34,
+      "probability": 0.9938
+    },
+    {
+      "text": "안",
+      "start": 16.34,
+      "end": 16.54,
+      "probability": 0.6162
+    },
+    {
+      "text": "돼",
+      "start": 16.54,
+      "end": 16.86,
+      "probability": 0.9914
+    },
+    {
+      "text": "전세야",
+      "start": 16.86,
+      "end": 18.06,
+      "probability": 0.8495
+    },
+    {
+      "text": "저기요",
+      "start": 18.06,
+      "end": 18.76,
+      "probability": 0.9677
+    },
+    {
+      "text": "옆집은",
+      "start": 18.76,
+      "end": 19.44,
+      "probability": 0.9094
+    },
+    {
+      "text": "이사",
+      "start": 19.44,
+      "end": 19.7,
+      "probability": 0.975
+    },
+    {
+      "text": "안",
+      "start": 19.7,
+      "end": 19.96,
+      "probability": 0.9949
+    },
+    {
+      "text": "가는데요",
+      "start": 19.96,
+      "end": 20.44,
+      "probability": 0.9758
+    },
+    {
+      "text": "택배",
+      "start": 20.44,
+      "end": 21.16,
+      "probability": 0.9268
+    },
+    {
+      "text": "맡길",
+      "start": 21.16,
+      "end": 21.56,
+      "probability": 0.8658
+    },
+    {
+      "text": "편의점도",
+      "start": 21.56,
+      "end": 22.14,
+      "probability": 0.9559
+    },
+    {
+      "text": "안에",
+      "start": 22.14,
+      "end": 22.52,
+      "probability": 0.9578
+    },
+    {
+      "text": "들어갔어",
+      "start": 22.52,
+      "end": 23.26,
+      "probability": 0.9835
+    },
+    {
+      "text": "컵값은",
+      "start": 23.26,
+      "end": 24.02,
+      "probability": 0.9199
+    },
+    {
+      "text": "3천원",
+      "start": 24.02,
+      "end": 24.62,
+      "probability": 0.7512
+    },
+    {
+      "text": "배송비는",
+      "start": 24.62,
+      "end": 25.28,
+      "probability": 0.9679
+    },
+    {
+      "text": "모르겠다",
+      "start": 25.28,
+      "end": 25.8,
+      "probability": 0.9966
+    },
+    {
+      "text": "다",
+      "start": 25.8,
+      "end": 26.24,
+      "probability": 0.9812
+    },
+    {
+      "text": "감고",
+      "start": 26.24,
+      "end": 26.62,
+      "probability": 0.9734
+    },
+    {
+      "text": "나서",
+      "start": 26.62,
+      "end": 26.82,
+      "probability": 0.8618
+    },
+    {
+      "text": "딱",
+      "start": 26.82,
+      "end": 27.28,
+      "probability": 0.985
+    },
+    {
+      "text": "1cm",
+      "start": 27.28,
+      "end": 27.92,
+      "probability": 0.7552
+    },
+    {
+      "text": "접더라",
+      "start": 27.92,
+      "end": 28.46,
+      "probability": 0.9629
+    },
+    {
+      "text": "아",
+      "start": 28.46,
+      "end": 28.92,
+      "probability": 0.9469
+    },
+    {
+      "text": "이건",
+      "start": 28.92,
+      "end": 29.38,
+      "probability": 0.559
+    },
+    {
+      "text": "한",
+      "start": 29.38,
+      "end": 29.82,
+      "probability": 0.5368
+    },
+    {
+      "text": "번에",
+      "start": 29.82,
+      "end": 30.28,
+      "probability": 0.9383
+    },
+    {
+      "text": "잡힌..",
+      "start": 30.28,
+      "end": 30.9,
+      "probability": 0.6487
+    }
+  ]
+}

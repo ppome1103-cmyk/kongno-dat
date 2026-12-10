@@ -10,7 +10,12 @@ from align import SR,write,fade
 ROOT=Path(__file__).resolve().parent
 @functools.lru_cache(maxsize=256)
 def sample(name):
- with zipfile.ZipFile(obtain()) as z: raw=z.read('OGG/'+name+'.ogg')
+ if name.startswith('tape'):
+  from props_b import TAPE_CLIPS
+  a,b=TAPE_CLIPS[name];src=ROOT/'cc0'/'tape_dispenser.ogg'
+  raw=sp.check_output(['ffmpeg','-v','error','-ss',str(a),'-t',str(b-a),'-i',str(src),'-f','wav','pipe:1'])
+ else:
+  with zipfile.ZipFile(obtain()) as z: raw=z.read('OGG/'+name+'.ogg')
  p=sp.run(['ffmpeg','-nostdin','-v','error','-i','pipe:0','-f','f32le','-ar',str(SR),'-ac','1','pipe:1'],input=raw,stdout=sp.PIPE,check=True)
  y=np.frombuffer(p.stdout,'<f4').copy(); n=np.max(np.abs(y))
  # eliminate only sample-leader tail silence, preserve natural decay
@@ -110,7 +115,11 @@ def run(track='a'):
    xx=wet(pan(y, min(.98,max(-.98,spread+(j-1)*.08))),row.get('wet',.75),spread)
    begin=pos+int(delay*SR);take=min(len(xx),len(sc)-begin)
    if take>0:sc[begin:begin+take]+=xx[:take]*gain*10**(db/20)
-   pick.append({'file':name+'.ogg','pitch_rate':rate,'offset':delay,'gain_db':db,'hi_pass':lo,'lo_pass':hi,'reverse':bool(r and r[0])})
+   tape_range={}
+   if track=='b' and name.startswith('tape'):
+    from props_b import TAPE_CLIPS
+    tape_range={'source_slice':list(TAPE_CLIPS[name]),'file':'cc0/tape_dispenser.ogg','derived_clip':name}
+   pick.append({'file':name+'.ogg','pitch_rate':rate,'offset':delay,'gain_db':db,'hi_pass':lo,'lo_pass':hi,'reverse':bool(r and r[0]),**tape_range})
   report.append({**row,'layers':pick})
  if cfg.get('silence'):
   aa,bb=cfg['silence'];a=int(aa*SR);b=int(bb*SR)
@@ -118,13 +127,22 @@ def run(track='a'):
    st[a:b]=0; edge=min(600,a,len(st)-b)
    st[a-edge:a]*=np.linspace(1,0,edge)[:,None];st[b:b+edge]*=np.linspace(0,1,edge)[:,None]
   if np.max(np.abs(v[a:b]))>.001:print('WARNING: reveal silence contains voice')
+ if track=='b':
+  # R1: real waveform review identified VO masking over two neighborhood / tab-fold punchlines.
+  # Keep wide low Foley but pull its upper mids back only while the words still need to read.
+  time=np.arange(len(v),dtype='f')/SR;gate=np.zeros_like(time)
+  for lo,hi in [(20.68,22.98),(26.76,28.57)]:
+   gate=np.maximum(gate,np.minimum(np.clip((time-lo)/.09,0,1),np.clip((hi-time)/.09,0,1)))
+  bg*=10**((-10.5*gate[:,None])/20)
+  band=signal.sosfilt(signal.butter(2,(1000,5800),btype='bandpass',fs=SR,output='sos'),sc,axis=0)
+  sc = (sc - band*.37*gate[:,None]) * (10**((-12.0*gate[:,None])/20))
  # Dialogue does not need to fight the effects. Both bed and foley remain stereo; voice stays center.
  mix=pan(v,0)*1.36+bg*np.clip(.75-vol*2.1,.35,.75)[:,None]+sc*np.clip(1.0-vol*1.15,.65,1.)[:,None]
  peak=np.max(np.abs(mix));mix*=min(1,.89/max(.001,peak))
  write(wk/'pre.wav',mix);data=master(wk/'pre.wav',wk/'master.wav')
  (wk/'pre.wav').unlink()
  report=dict(duration=D,cue_count=len(report),unique_events=len({x['sample'] for x in report}),layers=sum(len(x['layers']) for x in report),source='Kenney CC0 50 RPG sound effects',loudness_lufs=float(data['input_i']),peak_dbtp=float(data['input_tp']),reveal_silence=cfg.get('silence'),cues=report)
- if track=='b': report.update(music='Original sampled orchestral score, 6 CC0 VSCO instruments',music_events=score_log['event_count'],music_bpm=score_log['bpm'])
+ if track=='b': report.update(foley_source_note='Kenney CC0 and megashroom real CC0 tape dispenser recording, subclips in props_b.py',music='Original sampled orchestral score, 6 CC0 VSCO instruments',music_events=score_log['event_count'],music_bpm=score_log['bpm'])
  for kind in ['master','dialogue']:report[kind+'_sha256']=hashlib.sha256((wk/(kind+'.wav')).read_bytes()).hexdigest()
  (root/f'master_{track}.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print({k:report[k] for k in ('cue_count','unique_events','layers','loudness_lufs','peak_dbtp')})
 if __name__=='__main__':
