@@ -1,0 +1,2727 @@
+{
+ "title": "우리 집 알람이었네 / 7 snooze stomp",
+ "duration": 27,
+ "music_gain": 0.46,
+ "console_drive": 3.2,
+ "aac_bitrate": "320k",
+ "mutes": [
+  [
+   17.8,
+   18.26
+  ]
+ ],
+ "palette": {
+  "boot": {
+   "key": "k/footstep02",
+   "lp": 540,
+   "decay": 0.074
+  },
+  "snappy": {
+   "key": "snare",
+   "hp": 520,
+   "lp": 6300,
+   "decay": 0.037
+  },
+  "rubber": {
+   "key": "pizz",
+   "hp": 92,
+   "lp": 3100,
+   "decay": 0.065
+  },
+  "bed": {
+   "key": "k/cloth3",
+   "hp": 2650,
+   "lp": 6900,
+   "decay": 0.032
+  }
+ },
+ "notes": [
+  {
+   "s": 0.0,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 0.7,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 0.8,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 1.4,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 0.4,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 1.2,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 0.0,
+   "instrument": "rubber",
+   "semi": 0,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 0.2,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 0.8,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 1.1,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 1.4,
+   "instrument": "rubber",
+   "semi": 9,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 1.6,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 2.3,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 2.4,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 3.0,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 2.0,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 2.8,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 1.6,
+   "instrument": "rubber",
+   "semi": 0,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 1.8,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 2.4,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 2.7,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 3.0,
+   "instrument": "rubber",
+   "semi": 9,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 3.1,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 3.2,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 3.9,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 4.0,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 4.6,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 3.6,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 4.4,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 3.2,
+   "instrument": "rubber",
+   "semi": -5,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 3.4,
+   "instrument": "rubber",
+   "semi": 2,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 4.0,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 4.3,
+   "instrument": "rubber",
+   "semi": 2,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 4.6,
+   "instrument": "rubber",
+   "semi": 4,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 3.4,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 3.8,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 4.2,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 4.6,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 4.8,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 5.5,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 5.6,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 6.2,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 5.2,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 6.0,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 4.8,
+   "instrument": "rubber",
+   "semi": -3,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 5.0,
+   "instrument": "rubber",
+   "semi": 4,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 5.6,
+   "instrument": "rubber",
+   "semi": 9,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 5.9,
+   "instrument": "rubber",
+   "semi": 4,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 6.2,
+   "instrument": "rubber",
+   "semi": 6,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 4.9,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 5.1,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 5.3,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 5.8,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 6.1,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 6.3,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 6.4,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 7.1,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 7.2,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 7.8,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 6.8,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 7.6,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 6.4,
+   "instrument": "rubber",
+   "semi": 0,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 6.6,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 7.2,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 7.5,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 7.8,
+   "instrument": "rubber",
+   "semi": 9,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 6.6,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 7.0,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 7.4,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 7.8,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 8.0,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 8.7,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 8.8,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 9.4,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 8.4,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 9.2,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 8.0,
+   "instrument": "rubber",
+   "semi": 3,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 8.2,
+   "instrument": "rubber",
+   "semi": 10,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 8.8,
+   "instrument": "rubber",
+   "semi": 15,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 9.1,
+   "instrument": "rubber",
+   "semi": 10,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 9.4,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 8.1,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 8.3,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 8.5,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 9.0,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 9.3,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 9.5,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 9.6,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 10.3,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 10.4,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 11.0,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 10.0,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 10.8,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 9.6,
+   "instrument": "rubber",
+   "semi": -2,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 9.8,
+   "instrument": "rubber",
+   "semi": 5,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 10.4,
+   "instrument": "rubber",
+   "semi": 10,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 10.7,
+   "instrument": "rubber",
+   "semi": 5,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 11.0,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 9.8,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 10.2,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 10.6,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 11.0,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 11.2,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 11.9,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 12.0,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 12.6,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 11.6,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 12.4,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 11.2,
+   "instrument": "rubber",
+   "semi": 5,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 11.4,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 12.0,
+   "instrument": "rubber",
+   "semi": 17,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 12.3,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 12.6,
+   "instrument": "rubber",
+   "semi": 14,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 11.3,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 11.5,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 11.7,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 12.2,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 12.5,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 12.7,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 12.8,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 13.5,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 13.6,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 14.2,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 13.2,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 14.0,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 12.8,
+   "instrument": "rubber",
+   "semi": 0,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 13.0,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 13.6,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 13.9,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 14.2,
+   "instrument": "rubber",
+   "semi": 9,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 13.0,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 13.4,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 13.8,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 14.2,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 14.4,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 15.1,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 15.2,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 15.8,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 14.8,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 15.6,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 14.4,
+   "instrument": "rubber",
+   "semi": 0,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 14.6,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 15.2,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 15.5,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 15.8,
+   "instrument": "rubber",
+   "semi": 9,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 14.5,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 14.7,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 14.9,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 15.4,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 15.7,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 15.9,
+   "instrument": "bed",
+   "semi": 6,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 16.0,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 16.7,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 16.8,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 17.4,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 16.4,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 17.2,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 16.0,
+   "instrument": "rubber",
+   "semi": -5,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 16.2,
+   "instrument": "rubber",
+   "semi": 2,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 16.8,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 17.1,
+   "instrument": "rubber",
+   "semi": 2,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 17.4,
+   "instrument": "rubber",
+   "semi": 4,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 16.2,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 16.6,
+   "instrument": "bed",
+   "semi": 8,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": -0.23
+  },
+  {
+   "s": 17.0,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 17.4,
+   "instrument": "bed",
+   "semi": 4,
+   "gain": 0.14,
+   "length": 0.061,
+   "pan": 0.32
+  },
+  {
+   "s": 17.6,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 18.4,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 19.0,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 18.8,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 17.6,
+   "instrument": "rubber",
+   "semi": -3,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 18.4,
+   "instrument": "rubber",
+   "semi": 9,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 18.7,
+   "instrument": "rubber",
+   "semi": 4,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 19.0,
+   "instrument": "rubber",
+   "semi": 6,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 19.2,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 19.9,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 20.0,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 20.6,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 19.6,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 20.4,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 19.2,
+   "instrument": "rubber",
+   "semi": 0,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 19.4,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 20.0,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 20.3,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 20.6,
+   "instrument": "rubber",
+   "semi": 9,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 20.8,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 21.5,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 21.6,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 22.2,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 21.2,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 22.0,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 20.8,
+   "instrument": "rubber",
+   "semi": 3,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 21.0,
+   "instrument": "rubber",
+   "semi": 10,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 21.6,
+   "instrument": "rubber",
+   "semi": 15,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 21.9,
+   "instrument": "rubber",
+   "semi": 10,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 22.2,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 22.4,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 23.1,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 23.2,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 23.8,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 22.8,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 23.6,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 22.4,
+   "instrument": "rubber",
+   "semi": -2,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 22.6,
+   "instrument": "rubber",
+   "semi": 5,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 23.2,
+   "instrument": "rubber",
+   "semi": 10,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 23.5,
+   "instrument": "rubber",
+   "semi": 5,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 23.8,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 24.0,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 24.7,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 24.8,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 25.4,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 24.4,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 25.2,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 24.0,
+   "instrument": "rubber",
+   "semi": 5,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 24.2,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 24.8,
+   "instrument": "rubber",
+   "semi": 17,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 25.1,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  },
+  {
+   "s": 25.4,
+   "instrument": "rubber",
+   "semi": 14,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.07500000000000001
+  },
+  {
+   "s": 25.6,
+   "instrument": "boot",
+   "semi": -6,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 26.3,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.3,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 26.4,
+   "instrument": "boot",
+   "semi": -3,
+   "gain": 0.71,
+   "length": 0.12,
+   "pan": -0.08
+  },
+  {
+   "s": 26.0,
+   "instrument": "snappy",
+   "semi": 2,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 26.8,
+   "instrument": "snappy",
+   "semi": 4,
+   "gain": 0.41,
+   "length": 0.108,
+   "pan": 0.1
+  },
+  {
+   "s": 25.6,
+   "instrument": "rubber",
+   "semi": 0,
+   "gain": 0.35,
+   "length": 0.16,
+   "pan": -0.17
+  },
+  {
+   "s": 25.8,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.135
+  },
+  {
+   "s": 26.4,
+   "instrument": "rubber",
+   "semi": 12,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": -0.03
+  },
+  {
+   "s": 26.7,
+   "instrument": "rubber",
+   "semi": 7,
+   "gain": 0.23,
+   "length": 0.16,
+   "pan": 0.022499999999999992
+  }
+ ],
+ "cues": [
+  {
+   "s": 0,
+   "name": "아파트 도어와 침대",
+   "layers": [
+    {
+     "key": "k/doorClose_1",
+     "gain": 0.57,
+     "semi": -1,
+     "length": 0.25
+    },
+    {
+     "key": "k/dropLeather",
+     "gain": 0.41,
+     "semi": -4,
+     "length": 0.3
+    }
+   ],
+   "gain": 0.52,
+   "pan": 0
+  },
+  {
+   "s": 0.7,
+   "name": "첫 창 반짝",
+   "layers": [
+    {
+     "key": "k/beltHandle2",
+     "gain": 0.61,
+     "semi": 7,
+     "length": 0.1
+    },
+    {
+     "key": "claves",
+     "gain": 0.29,
+     "semi": 1,
+     "length": 0.08
+    }
+   ],
+   "gain": 0.52,
+   "pan": 0.3
+  },
+  {
+   "s": 1.6,
+   "name": "제목 도장",
+   "layers": [
+    {
+     "key": "k/bookClose",
+     "gain": 0.6,
+     "semi": -6,
+     "length": 0.21
+    },
+    {
+     "key": "snare",
+     "gain": 0.31,
+     "semi": 2,
+     "length": 0.11,
+     "delay": 0.032
+    }
+   ],
+   "gain": 0.58,
+   "pan": 0
+  },
+  {
+   "s": 2.5,
+   "name": "침대로 들어가기",
+   "layers": [
+    {
+     "key": "k/cloth4",
+     "gain": 0.67,
+     "semi": -2,
+     "length": 0.25
+    },
+    {
+     "key": "k/cloth1",
+     "gain": 0.35,
+     "semi": 2,
+     "length": 0.22,
+     "delay": 0.138
+    }
+   ],
+   "gain": 0.59,
+   "pan": -0.22
+  },
+  {
+   "s": 3.2,
+   "name": "알람 7개 장전",
+   "layers": [
+    {
+     "key": "k/metalLatch",
+     "gain": 0.53,
+     "semi": 1,
+     "length": 0.13
+    },
+    {
+     "key": "k/handleCoins",
+     "gain": 0.51,
+     "semi": 7,
+     "length": 0.2,
+     "delay": 0.09
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.38,
+     "semi": 12,
+     "length": 0.07,
+     "delay": 0.22
+    }
+   ],
+   "gain": 0.58,
+   "pan": 0
+  },
+  {
+   "s": 4.0,
+   "name": "알람 1 / 양철 두 음",
+   "layers": [
+    {
+     "key": "k/metalPot2",
+     "gain": 0.59,
+     "semi": 2,
+     "length": 0.13,
+     "decay": 0.055,
+     "pan": -0.1
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.55,
+     "semi": 7,
+     "length": 0.15,
+     "decay": 0.07,
+     "delay": 0.12,
+     "pan": 0.1
+    }
+   ],
+   "gain": 0.586,
+   "pan": 0
+  },
+  {
+   "s": 4.7,
+   "name": "무시 1 / 이불 속 버튼",
+   "layers": [
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.61,
+     "semi": 8,
+     "length": 0.084
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.39,
+     "semi": 2,
+     "length": 0.083,
+     "delay": 0.049
+    }
+   ],
+   "gain": 0.5,
+   "pan": 0
+  },
+  {
+   "s": 5.8,
+   "name": "알람 2 / 클라베 응답",
+   "layers": [
+    {
+     "key": "k/metalPot2",
+     "gain": 0.59,
+     "semi": 3,
+     "length": 0.13,
+     "decay": 0.055,
+     "pan": -0.1
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.55,
+     "semi": 8,
+     "length": 0.15,
+     "decay": 0.07,
+     "delay": 0.12,
+     "pan": 0.1
+    },
+    {
+     "key": "claves",
+     "gain": 0.35,
+     "semi": 0,
+     "length": 0.09,
+     "delay": 0.24
+    }
+   ],
+   "gain": 0.602,
+   "pan": 0
+  },
+  {
+   "s": 6.5,
+   "name": "무시 2 / 이불 속 버튼",
+   "layers": [
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.61,
+     "semi": 8,
+     "length": 0.084
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.39,
+     "semi": 3,
+     "length": 0.083,
+     "delay": 0.049
+    }
+   ],
+   "gain": 0.5,
+   "pan": 0
+  },
+  {
+   "s": 7.6,
+   "name": "알람 3 / 바늘 잠금쇠",
+   "layers": [
+    {
+     "key": "k/metalPot2",
+     "gain": 0.59,
+     "semi": 1,
+     "length": 0.13,
+     "decay": 0.055,
+     "pan": -0.1
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.55,
+     "semi": 6,
+     "length": 0.15,
+     "decay": 0.07,
+     "delay": 0.12,
+     "pan": 0.1
+    },
+    {
+     "key": "claves",
+     "gain": 0.35,
+     "semi": 0,
+     "length": 0.09,
+     "delay": 0.24
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.38,
+     "semi": 4,
+     "length": 0.1,
+     "delay": 0.026
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.27,
+     "semi": 7,
+     "length": 0.11,
+     "delay": 0.178
+    }
+   ],
+   "gain": 0.618,
+   "pan": 0
+  },
+  {
+   "s": 8.3,
+   "name": "무시 3 / 이불 속 버튼",
+   "layers": [
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.61,
+     "semi": 8,
+     "length": 0.084
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.39,
+     "semi": 4,
+     "length": 0.083,
+     "delay": 0.049
+    }
+   ],
+   "gain": 0.5,
+   "pan": 0
+  },
+  {
+   "s": 9.4,
+   "name": "알람 4 / 스네어 충돌",
+   "layers": [
+    {
+     "key": "k/metalPot2",
+     "gain": 0.59,
+     "semi": 2,
+     "length": 0.13,
+     "decay": 0.055,
+     "pan": -0.1
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.55,
+     "semi": 7,
+     "length": 0.15,
+     "decay": 0.07,
+     "delay": 0.12,
+     "pan": 0.1
+    },
+    {
+     "key": "claves",
+     "gain": 0.35,
+     "semi": 0,
+     "length": 0.09,
+     "delay": 0.24
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.38,
+     "semi": 4,
+     "length": 0.1,
+     "delay": 0.026
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.27,
+     "semi": 7,
+     "length": 0.11,
+     "delay": 0.178
+    },
+    {
+     "key": "snare",
+     "gain": 0.42,
+     "semi": -2,
+     "length": 0.11,
+     "delay": 0.3,
+     "decay": 0.052
+    }
+   ],
+   "gain": 0.6339999999999999,
+   "pan": 0
+  },
+  {
+   "s": 10.1,
+   "name": "무시 4 / 이불 속 버튼",
+   "layers": [
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.61,
+     "semi": 8,
+     "length": 0.084
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.39,
+     "semi": 5,
+     "length": 0.083,
+     "delay": 0.049
+    }
+   ],
+   "gain": 0.5,
+   "pan": 0
+  },
+  {
+   "s": 11.2,
+   "name": "알람 5 / 묵직한 팬",
+   "layers": [
+    {
+     "key": "k/metalPot2",
+     "gain": 0.59,
+     "semi": 3,
+     "length": 0.13,
+     "decay": 0.055,
+     "pan": -0.1
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.55,
+     "semi": 8,
+     "length": 0.15,
+     "decay": 0.07,
+     "delay": 0.12,
+     "pan": 0.1
+    },
+    {
+     "key": "claves",
+     "gain": 0.35,
+     "semi": 0,
+     "length": 0.09,
+     "delay": 0.24
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.38,
+     "semi": 4,
+     "length": 0.1,
+     "delay": 0.026
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.27,
+     "semi": 7,
+     "length": 0.11,
+     "delay": 0.178
+    },
+    {
+     "key": "snare",
+     "gain": 0.42,
+     "semi": -2,
+     "length": 0.11,
+     "delay": 0.3,
+     "decay": 0.052
+    },
+    {
+     "key": "k/metalPot3",
+     "gain": 0.36,
+     "semi": -8,
+     "length": 0.32,
+     "delay": 0.035
+    },
+    {
+     "key": "k/doorClose_3",
+     "gain": 0.28,
+     "semi": -3,
+     "length": 0.2,
+     "delay": 0.26
+    }
+   ],
+   "gain": 0.6499999999999999,
+   "pan": 0
+  },
+  {
+   "s": 11.9,
+   "name": "무시 5 / 이불 속 버튼",
+   "layers": [
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.61,
+     "semi": 8,
+     "length": 0.084
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.39,
+     "semi": 6,
+     "length": 0.083,
+     "delay": 0.049
+    }
+   ],
+   "gain": 0.5,
+   "pan": 0
+  },
+  {
+   "s": 13.0,
+   "name": "알람 6 / 동전 우수수",
+   "layers": [
+    {
+     "key": "k/metalPot2",
+     "gain": 0.59,
+     "semi": 1,
+     "length": 0.13,
+     "decay": 0.055,
+     "pan": -0.1
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.55,
+     "semi": 6,
+     "length": 0.15,
+     "decay": 0.07,
+     "delay": 0.12,
+     "pan": 0.1
+    },
+    {
+     "key": "claves",
+     "gain": 0.35,
+     "semi": 0,
+     "length": 0.09,
+     "delay": 0.24
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.38,
+     "semi": 4,
+     "length": 0.1,
+     "delay": 0.026
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.27,
+     "semi": 7,
+     "length": 0.11,
+     "delay": 0.178
+    },
+    {
+     "key": "snare",
+     "gain": 0.42,
+     "semi": -2,
+     "length": 0.11,
+     "delay": 0.3,
+     "decay": 0.052
+    },
+    {
+     "key": "k/metalPot3",
+     "gain": 0.36,
+     "semi": -8,
+     "length": 0.32,
+     "delay": 0.035
+    },
+    {
+     "key": "k/doorClose_3",
+     "gain": 0.28,
+     "semi": -3,
+     "length": 0.2,
+     "delay": 0.26
+    },
+    {
+     "key": "k/handleCoins2",
+     "gain": 0.47,
+     "semi": 6,
+     "length": 0.27,
+     "delay": 0.31
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.42,
+     "semi": 3,
+     "length": 0.09,
+     "delay": 0.44
+    }
+   ],
+   "gain": 0.6659999999999999,
+   "pan": 0
+  },
+  {
+   "s": 13.7,
+   "name": "무시 6 / 이불 속 버튼",
+   "layers": [
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.61,
+     "semi": 8,
+     "length": 0.084
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.39,
+     "semi": 7,
+     "length": 0.083,
+     "delay": 0.049
+    }
+   ],
+   "gain": 0.5,
+   "pan": 0
+  },
+  {
+   "s": 14.8,
+   "name": "알람 7 / 타악 총출동",
+   "layers": [
+    {
+     "key": "k/metalPot2",
+     "gain": 0.59,
+     "semi": 2,
+     "length": 0.13,
+     "decay": 0.055,
+     "pan": -0.1
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.55,
+     "semi": 7,
+     "length": 0.15,
+     "decay": 0.07,
+     "delay": 0.12,
+     "pan": 0.1
+    },
+    {
+     "key": "claves",
+     "gain": 0.35,
+     "semi": 0,
+     "length": 0.09,
+     "delay": 0.24
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.38,
+     "semi": 4,
+     "length": 0.1,
+     "delay": 0.026
+    },
+    {
+     "key": "k/metalLatch",
+     "gain": 0.27,
+     "semi": 7,
+     "length": 0.11,
+     "delay": 0.178
+    },
+    {
+     "key": "snare",
+     "gain": 0.42,
+     "semi": -2,
+     "length": 0.11,
+     "delay": 0.3,
+     "decay": 0.052
+    },
+    {
+     "key": "k/metalPot3",
+     "gain": 0.36,
+     "semi": -8,
+     "length": 0.32,
+     "delay": 0.035
+    },
+    {
+     "key": "k/doorClose_3",
+     "gain": 0.28,
+     "semi": -3,
+     "length": 0.2,
+     "delay": 0.26
+    },
+    {
+     "key": "k/handleCoins2",
+     "gain": 0.47,
+     "semi": 6,
+     "length": 0.27,
+     "delay": 0.31
+    },
+    {
+     "key": "k/bookPlace1",
+     "gain": 0.42,
+     "semi": 3,
+     "length": 0.09,
+     "delay": 0.44
+    },
+    {
+     "key": "k/metalPot1",
+     "gain": 0.51,
+     "semi": 11,
+     "length": 0.2,
+     "delay": 0.48
+    },
+    {
+     "key": "snare",
+     "gain": 0.49,
+     "semi": 3,
+     "length": 0.1,
+     "delay": 0.55
+    }
+   ],
+   "gain": 0.6819999999999999,
+   "pan": 0
+  },
+  {
+   "s": 15.5,
+   "name": "벌떡",
+   "layers": [
+    {
+     "key": "k/cloth4",
+     "gain": 0.81,
+     "semi": 1,
+     "length": 0.24
+    },
+    {
+     "key": "k/creak1",
+     "gain": 0.48,
+     "semi": 5,
+     "length": 0.23,
+     "delay": 0.041
+    },
+    {
+     "key": "k/footstep05",
+     "gain": 0.51,
+     "semi": -3,
+     "length": 0.18,
+     "delay": 0.18
+    }
+   ],
+   "gain": 0.64,
+   "pan": -0.09
+  },
+  {
+   "s": 16.5,
+   "name": "옆집 창",
+   "layers": [
+    {
+     "key": "k/doorOpen_1",
+     "gain": 0.61,
+     "semi": 5,
+     "length": 0.26
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.35,
+     "semi": 2,
+     "length": 0.08,
+     "delay": 0.147
+    }
+   ],
+   "gain": 0.54,
+   "pan": 0.29
+  },
+  {
+   "s": 18.26,
+   "name": "옆집 알람 OFF / 정적 뒤 스위치",
+   "layers": [
+    {
+     "key": "k/metalClick",
+     "gain": 0.63,
+     "semi": -4,
+     "length": 0.085
+    }
+   ],
+   "gain": 0.44,
+   "pan": 0.2
+  },
+  {
+   "s": 19.2,
+   "name": "옆집 뒤척임",
+   "layers": [
+    {
+     "key": "k/cloth4",
+     "gain": 0.67,
+     "semi": -2,
+     "length": 0.25
+    },
+    {
+     "key": "k/cloth1",
+     "gain": 0.35,
+     "semi": 2,
+     "length": 0.22,
+     "delay": 0.138
+    }
+   ],
+   "gain": 0.59,
+   "pan": -0.22
+  },
+  {
+   "s": 20.6,
+   "name": "첫 알람 되감기",
+   "layers": [
+    {
+     "key": "k/handleCoins",
+     "gain": 0.54,
+     "semi": 6,
+     "length": 0.42,
+     "reverse": true
+    },
+    {
+     "key": "k/bookFlip2",
+     "gain": 0.41,
+     "semi": -1,
+     "length": 0.21,
+     "reverse": true,
+     "delay": 0.153
+    }
+   ],
+   "gain": 0.6,
+   "pan": 0
+  },
+  {
+   "s": 21.8,
+   "name": "첫 알람 다시 연주",
+   "layers": [
+    {
+     "key": "k/metalPot2",
+     "gain": 0.59,
+     "semi": 2,
+     "length": 0.13,
+     "decay": 0.06
+    },
+    {
+     "key": "k/metalPot2",
+     "gain": 0.53,
+     "semi": 7,
+     "length": 0.15,
+     "decay": 0.08,
+     "delay": 0.12
+    }
+   ],
+   "gain": 0.56,
+   "pan": 0
+  },
+  {
+   "s": 23.3,
+   "name": "모든 창 켜짐",
+   "layers": [
+    {
+     "key": "k/metalLatch",
+     "gain": 0.57,
+     "semi": 4,
+     "length": 0.11,
+     "pan": -0.33
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.49,
+     "semi": 6,
+     "length": 0.1,
+     "delay": 0.071
+    },
+    {
+     "key": "k/metalClick",
+     "gain": 0.5,
+     "semi": 9,
+     "length": 0.08,
+     "delay": 0.13,
+     "pan": 0.31
+    },
+    {
+     "key": "snare",
+     "gain": 0.34,
+     "semi": -3,
+     "length": 0.16,
+     "delay": 0.23
+    }
+   ],
+   "gain": 0.61,
+   "pan": 0
+  },
+  {
+   "s": 24.7,
+   "name": "마지막 닫기",
+   "layers": [
+    {
+     "key": "k/bookPlace3",
+     "gain": 0.61,
+     "semi": 8,
+     "length": 0.084
+    },
+    {
+     "key": "k/beltHandle1",
+     "gain": 0.39,
+     "semi": 4,
+     "length": 0.083,
+     "delay": 0.049
+    }
+   ],
+   "gain": 0.5,
+   "pan": 0
+  },
+  {
+   "s": 25.7,
+   "name": "다시 눕기",
+   "layers": [
+    {
+     "key": "k/cloth4",
+     "gain": 0.67,
+     "semi": -2,
+     "length": 0.25
+    },
+    {
+     "key": "k/cloth1",
+     "gain": 0.35,
+     "semi": 2,
+     "length": 0.22,
+     "delay": 0.138
+    }
+   ],
+   "gain": 0.59,
+   "pan": -0.22
+  },
+  {
+   "s": 26.6,
+   "name": "원래 침대 / 첫 프레임 픽업",
+   "layers": [
+    {
+     "key": "k/dropLeather",
+     "gain": 0.48,
+     "semi": -4,
+     "length": 0.2
+    },
+    {
+     "key": "k/doorClose_1",
+     "gain": 0.37,
+     "semi": -1,
+     "length": 0.18,
+     "delay": 0.1
+    }
+   ],
+   "gain": 0.55,
+   "pan": 0
+  }
+ ]
+}

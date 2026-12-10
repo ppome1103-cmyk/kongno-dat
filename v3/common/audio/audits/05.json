@@ -1,0 +1,341 @@
+{
+  "title": "우리 집 알람이었네 / 7 snooze stomp",
+  "duration_s": 27,
+  "cue_count": 28,
+  "independent_cues": [
+    {
+      "name": "아파트 도어와 침대",
+      "second": 0.0,
+      "frame_30": 0,
+      "sources": [
+        "k/doorClose_1",
+        "k/dropLeather"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "첫 창 반짝",
+      "second": 0.7,
+      "frame_30": 21,
+      "sources": [
+        "k/beltHandle2",
+        "claves"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "제목 도장",
+      "second": 1.6,
+      "frame_30": 48,
+      "sources": [
+        "k/bookClose",
+        "snare"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "침대로 들어가기",
+      "second": 2.5,
+      "frame_30": 75,
+      "sources": [
+        "k/cloth4",
+        "k/cloth1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "알람 7개 장전",
+      "second": 3.2,
+      "frame_30": 96,
+      "sources": [
+        "k/metalLatch",
+        "k/handleCoins",
+        "k/metalClick"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "알람 1 / 양철 두 음",
+      "second": 4.0,
+      "frame_30": 120,
+      "sources": [
+        "k/metalPot2",
+        "k/metalPot2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "무시 1 / 이불 속 버튼",
+      "second": 4.7,
+      "frame_30": 141,
+      "sources": [
+        "k/bookPlace3",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "알람 2 / 클라베 응답",
+      "second": 5.8,
+      "frame_30": 174,
+      "sources": [
+        "k/metalPot2",
+        "k/metalPot2",
+        "claves"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "무시 2 / 이불 속 버튼",
+      "second": 6.5,
+      "frame_30": 195,
+      "sources": [
+        "k/bookPlace3",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "알람 3 / 바늘 잠금쇠",
+      "second": 7.6,
+      "frame_30": 228,
+      "sources": [
+        "k/metalPot2",
+        "k/metalPot2",
+        "claves",
+        "k/metalLatch",
+        "k/metalLatch"
+      ],
+      "layer_count": 5
+    },
+    {
+      "name": "무시 3 / 이불 속 버튼",
+      "second": 8.3,
+      "frame_30": 249,
+      "sources": [
+        "k/bookPlace3",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "알람 4 / 스네어 충돌",
+      "second": 9.4,
+      "frame_30": 282,
+      "sources": [
+        "k/metalPot2",
+        "k/metalPot2",
+        "claves",
+        "k/metalLatch",
+        "k/metalLatch",
+        "snare"
+      ],
+      "layer_count": 6
+    },
+    {
+      "name": "무시 4 / 이불 속 버튼",
+      "second": 10.1,
+      "frame_30": 303,
+      "sources": [
+        "k/bookPlace3",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "알람 5 / 묵직한 팬",
+      "second": 11.2,
+      "frame_30": 336,
+      "sources": [
+        "k/metalPot2",
+        "k/metalPot2",
+        "claves",
+        "k/metalLatch",
+        "k/metalLatch",
+        "snare",
+        "k/metalPot3",
+        "k/doorClose_3"
+      ],
+      "layer_count": 8
+    },
+    {
+      "name": "무시 5 / 이불 속 버튼",
+      "second": 11.9,
+      "frame_30": 357,
+      "sources": [
+        "k/bookPlace3",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "알람 6 / 동전 우수수",
+      "second": 13.0,
+      "frame_30": 390,
+      "sources": [
+        "k/metalPot2",
+        "k/metalPot2",
+        "claves",
+        "k/metalLatch",
+        "k/metalLatch",
+        "snare",
+        "k/metalPot3",
+        "k/doorClose_3",
+        "k/handleCoins2",
+        "k/bookPlace1"
+      ],
+      "layer_count": 10
+    },
+    {
+      "name": "무시 6 / 이불 속 버튼",
+      "second": 13.7,
+      "frame_30": 411,
+      "sources": [
+        "k/bookPlace3",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "알람 7 / 타악 총출동",
+      "second": 14.8,
+      "frame_30": 444,
+      "sources": [
+        "k/metalPot2",
+        "k/metalPot2",
+        "claves",
+        "k/metalLatch",
+        "k/metalLatch",
+        "snare",
+        "k/metalPot3",
+        "k/doorClose_3",
+        "k/handleCoins2",
+        "k/bookPlace1",
+        "k/metalPot1",
+        "snare"
+      ],
+      "layer_count": 12
+    },
+    {
+      "name": "벌떡",
+      "second": 15.5,
+      "frame_30": 465,
+      "sources": [
+        "k/cloth4",
+        "k/creak1",
+        "k/footstep05"
+      ],
+      "layer_count": 3
+    },
+    {
+      "name": "옆집 창",
+      "second": 16.5,
+      "frame_30": 495,
+      "sources": [
+        "k/doorOpen_1",
+        "k/metalClick"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "옆집 알람 OFF / 정적 뒤 스위치",
+      "second": 18.26,
+      "frame_30": 548,
+      "sources": [
+        "k/metalClick"
+      ],
+      "layer_count": 1
+    },
+    {
+      "name": "옆집 뒤척임",
+      "second": 19.2,
+      "frame_30": 576,
+      "sources": [
+        "k/cloth4",
+        "k/cloth1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "첫 알람 되감기",
+      "second": 20.6,
+      "frame_30": 618,
+      "sources": [
+        "k/handleCoins",
+        "k/bookFlip2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "첫 알람 다시 연주",
+      "second": 21.8,
+      "frame_30": 654,
+      "sources": [
+        "k/metalPot2",
+        "k/metalPot2"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "모든 창 켜짐",
+      "second": 23.3,
+      "frame_30": 699,
+      "sources": [
+        "k/metalLatch",
+        "k/beltHandle1",
+        "k/metalClick",
+        "snare"
+      ],
+      "layer_count": 4
+    },
+    {
+      "name": "마지막 닫기",
+      "second": 24.7,
+      "frame_30": 741,
+      "sources": [
+        "k/bookPlace3",
+        "k/beltHandle1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "다시 눕기",
+      "second": 25.7,
+      "frame_30": 771,
+      "sources": [
+        "k/cloth4",
+        "k/cloth1"
+      ],
+      "layer_count": 2
+    },
+    {
+      "name": "원래 침대 / 첫 프레임 픽업",
+      "second": 26.6,
+      "frame_30": 798,
+      "sources": [
+        "k/dropLeather",
+        "k/doorClose_1"
+      ],
+      "layer_count": 2
+    }
+  ],
+  "music_hits": 227,
+  "instruments": {
+    "k/footstep02": 66,
+    "snare": 33,
+    "pizz": 83,
+    "k/cloth3": 45
+  },
+  "aac_lufs_i": -15.8,
+  "aac_true_peak_dbtp": -0.65,
+  "aac_lra_lu": 5.2,
+  "master_pass": true,
+  "intentional_silences_s": [
+    [
+      17.8,
+      18.26
+    ]
+  ],
+  "m4a_sha256": "160e3b43a1d3583c758dda10b612203d7dd5a627c40c183dfa5fa96714e9f2ba",
+  "s24_wav_sha256": "be2798d083555bb348be7fc9925d50e01b0ea801b7b1e5a53a3127cba75d41e9"
+}
