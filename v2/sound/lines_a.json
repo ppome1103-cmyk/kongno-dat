@@ -1,0 +1,253 @@
+{
+  "duration": 43.6,
+  "reveal": 40.6,
+  "silence": [
+    40.2,
+    40.6
+  ],
+  "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+  "lines": [
+    {
+      "text": "선배가 실종 방송을 껐어.",
+      "tempo": 1.21,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "실종 방송",
+      "start": 0,
+      "end": 1.47,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "내 첫 야간 근무였어. 막차도 끊겼지.",
+      "tempo": 1.31,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "막차",
+      "start": 1.47,
+      "end": 3.11254,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "할머니가 유실물실 유리를 세 번 두드렸어.",
+      "tempo": 1.28,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "세 번",
+      "start": 3.11254,
+      "end": 5.15123,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "창구 틈으로 접힌 사진 한 장.",
+      "tempo": 1.21,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "접힌 사진",
+      "start": 5.15123,
+      "end": 6.55953,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "일곱 살짜리 아들이 안 보인대.",
+      "tempo": 1.18,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "일곱 살",
+      "start": 6.55953,
+      "end": 8.12135,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "노란 고래 가방에, 한쪽 끈만 자꾸 풀리는 운동화.",
+      "tempo": 1.28,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "노란 고래",
+      "start": 8.12135,
+      "end": 10.39501,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "왼손에 하얀 줄이 있어요. 소풍날 넘어져서.",
+      "tempo": 1.13,
+      "voice_id": "tc_6b07919e4836891f11b76a1c",
+      "role": "mother",
+      "keyword": "하얀 줄",
+      "start": 10.39501,
+      "end": 12.70137,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "내가 마이크를 다시 켜려니까 선배가 고개를 저었어.",
+      "tempo": 1.32,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "마이크",
+      "start": 12.70137,
+      "end": 15.12344,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "뛰어나가기는커녕 의자부터 꺼내.",
+      "tempo": 1.25,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "의자",
+      "start": 15.12344,
+      "end": 16.84012,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "할머니는 거기 앉아서 텅 빈 개찰구만 봤어.",
+      "tempo": 1.29,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "빈 개찰구",
+      "start": 16.84012,
+      "end": 18.86081,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "선배는 따뜻한 물을 한 컵 밀어 줬어.",
+      "tempo": 1.24,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "따뜻한 물",
+      "start": 18.86081,
+      "end": 20.59314,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "종이컵이 자꾸 사진에 부딪혔어.",
+      "tempo": 1.21,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "종이컵",
+      "start": 20.59314,
+      "end": 22.24998,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "첫차까지 네 시간이나 남았는데 왜 가만있지?",
+      "tempo": 1.32,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "첫차",
+      "start": 22.24998,
+      "end": 24.33195,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "나는 야간 근무 일지를 슬쩍 돌려 봤어.",
+      "tempo": 1.29,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "근무 일지",
+      "start": 24.33195,
+      "end": 26.11977,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "어제도, 그제도 똑같은 칸에 도장이 찍혀 있었어.",
+      "tempo": 1.35,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "똑같은 칸",
+      "start": 26.11977,
+      "end": 28.27797,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "막차 뒤 열두 시 십 분. 보호자 인계.",
+      "tempo": 1.16,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "보호자 인계",
+      "start": 28.27797,
+      "end": 29.99943,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "그런데 애도 없이 누구를 데려갔다는 거야?",
+      "tempo": 1.31,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "누구를",
+      "start": 29.99943,
+      "end": 31.98509,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "사진엔 손톱자국이 촘촘히 나 있었어.",
+      "tempo": 1.16,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "손톱자국",
+      "start": 31.98509,
+      "end": 33.96503,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "열두 시 십 분. 선배가 명찰을 풀었어.",
+      "tempo": 1.19,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "열두 시 십 분",
+      "start": 33.96503,
+      "end": 35.76303,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "창구를 돌아 나가 할머니 앞에 한쪽 무릎을 꿇었어.",
+      "tempo": 1.24,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "한쪽 무릎",
+      "start": 35.76303,
+      "end": 38.22006,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "그리고 장갑을 벗고 왼손을 내밀었어.",
+      "tempo": 1.16,
+      "voice_id": "tc_6afe5f98176d7a1ba4cde0d0",
+      "role": "narrator",
+      "keyword": "왼손",
+      "start": 38.22006,
+      "end": 40.2,
+      "pre": 0.005,
+      "post": 0.026
+    },
+    {
+      "text": "엄마, 나 왔어. 이제 집에 가자.",
+      "tempo": 1.06,
+      "voice_id": "tc_6b10f20be4467966f0f4780e",
+      "role": "senior",
+      "keyword": "엄마",
+      "start": 40.6,
+      "end": 43.6,
+      "pre": 0,
+      "post": 0.07
+    }
+  ]
+}

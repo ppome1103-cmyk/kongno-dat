@@ -1,0 +1,206 @@
+{
+  "title": "막차 뒤, 보호자 인계",
+  "nonspaceChars": 366,
+  "voiceDirection": "narrator close Korean first-person; mother quote at L07, final senior line L22 voiced warm without caricature.",
+  "reveal": "Only final 3 seconds, line 22 starts with 엄마. Last diagonal scar match is synchronized to 엄마. Before: gloved adult, no early scar and no 'son' over his face.",
+  "lines": [
+    {
+      "id": 1,
+      "tts": "선배가 실종 방송을 껐어.",
+      "text": "선배가 실종 방송을 껐어.",
+      "speed": 1.04,
+      "tempo": 1.04,
+      "keyword": "실종 방송",
+      "voice": "narrator"
+    },
+    {
+      "id": 2,
+      "tts": "내 첫 야간 근무였어. 막차도 끊겼지.",
+      "text": "내 첫 야간 근무였어. 막차도 끊겼지.",
+      "speed": 1.13,
+      "tempo": 1.13,
+      "keyword": "막차",
+      "voice": "narrator"
+    },
+    {
+      "id": 3,
+      "tts": "할머니가 유실물실 유리를 세 번 두드렸어.",
+      "text": "할머니가 유실물실 유리를 세 번 두드렸어.",
+      "speed": 1.1,
+      "tempo": 1.1,
+      "keyword": "세 번",
+      "voice": "narrator"
+    },
+    {
+      "id": 4,
+      "tts": "창구 틈으로 접힌 사진 한 장.",
+      "text": "창구 틈으로 접힌 사진 한 장.",
+      "speed": 1.04,
+      "tempo": 1.04,
+      "keyword": "접힌 사진",
+      "voice": "narrator"
+    },
+    {
+      "id": 5,
+      "tts": "일곱 살짜리 아들이 안 보인대.",
+      "text": "일곱 살짜리 아들이 안 보인대.",
+      "speed": 1.02,
+      "tempo": 1.02,
+      "keyword": "일곱 살",
+      "voice": "narrator"
+    },
+    {
+      "id": 6,
+      "tts": "노란 고래 가방에, 한쪽 끈만 자꾸 풀리는 운동화.",
+      "text": "노란 고래 가방에, 한쪽 끈만 자꾸 풀리는 운동화.",
+      "speed": 1.1,
+      "tempo": 1.1,
+      "keyword": "노란 고래",
+      "voice": "narrator"
+    },
+    {
+      "id": 7,
+      "tts": "왼손에 하얀 줄이 있어요. 소풍날 넘어져서.",
+      "text": "왼손에 하얀 줄이 있어요. 소풍날 넘어져서.",
+      "speed": 0.97,
+      "tempo": 0.97,
+      "keyword": "하얀 줄",
+      "voice": "mother"
+    },
+    {
+      "id": 8,
+      "tts": "내가 마이크를 다시 켜려니까 선배가 고개를 저었어.",
+      "text": "내가 마이크를 다시 켜려니까 선배가 고개를 저었어.",
+      "speed": 1.14,
+      "tempo": 1.14,
+      "keyword": "마이크",
+      "voice": "narrator"
+    },
+    {
+      "id": 9,
+      "tts": "뛰어나가기는커녕 의자부터 꺼내.",
+      "text": "뛰어나가기는커녕 의자부터 꺼내.",
+      "speed": 1.08,
+      "tempo": 1.08,
+      "keyword": "의자",
+      "voice": "narrator"
+    },
+    {
+      "id": 10,
+      "tts": "할머니는 거기 앉아서 텅 빈 개찰구만 봤어.",
+      "text": "할머니는 거기 앉아서 텅 빈 개찰구만 봤어.",
+      "speed": 1.11,
+      "tempo": 1.11,
+      "keyword": "빈 개찰구",
+      "voice": "narrator"
+    },
+    {
+      "id": 11,
+      "tts": "선배는 따뜻한 물을 한 컵 밀어 줬어.",
+      "text": "선배는 따뜻한 물을 한 컵 밀어 줬어.",
+      "speed": 1.07,
+      "tempo": 1.07,
+      "keyword": "따뜻한 물",
+      "voice": "narrator"
+    },
+    {
+      "id": 12,
+      "tts": "종이컵이 자꾸 사진에 부딪혔어.",
+      "text": "종이컵이 자꾸 사진에 부딪혔어.",
+      "speed": 1.04,
+      "tempo": 1.04,
+      "keyword": "종이컵",
+      "voice": "narrator"
+    },
+    {
+      "id": 13,
+      "tts": "첫차까지 네 시간이나 남았는데 왜 가만있지?",
+      "text": "첫차까지 네 시간이나 남았는데 왜 가만있지?",
+      "speed": 1.14,
+      "tempo": 1.14,
+      "keyword": "첫차",
+      "voice": "narrator"
+    },
+    {
+      "id": 14,
+      "tts": "나는 야간 근무 일지를 슬쩍 돌려 봤어.",
+      "text": "나는 야간 근무 일지를 슬쩍 돌려 봤어.",
+      "speed": 1.11,
+      "tempo": 1.11,
+      "keyword": "근무 일지",
+      "voice": "narrator"
+    },
+    {
+      "id": 15,
+      "tts": "어제도, 그제도 똑같은 칸에 도장이 찍혀 있었어.",
+      "text": "어제도, 그제도 똑같은 칸에 도장이 찍혀 있었어.",
+      "speed": 1.16,
+      "tempo": 1.16,
+      "keyword": "똑같은 칸",
+      "voice": "narrator"
+    },
+    {
+      "id": 16,
+      "tts": "막차 뒤 열두 시 십 분. 보호자 인계.",
+      "text": "막차 뒤 열두 시 십 분. 보호자 인계.",
+      "speed": 1,
+      "tempo": 1,
+      "keyword": "보호자 인계",
+      "voice": "narrator"
+    },
+    {
+      "id": 17,
+      "tts": "그런데 애도 없이 누구를 데려갔다는 거야?",
+      "text": "그런데 애도 없이 누구를 데려갔다는 거야?",
+      "speed": 1.13,
+      "tempo": 1.13,
+      "keyword": "누구를",
+      "voice": "narrator"
+    },
+    {
+      "id": 18,
+      "tts": "사진엔 손톱자국이 촘촘히 나 있었어.",
+      "text": "사진엔 손톱자국이 촘촘히 나 있었어.",
+      "speed": 1,
+      "tempo": 1,
+      "keyword": "손톱자국",
+      "voice": "narrator"
+    },
+    {
+      "id": 19,
+      "tts": "열두 시 십 분. 선배가 명찰을 풀었어.",
+      "text": "열두 시 십 분. 선배가 명찰을 풀었어.",
+      "speed": 1.03,
+      "tempo": 1.03,
+      "keyword": "열두 시 십 분",
+      "voice": "narrator"
+    },
+    {
+      "id": 20,
+      "tts": "창구를 돌아 나가 할머니 앞에 한쪽 무릎을 꿇었어.",
+      "text": "창구를 돌아 나가 할머니 앞에 한쪽 무릎을 꿇었어.",
+      "speed": 1.07,
+      "tempo": 1.07,
+      "keyword": "한쪽 무릎",
+      "voice": "narrator"
+    },
+    {
+      "id": 21,
+      "tts": "그리고 장갑을 벗고 왼손을 내밀었어.",
+      "text": "그리고 장갑을 벗고 왼손을 내밀었어.",
+      "speed": 1,
+      "tempo": 1,
+      "keyword": "왼손",
+      "voice": "narrator"
+    },
+    {
+      "id": 22,
+      "tts": "엄마, 나 왔어. 이제 집에 가자.",
+      "text": "엄마, 나 왔어. 이제 집에 가자.",
+      "speed": 0.91,
+      "tempo": 0.91,
+      "keyword": "엄마",
+      "voice": "senior"
+    }
+  ]
+}

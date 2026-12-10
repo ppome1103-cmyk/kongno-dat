@@ -14,6 +14,8 @@ def again(sec,attempt):
         except Exception: value=0
     return min(120,max(value,2**attempt*3)+random.uniform(0,1))
 def render(i,line,voice,root,key):
+    voice=line.get('voice_id',voice)
+    if not str(voice).startswith('tc_'):raise ValueError('Invalid voice')
     text=line['text'].strip();tempo=float(line.get('tempo',1))
     if not text or not .75<=tempo<=1.45:raise ValueError("Invalid line tempo or text.")
     payload=dict(text=text,voice_id=voice,model='ssfm-v31',language='KOR',output={'audio_format':'mp3','tempo':tempo})
