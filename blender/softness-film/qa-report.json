@@ -1,0 +1,131 @@
+{
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "duration": "15.250000",
+        "nb_frames": "366"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "15.250000",
+        "nb_frames": "716"
+      }
+    ],
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "15.250000"
+    }
+  },
+  "full_audio_video_decode": "PASS",
+  "decoded_roi_mean_absolute_difference_at_each_reset_8bit": [
+    0.0,
+    0.462,
+    0.611,
+    0.598,
+    0.574
+  ],
+  "decoded_final_jade_ball_mask_median_y_px": [
+    476.0,
+    858.0,
+    858.0,
+    858.0,
+    858.0
+  ],
+  "decoded_same_instant_pink_mask_mean_y_px": [
+    618.0,
+    600.7,
+    600.6,
+    606.4,
+    613.2
+  ],
+  "audio_integrated_LUFS": -18.3,
+  "audio_true_peak_dBFS": -0.3,
+  "scene": {
+    "Blender": "4.3.2",
+    "frames": 366,
+    "rate": 24,
+    "dimensions": [
+      720,
+      1280
+    ],
+    "packed_images": 15,
+    "packed_sound": true,
+    "ring_meshes": 3,
+    "rigid_ball": "PROBE / rigid celadon sphere • identical Ø 1.750",
+    "samples": [
+      {
+        "stage": 0,
+        "min_triangle_surface_clearance": 0.00946,
+        "frame_of_min": 18,
+        "peak_draw_key": 0.0,
+        "final_ball_center_z": 4.0394
+      },
+      {
+        "stage": 25,
+        "min_triangle_surface_clearance": 0.00954,
+        "frame_of_min": 77,
+        "peak_draw_key": 0.3,
+        "final_ball_center_z": 1.099
+      },
+      {
+        "stage": 50,
+        "min_triangle_surface_clearance": 0.00891,
+        "frame_of_min": 155,
+        "peak_draw_key": 0.565,
+        "final_ball_center_z": 1.099
+      },
+      {
+        "stage": 75,
+        "min_triangle_surface_clearance": 0.00873,
+        "frame_of_min": 227,
+        "peak_draw_key": 0.906,
+        "final_ball_center_z": 1.099
+      },
+      {
+        "stage": 100,
+        "min_triangle_surface_clearance": 0.00825,
+        "frame_of_min": 310,
+        "peak_draw_key": 1.34,
+        "final_ball_center_z": 1.099
+      }
+    ]
+  },
+  "sha256": {
+    "donut-softness.mp4": {
+      "bytes": 2778665,
+      "sha256": "afdba85f957df3cbec19ff271bf04623ba9100f78e04f3a5640c1d5327353d10"
+    },
+    "ring-study.blend": {
+      "bytes": 3750496,
+      "sha256": "caec9ab130f58a222ec1e73bc82694fef14e37e7ca56fe64299a8a15fc673c3c"
+    },
+    "cover.png": {
+      "bytes": 535465,
+      "sha256": "de19b74a35dbdfe06e4eee9ff2be186ded23a4ed6c3cfdbb64e5bf3909b4a872"
+    },
+    "comparison.jpg": {
+      "bytes": 200551,
+      "sha256": "dff94dadaaad38a210d6bd7e1aba8ee82766efb18804ef7909801c8efb4f0ebf"
+    },
+    "source.zip": {
+      "bytes": 312472,
+      "sha256": "944a642c81848a8db75b83b1731433596d15d4efa23eac3bda1ac013d3f4813a"
+    },
+    "README.md": {
+      "bytes": 2478,
+      "sha256": "0aa473383c71d23d58f71716f626fe158ae1983dc1df2e406c94ce59856a0ba1"
+    }
+  }
+}
