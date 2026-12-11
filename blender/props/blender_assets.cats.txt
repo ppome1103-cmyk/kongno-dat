@@ -1,0 +1,6 @@
+# Blender Asset Browser catalogs — Tidelight
+VERSION 1
+590010b1-9707-58f4-9c9e-3995360cdb8a:Tidelight/GROW Littoral specimens:Littoral specimens
+595c4619-fa68-5319-9f7a-f516b56af80f:Tidelight/POST Harbor fixtures:Harbor fixtures
+80fb4867-217d-5b6c-8b38-eee1a14a9608:Tidelight/CARRY Courier belongings:Courier belongings
+29c4e536-9c85-54d9-b555-aeeaa86456ed:Tidelight/PLAY Folklore & routes:Folklore & routes

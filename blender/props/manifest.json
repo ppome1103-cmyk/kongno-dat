@@ -1,0 +1,306 @@
+{
+  "title": "TIDELIGHT — Coastal Prop Atelier",
+  "created_with": "4.3.2",
+  "assets": [
+    {
+      "id": 1,
+      "name": "Saltwind_Oats",
+      "label": "갯바람 귀리풀",
+      "cat": "GROW",
+      "description": "Wind-combed ribbon blades and four suspended, overlapping oat panicles.",
+      "objects": 109,
+      "faces_evaluated": 5062,
+      "extent_m": [
+        0.4118,
+        0.4062,
+        0.6362
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 2,
+      "name": "Bracken_Rosette",
+      "label": "고사리 로제트",
+      "cat": "GROW",
+      "description": "Arched fronds with alternating folded pinnae, curled new growth and a visible midrib.",
+      "objects": 242,
+      "faces_evaluated": 4404,
+      "extent_m": [
+        0.6115,
+        0.5682,
+        0.2131
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 3,
+      "name": "Sea_Thrift",
+      "label": "해변 분홍 아르메리아",
+      "cat": "GROW",
+      "description": "Low salt leaves and ten clustered red-pink inflorescences with individual cream stamens.",
+      "objects": 268,
+      "faces_evaluated": 17772,
+      "extent_m": [
+        0.3821,
+        0.3515,
+        0.3924
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 4,
+      "name": "Tidepool_Skerry",
+      "label": "따개비 물웅덩이 바위",
+      "cat": "GROW",
+      "description": "Tidal stones, ochre lichen, attached shell colonies, and rippled blue tidewater.",
+      "objects": 59,
+      "faces_evaluated": 5925,
+      "extent_m": [
+        0.5962,
+        0.4176,
+        0.1547
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 5,
+      "name": "Pilgrim_Scallop",
+      "label": "부채 가리비",
+      "cat": "GROW",
+      "description": "Fluted scallop half with paired hinge ears, a scalloped edge, and pigment bands.",
+      "objects": 3,
+      "faces_evaluated": 3820,
+      "extent_m": [
+        0.401,
+        0.2576,
+        0.0925
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 6,
+      "name": "Storm_Lantern",
+      "label": "황동 폭풍 랜턴",
+      "cat": "POST",
+      "description": "Fluted amber-glass lamp with burner, copper safety cage, vent holes, and bail.",
+      "objects": 30,
+      "faces_evaluated": 7150,
+      "extent_m": [
+        0.2769,
+        0.2126,
+        0.434
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 7,
+      "name": "Pier_Sign",
+      "label": "나루 방향 표지",
+      "cat": "POST",
+      "description": "Weathered timber signpost with two different enamel arrows and button fasteners.",
+      "objects": 15,
+      "faces_evaluated": 1810,
+      "extent_m": [
+        0.58,
+        0.1492,
+        1.59
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 8,
+      "name": "Harbor_Mailbox",
+      "label": "청록 우편함",
+      "cat": "POST",
+      "description": "Round-top blue-green letter box with recessed slot, letter pictogram, visor, and postal lock.",
+      "objects": 12,
+      "faces_evaluated": 1780,
+      "extent_m": [
+        0.356,
+        0.3006,
+        1.08
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 9,
+      "name": "Channel_Buoy",
+      "label": "수로 표지 부표",
+      "cat": "POST",
+      "description": "Scuffed wooden navigation float with a pepper-red stripe, bridle and loose tether.",
+      "objects": 6,
+      "faces_evaluated": 3062,
+      "extent_m": [
+        0.4398,
+        0.3416,
+        0.4136
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 10,
+      "name": "Mackerel_Weather_Vane",
+      "label": "고등어 풍향계",
+      "cat": "POST",
+      "description": "Pier-top weather vane with a curved cut-metal mackerel, scored fins, compass arms and brass cup.",
+      "objects": 20,
+      "faces_evaluated": 2164,
+      "extent_m": [
+        0.4392,
+        0.3333,
+        0.657
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 11,
+      "name": "Letter_Basket",
+      "label": "편지 바구니",
+      "cat": "CARRY",
+      "description": "Tapered oval cane basket woven around stakes, with two rolled dispatches and a cotton handle wrap.",
+      "objects": 59,
+      "faces_evaluated": 21154,
+      "extent_m": [
+        0.3717,
+        0.2632,
+        0.4029
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 12,
+      "name": "Citrus_Crate",
+      "label": "귤 나무 상자",
+      "cat": "CARRY",
+      "description": "Slatted fruit box, punched corner nails, printed lot number, six mandarins and spare leaves.",
+      "objects": 51,
+      "faces_evaluated": 5813,
+      "extent_m": [
+        0.451,
+        0.3406,
+        0.3258
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 13,
+      "name": "Post_Satchel",
+      "label": "집배원 캔버스 가방",
+      "cat": "CARRY",
+      "description": "Waxed canvas shoulder satchel with raised piping, stitched double straps, and a numbered enamel tag.",
+      "objects": 39,
+      "faces_evaluated": 2943,
+      "extent_m": [
+        0.523,
+        0.2126,
+        0.3349
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 14,
+      "name": "Vacuum_Flask",
+      "label": "보온병과 법랑잔",
+      "cat": "CARRY",
+      "description": "Ribbed seafoam flask with cork-capped lid, two-tone enamel cup and a ceramic maker mark.",
+      "objects": 34,
+      "faces_evaluated": 4850,
+      "extent_m": [
+        0.2559,
+        0.1487,
+        0.325
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 15,
+      "name": "Survey_Camera",
+      "label": "접이식 조사 카메라",
+      "cat": "CARRY",
+      "description": "Folding medium-format camera with accordion bellows, stacked objective, latch, dials and a separate viewfinder.",
+      "objects": 20,
+      "faces_evaluated": 1942,
+      "extent_m": [
+        0.236,
+        0.2556,
+        0.2125
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 16,
+      "name": "Felt_Comet_Wand",
+      "label": "천 별봉",
+      "cat": "PLAY",
+      "description": "Plush five-lobed star on a padded theater baton, with stitched seams, felt button and two floppy ribbons; purely decorative.",
+      "objects": 60,
+      "faces_evaluated": 4472,
+      "extent_m": [
+        0.1993,
+        0.0787,
+        0.4492
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 17,
+      "name": "Quilted_Shell_Badge",
+      "label": "조개 누비 와펜",
+      "cat": "PLAY",
+      "description": "Soft sewn shell emblem for a costume or parade banner. Pins, straps, and hard hardware are deliberately absent.",
+      "objects": 13,
+      "faces_evaluated": 2984,
+      "extent_m": [
+        0.298,
+        0.0319,
+        0.2127
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 18,
+      "name": "Carp_Windsock",
+      "label": "잉어 바람자루",
+      "cat": "PLAY",
+      "description": "Hollow festival windsock with a sewn mouth hoop, overlapping carp-scale arcs, paired fins and forked streamer tail.",
+      "objects": 38,
+      "faces_evaluated": 6164,
+      "extent_m": [
+        0.7429,
+        0.278,
+        0.2819
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 19,
+      "name": "Folded_Route_Map",
+      "label": "접힌 항로 지도와 나침반",
+      "cat": "PLAY",
+      "description": "Accordion-fold sea chart with original contour lines, waypoints and freestanding brass pocket compass.",
+      "objects": 79,
+      "faces_evaluated": 8402,
+      "extent_m": [
+        0.4388,
+        0.2615,
+        0.0311
+      ],
+      "min_z": 0
+    },
+    {
+      "id": 20,
+      "name": "Ferry_Handbell",
+      "label": "나루 호출종",
+      "cat": "PLAY",
+      "description": "Polished brass ferry call bell with tulip mouth, carved timber handle, clapper and red tassel.",
+      "objects": 30,
+      "faces_evaluated": 5988,
+      "extent_m": [
+        0.1518,
+        0.1518,
+        0.2658
+      ],
+      "min_z": 0
+    }
+  ]
+}
