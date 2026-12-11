@@ -1,0 +1,30 @@
+name: Verify and assemble Blender files
+on:
+  push:
+    branches: [blender-production-notes]
+    paths: ['_blender_transfer/blender-production-notes/manifest.json']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - shell: bash
+        run: |
+          python3 - <<'PY'
+          import json,hashlib,pathlib
+          m=pathlib.Path("_blender_transfer/blender-production-notes/manifest.json")
+          for a in json.loads(m.read_text()):
+            d=pathlib.Path(a['dst']);d.parent.mkdir(parents=True,exist_ok=True)
+            with d.open('wb') as out:
+              for c in a['chunks']: out.write(pathlib.Path(c).read_bytes())
+            assert d.stat().st_size==a['n'] and hashlib.sha256(d.read_bytes()).hexdigest()==a['hash']
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add blender/production-notes
+          git rm -r _blender_transfer/blender-production-notes
+          git rm .github/workflows/blender-production-notes-verified-assets.yml
+          git commit -m 'Assemble and verify original Blender media'
+          git push origin HEAD:blender-production-notes
