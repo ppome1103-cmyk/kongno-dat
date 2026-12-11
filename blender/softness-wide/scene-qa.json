@@ -1,0 +1,183 @@
+{
+  "scene_mesh_and_text": [
+    "LABEL / 0%",
+    "LABEL / 100%",
+    "LABEL / 25%",
+    "LABEL / 50%",
+    "LABEL / 75%",
+    "PAPER / seamless ground at 0 m",
+    "PROBE / rigid celadon sphere \u2022 identical \u00d8 1.750",
+    "RING / 64 embedded sugar jimmies",
+    "RING / baked dough \u2022 4 blend channels",
+    "RING / strawberry icing \u2022 softly draped lip"
+  ],
+  "scene_frames": 408,
+  "visible_labels_per_frame": 1,
+  "materials": 12,
+  "audio_packed": true,
+  "fonts_packed": true,
+  "audio_strips": 1,
+  "stages": [
+    {
+      "percent": 0,
+      "ring_peak_draw": 0,
+      "minimum_vertex_clearance": 0.01,
+      "deepest_frame": 27,
+      "ball_screen_bounds": [
+        0.37556,
+        0.0682,
+        0.62444,
+        0.40972
+      ],
+      "donut_screen_bounds": [
+        0.25042,
+        0.31653,
+        0.76217,
+        0.49408
+      ],
+      "drop_spans": [
+        [
+          1,
+          9.65
+        ],
+        [
+          27,
+          6.8094
+        ]
+      ],
+      "landing_clearance": null
+    },
+    {
+      "percent": 25,
+      "ring_peak_draw": 0.30000001192092896,
+      "minimum_vertex_clearance": 0.00971,
+      "deepest_frame": 101,
+      "ball_screen_bounds": [
+        0.37556,
+        0.0682,
+        0.62444,
+        0.83071
+      ],
+      "donut_screen_bounds": [
+        0.23545,
+        0.31442,
+        0.77169,
+        0.50347
+      ],
+      "drop_spans": [
+        [
+          54,
+          9.65
+        ],
+        [
+          80,
+          6.8094
+        ],
+        [
+          120,
+          0.875
+        ]
+      ],
+      "landing_clearance": 0.0
+    },
+    {
+      "percent": 50,
+      "ring_peak_draw": 0.5649999976158142,
+      "minimum_vertex_clearance": 0.00969,
+      "deepest_frame": 186,
+      "ball_screen_bounds": [
+        0.37556,
+        0.0682,
+        0.62444,
+        0.83071
+      ],
+      "donut_screen_bounds": [
+        0.23155,
+        0.31161,
+        0.77464,
+        0.5103
+      ],
+      "drop_spans": [
+        [
+          140,
+          9.65
+        ],
+        [
+          166,
+          6.8094
+        ],
+        [
+          204,
+          0.875
+        ]
+      ],
+      "landing_clearance": 0.0
+    },
+    {
+      "percent": 75,
+      "ring_peak_draw": 0.906000018119812,
+      "minimum_vertex_clearance": 0.00978,
+      "deepest_frame": 273,
+      "ball_screen_bounds": [
+        0.37556,
+        0.0682,
+        0.62444,
+        0.83071
+      ],
+      "donut_screen_bounds": [
+        0.22749,
+        0.30527,
+        0.77768,
+        0.52479
+      ],
+      "drop_spans": [
+        [
+          226,
+          9.65
+        ],
+        [
+          252,
+          6.8094
+        ],
+        [
+          290,
+          0.875
+        ]
+      ],
+      "landing_clearance": 0.0
+    },
+    {
+      "percent": 100,
+      "ring_peak_draw": 1.340000033378601,
+      "minimum_vertex_clearance": 0.00211,
+      "deepest_frame": 365,
+      "ball_screen_bounds": [
+        0.37556,
+        0.0682,
+        0.62444,
+        0.83071
+      ],
+      "donut_screen_bounds": [
+        0.22396,
+        0.29982,
+        0.7805,
+        0.55124
+      ],
+      "drop_spans": [
+        [
+          314,
+          9.65
+        ],
+        [
+          340,
+          6.8094
+        ],
+        [
+          378,
+          0.875
+        ]
+      ],
+      "landing_clearance": 0.0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "codec": "H.264 High, yuv420p, BT.709",
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "frames": 408,
+  "duration_s": 17,
+  "filesize": 1474950,
+  "audio": "AAC LC / 48 kHz stereo / 160 kb/s target",
+  "source_audio_sha256": "a594ca31e637dada80cf03eba8fbaf655ffec7d683613cd161e748d1f4d17e1f",
+  "decoded_AAC_vs_lossless_zero_lag_correlation": 0.999921,
+  "decoded_AAC_vs_source_offset_samples": 0,
+  "raw_source_states": 282,
+  "unique_visual_motion_states": 277,
+  "sha256": {
+    "video": "24d98b5a3c1a031af9b4a743fe21d8c425c3bc4d42ef4ea3c1761343ecc27555",
+    "blend": "c0bdb46789d0956ce535c5bd6c953b7572f904b068f4e767992d143203c767f7",
+    "cover": "eeaa9531dddc4572da76bf4efac1399eb072bf79cdbf9e16f8eb449ed55a2bb5"
+  },
+  "sampled_decoded_frames": [
+    1,
+    42,
+    100,
+    188,
+    275,
+    314,
+    366,
+    378
+  ]
+}
