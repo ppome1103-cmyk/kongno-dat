@@ -1,0 +1,27 @@
+{
+  "file": "Last_Ferry_2140.mp4",
+  "duration_seconds": 20.0,
+  "frames_decoded": 480,
+  "different_decoded_frames": 480,
+  "size": [
+    1280,
+    720
+  ],
+  "fps": "24/1",
+  "video_codec": "h264",
+  "pixel_format": "yuv420p",
+  "audio_codec": "aac",
+  "audio_hz": 48000,
+  "channels": 2,
+  "audio_duration_seconds": 20.0,
+  "integrated_lufs": -17.6,
+  "true_peak_dbtp": -3.2,
+  "adjacent_thumbnail_abs_difference_median": 3.553,
+  "final_black_mean_code_value": 0.00031828703703703706,
+  "sha256": {
+    "Last_Ferry_2140.mp4": "c513570dcc95392d1229b5646c41e5bc01725dad26e9678f291a001956558928",
+    "Last_Ferry_2140.blend": "82614b52790a876ac1f92259dbe1f15294e027b1d1e1fad0ce75fd1e62cdb081",
+    "Last_Ferry_2140.jpg": "7f457398b6d2cbafc33ff01d243ed34d82bbd31e71be9924139f32089dee8e31",
+    "Last_Ferry_Stereo.wav": "ddfe4691768232c3ad7691451aa71364d686e12b07610bc1d0a9c791e3e377e2"
+  }
+}
