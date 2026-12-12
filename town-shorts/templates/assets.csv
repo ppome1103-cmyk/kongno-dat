@@ -1,0 +1,3 @@
+asset_id,version,kind,tags,source_alias,datablock,tool_version,units_and_pivot,dependencies,interface,license,rights_evidence,allowed_use,redistribute_source,credit,sha256,check,status
+prop.box.v1,1.0.0,prop,box|hinge|opens,proof:props.blend,PROP_Box_v1,Blender 4.3.2,Z up|base at 0,Workbench OBJECT,LidHinge local X,original demo|no license grant,tools/proof.py,DEMO,HOLD,check before release,,open lid without moving base,DEMO
+prop.ball.v1,1.0.0,prop,ball|face|squash,proof:props.blend,PROP_Ball_v1,Blender 4.3.2,Z up|center,Workbench OBJECT,BallRoot scale XYZ,original demo|no license grant,tools/proof.py,DEMO,HOLD,check before release,,move root and verify eyes follow,DEMO

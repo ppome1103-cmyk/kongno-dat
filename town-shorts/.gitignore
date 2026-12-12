@@ -1,0 +1,15 @@
+# Work in a separate private directory. This is only a second line of defense.
+*
+!/.gitignore
+!/README.md
+!/HANDOFF.md
+!/TESTED.md
+!/guide/
+!/guide/*.md
+!/templates/
+!/templates/assets.csv
+!/templates/episode.json
+!/templates/episode.md
+!/templates/checkpoint.md
+!/tools/
+!/tools/*.py

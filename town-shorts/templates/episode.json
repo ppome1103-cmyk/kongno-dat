@@ -1,0 +1,22 @@
+{
+  "schema": "town/1", "fps": 30, "frames": 72, "sample_rate": 48000,
+  "shots": [
+    {"id":"A", "start0":0, "end0":32, "view":"정면에 가까운 3/4 숏",
+     "action":"닫힌 상자. 뚜껑만 두 번 들썩인다.", "asset_ids":["prop.box.v1"]},
+    {"id":"B", "start0":32, "end0":72, "view":"조금 더 넓게, 위쪽 여백 확보",
+     "action":"뚜껑이 열리고 공이 솟는다. 바닥까지 내려오면 작게 한 번 더 튄다.",
+     "asset_ids":["prop.box.v1","prop.ball.v1"]}
+  ],
+  "captions": [
+    {"start0":3, "end0":27, "text":"똑똑", "y":1300},
+    {"start0":43, "end0":64, "text":"여기 있었네!", "y":1375}
+  ],
+  "marks": [
+    {"at0":0,  "kind":"music", "note":"첫 프레임부터 짧은 발현악 리듬"},
+    {"at0":8,  "kind":"fx", "note":"첫 노크"},
+    {"at0":18, "kind":"fx", "note":"두 번째 노크"},
+    {"at0":32, "kind":"action", "note":"뚜껑 열림 시작"},
+    {"at0":36, "kind":"fx", "note":"튀어나오는 소리"},
+    {"at0":59, "kind":"fx", "note":"첫 착지"}
+  ]
+}
